@@ -42,6 +42,7 @@ Last updated: 2026-01-29
 - [Azure billing report](./demos/0_BillingReport.md)
 - [Budgets and alerts](./demos/1_Budget_Alerts.md)
 - [Daily VM cost and billed hours](./demos/2_VM-Daily-Cost-and-Billed-Hours.md)
+- [Benefits of buying through Microsoft Marketplace](./demos/3_Microsoft-Marketplace-Benefits.md)
 
 <!-- START BADGE -->
 <div align="center">
