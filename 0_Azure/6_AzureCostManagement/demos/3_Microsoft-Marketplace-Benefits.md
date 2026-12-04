@@ -1,10 +1,18 @@
-# Why buy through Microsoft Marketplace?
+# Microsoft Marketplace: Buy Smarter, Build Faster
+
+![Colorful overview of discovering, purchasing, and managing cloud solutions.](./media/microsoft-marketplace-benefits.svg)
+
+> **Discover. Purchase. Deploy. Optimize.** Bring your favorite partner solutions closer to your Azure cloud strategy.
 
 > **Keep the software and vendor relationships you value while bringing eligible purchases into your Microsoft cloud procurement and billing process.**
 
 If your organization already uses Azure, Microsoft Marketplace can make it easier to discover, purchase, govern, and track third-party software. Eligible purchases can also help fulfill an existing Microsoft Azure Consumption Commitment (MACC). The exact benefits depend on the offer, checkout method, agreement, and billing account.
 
 [Explore Microsoft Marketplace](https://marketplace.microsoft.com/) | [Learn about enterprise procurement](https://learn.microsoft.com/en-us/marketplace/procurement-overview) | [Understand Azure commitment eligibility](https://learn.microsoft.com/en-us/marketplace/azure-consumption-commitment-benefit)
+
+### 🧭 Explore the guide
+
+[💡 Benefits](#the-opportunity-at-a-glance) · [🛍️ Solution catalog](#explore-solutions-for-your-business) · [💳 Azure commitment](#understand-macc-commitment-is-not-a-payment-credit) · [🔍 Product examples](#example-1-claude-models-in-microsoft-foundry) · [✅ Buying checklist](#a-practical-buying-checklist)
 
 ---
 
@@ -39,6 +47,14 @@ flowchart LR
     Q --> B
     B --> C["Activate if required"]
     C --> M["Monitor costs, invoices<br/>and commitment progress"]
+    classDef discovery fill:#d9f3ff,stroke:#0078d4,color:#102a43
+    classDef decision fill:#fff0c2,stroke:#d69e00,color:#402d00
+    classDef purchase fill:#ede3ff,stroke:#7652b8,color:#302153
+    classDef outcome fill:#dcf7e9,stroke:#15865c,color:#103b2c
+    class N,D,V discovery
+    class E,P decision
+    class A,O,R,Q,B purchase
+    class C,M outcome
 ```
 
 *Conceptual flow. The provider may still supply and support the solution; Marketplace is a purchasing channel, not a substitute for your vendor relationship.*
@@ -80,6 +96,56 @@ Assume a company has a **$1,000,000** active MACC, forecasts **$800,000** of qua
 
 The company still pays for the software in either case. The $150,000 is **not** a $150,000 discount or a payment from Azure prepayment. Actual pricing, timing, eligibility, contractual treatment of any remaining commitment, and cash flows must be confirmed for the customer's agreement.
 
+## 🛍️ Explore solutions for your business
+
+Marketplace includes far more than AI models: explore software-as-a-service, infrastructure, databases, security, observability, business applications, and professional services. The following are **real examples documented by Microsoft**, not endorsements or a complete catalog.
+
+| Need | Example to explore | What it can help you do | Microsoft documentation |
+| --- | --- | --- | --- |
+| 🤖 **AI models** | Claude in Microsoft Foundry | Build generative AI applications using Anthropic models. | [Claude billing and offer](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing) |
+| 📊 **Observability** | Datadog – An Azure Native ISV Service | Monitor applications, infrastructure, logs, and alerts. | [Datadog on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/datadog/overview) |
+| 🔎 **Search and security** | Elastic on Azure | Search data and investigate logs, applications, or security events. | [Elastic integrations](https://learn.microsoft.com/en-us/azure/partner-solutions/elastic/overview) |
+| ⚡ **Real-time data** | Apache Kafka & Apache Flink on Confluent Cloud | Stream events and integrate data-driven applications. | [Confluent Cloud on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/overview) |
+| 🗄️ **Application data** | MongoDB Atlas | Work with a managed document database and vector search. | [MongoDB Atlas on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/mongo-db/overview) |
+| 🛡️ **Network security** | Cloud Next-Generation Firewall by Palo Alto Networks | Protect and inspect network traffic for Azure workloads. | [Palo Alto Networks on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/palo-alto/overview) |
+| 💾 **Backup and recovery** | Azure Native Commvault Cloud | Manage data-protection resources and backup plans. | [Commvault on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/commvault/overview) |
+| 📈 **Application performance** | Azure Native Dynatrace Service | Observe application and infrastructure health. | [Dynatrace on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/dynatrace/overview) |
+| ⚖️ **Legal productivity** | CoCounsel for Microsoft Word | Integrate CoCounsel legal drafting capabilities with Word. | [CoCounsel listing](https://marketplace.microsoft.com/en-us/product/WA200006174) |
+
+> [!IMPORTANT]
+> The catalog, plans, regions, pricing, integration, and procurement options change. **None of these examples is a blanket promise of MACC eligibility**: verify the exact offer and checkout for your account. The CoCounsel add-in requires a Thomson Reuters subscription and is not evidence that the underlying subscription is Azure-billed.
+
+### 📷 See the Marketplace experience
+
+| Browse solutions | Start from the Azure portal |
+| --- | --- |
+| [![Microsoft Marketplace browsing experience.](https://learn.microsoft.com/en-us/marketplace/media/azure-marketplace/browse-apps.png)](https://learn.microsoft.com/en-us/marketplace/marketplace-overview) | [![Marketplace experience inside the Azure portal.](https://learn.microsoft.com/en-us/marketplace/media/azure-marketplace/azure-marketplace-select.png)](https://learn.microsoft.com/en-us/marketplace/marketplace-overview) |
+
+*Screenshots: Microsoft Learn, [Microsoft Marketplace overview](https://learn.microsoft.com/en-us/marketplace/marketplace-overview). The interface can change.*
+
+### 🔗 What are Azure Native Integrations?
+
+Some partner services provide a deeper integration with Azure: you can provision or manage an Azure resource through familiar tools while the partner operates its service. Specific capabilities can include Azure billing, Microsoft Entra single sign-on, telemetry forwarding, or portal management. Features and responsibilities vary by offering; a Marketplace listing does not automatically provide these integrations. See the [Azure Native Integrations partner directory](https://learn.microsoft.com/en-us/azure/partner-solutions/partners).
+
+```mermaid
+flowchart LR
+    T["Your application<br/>and Azure resources"] --> S["Selected partner service<br/>AI · security · data · monitoring"]
+    P["Azure portal<br/>provision and manage"] --> S
+    S --> B["Azure billing and cost analysis<br/>when supported by the offer"]
+    S --> V["Partner service experience<br/>and technical support"]
+    B --> C{"Azure benefit<br/>eligible?"}
+    C -->|Conditions met| M["Contributes to active MACC"]
+    C -->|Not eligible| X["No MACC contribution"]
+    classDef azure fill:#d9f3ff,stroke:#0078d4,color:#102a43
+    classDef partner fill:#ede3ff,stroke:#7652b8,color:#302153
+    classDef outcome fill:#dcf7e9,stroke:#15865c,color:#103b2c
+    class T,P azure
+    class S,V partner
+    class B,C,M,X outcome
+```
+
+*Illustration only; confirm actual management, billing, and support arrangements for each offer.*
+
 ## Example 1: Claude models in Microsoft Foundry
 
 For an organization using Anthropic's Claude models, purchasing the **Claude Platform on Foundry** offer through the supported Marketplace/Foundry experience can bring model usage into Azure billing and cost management:
@@ -105,6 +171,39 @@ If your organization wants to procure CoCounsel through Marketplace:
 3. If an eligible offer is available, follow the approved Azure checkout and activation process. If not, compare the direct subscription and any separate Azure infrastructure costs without assuming MACC contribution.
 
 This example illustrates how to evaluate a product; it is not a claim that CoCounsel's underlying subscription is Azure-billed or MACC-eligible.
+
+## Example 3: Datadog for application and infrastructure monitoring
+
+**Scenario:** A cloud operations team wants to monitor Azure applications, infrastructure, and logs with Datadog.
+
+- Search Azure Marketplace for **Datadog – An Azure Native ISV Service**, choose an available plan, and review the subscription and permissions.
+- Microsoft's integration documentation describes Azure portal management, Microsoft Entra single sign-on, metric collection, and configurable log forwarding. Datadog operates the SaaS platform.
+- Microsoft documents Marketplace-billed usage for this integration as contributing to MACC **where applicable**. Confirm the exact offer, badge, checkout, agreement, and regional availability before purchase.
+- Evaluate data-sharing, ingestion and retention costs, agent deployment, and technical support before enabling production workloads.
+
+[Explore Datadog on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/datadog/overview)
+
+## Example 4: Elastic for search, observability, and security
+
+**Scenario:** A team wants to search application data, investigate system logs, or analyze security events.
+
+- Microsoft documents separate Elastic Search, Vector Database, Observability, and Security offerings, each with its own pricing and configuration.
+- Azure Native Integration can provision Elastic resources through Azure and route selected diagnostic logs; Microsoft documents billing through the Azure subscription.
+- One Elastic Cloud organization can have deployments across subscriptions while its costs are posted to the subscription associated with the first Elastic resource. Plan chargeback accordingly.
+- Check the **specific Elastic offer** for Azure benefit eligibility; billing through Azure alone does not establish MACC eligibility.
+
+[Explore Elastic integrations](https://learn.microsoft.com/en-us/azure/partner-solutions/elastic/overview)
+
+## Example 5: Confluent Cloud for real-time streaming
+
+**Scenario:** A data team wants to move application events between services without operating Kafka clusters itself.
+
+- The Azure Native Integration lets customers provision a Confluent organization resource and use managed Apache Kafka and Apache Flink capabilities.
+- Microsoft documents pay-as-you-go monthly and commitment-plan options; the pay-as-you-go plan places consumption charges on the Azure monthly bill.
+- Compare throughput, connectors, networking, data transfer, support, and the proposed plan's pricing. A vendor-specific Confluent commitment is **not** the same thing as your Microsoft Azure Consumption Commitment.
+- Verify the exact offer's badge and your agreement before assuming the purchase contributes to MACC.
+
+[Explore Confluent Cloud on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/overview)
 
 ## A practical buying checklist
 
@@ -157,5 +256,7 @@ This example illustrates how to evaluate a product; it is not a claim that CoCou
 - [Private offers overview](https://learn.microsoft.com/en-us/marketplace/private-offers-overview) and [private Marketplace governance](https://learn.microsoft.com/en-us/marketplace/create-manage-private-azure-marketplace-new)
 - [Claude consumption units billing in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing)
 - [CoCounsel for Microsoft Word listing](https://marketplace.microsoft.com/en-us/product/WA200006174)
+- [Azure Native Integrations partner solutions](https://learn.microsoft.com/en-us/azure/partner-solutions/partners)
+- [Datadog](https://learn.microsoft.com/en-us/azure/partner-solutions/datadog/overview), [Elastic](https://learn.microsoft.com/en-us/azure/partner-solutions/elastic/overview), and [Confluent Cloud](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/overview) on Azure
 
 > This community guide is informational, not financial, legal, or contractual advice. Product terms, pricing, availability, and Marketplace rules can change; confirm the current details with Microsoft and the provider.
