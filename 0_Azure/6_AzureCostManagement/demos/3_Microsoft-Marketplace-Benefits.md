@@ -10,9 +10,9 @@ If your organization already uses Azure, Microsoft Marketplace can make it easie
 
 [Explore Microsoft Marketplace](https://marketplace.microsoft.com/) | [Learn about enterprise procurement](https://learn.microsoft.com/en-us/marketplace/procurement-overview) | [Understand Azure commitment eligibility](https://learn.microsoft.com/en-us/marketplace/azure-consumption-commitment-benefit)
 
-### 🧭 Explore the guide
+### Explore the guide
 
-[💡 Benefits](#the-opportunity-at-a-glance) · [🛍️ Solution catalog](#explore-solutions-for-your-business) · [💳 Azure commitment](#understand-macc-commitment-is-not-a-payment-credit) · [🔍 Product examples](#example-1-claude-models-in-microsoft-foundry) · [✅ Buying checklist](#a-practical-buying-checklist)
+[Benefits](#the-opportunity-at-a-glance) · [Solution catalog](#explore-solutions-for-your-business) · [Azure commitment](#understand-macc-commitment-is-not-a-payment-credit) · [Product examples](#example-1-claude-models-in-microsoft-foundry) · [Buying checklist](#a-practical-buying-checklist)
 
 ---
 
@@ -96,26 +96,26 @@ Assume a company has a **$1,000,000** active MACC, forecasts **$800,000** of qua
 
 The company still pays for the software in either case. The $150,000 is **not** a $150,000 discount or a payment from Azure prepayment. Actual pricing, timing, eligibility, contractual treatment of any remaining commitment, and cash flows must be confirmed for the customer's agreement.
 
-## 🛍️ Explore solutions for your business
+## Explore solutions for your business
 
 Marketplace includes far more than AI models: explore software-as-a-service, infrastructure, databases, security, observability, business applications, and professional services. The following are **real examples documented by Microsoft**, not endorsements or a complete catalog.
 
 | Need | Example to explore | What it can help you do | Microsoft documentation |
 | --- | --- | --- | --- |
-| 🤖 **AI models** | Claude in Microsoft Foundry | Build generative AI applications using Anthropic models. | [Claude billing and offer](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing) |
-| 📊 **Observability** | Datadog – An Azure Native ISV Service | Monitor applications, infrastructure, logs, and alerts. | [Datadog on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/datadog/overview) |
-| 🔎 **Search and security** | Elastic on Azure | Search data and investigate logs, applications, or security events. | [Elastic integrations](https://learn.microsoft.com/en-us/azure/partner-solutions/elastic/overview) |
-| ⚡ **Real-time data** | Apache Kafka & Apache Flink on Confluent Cloud | Stream events and integrate data-driven applications. | [Confluent Cloud on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/overview) |
-| 🗄️ **Application data** | MongoDB Atlas | Work with a managed document database and vector search. | [MongoDB Atlas on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/mongo-db/overview) |
-| 🛡️ **Network security** | Cloud Next-Generation Firewall by Palo Alto Networks | Protect and inspect network traffic for Azure workloads. | [Palo Alto Networks on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/palo-alto/overview) |
-| 💾 **Backup and recovery** | Azure Native Commvault Cloud | Manage data-protection resources and backup plans. | [Commvault on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/commvault/overview) |
-| 📈 **Application performance** | Azure Native Dynatrace Service | Observe application and infrastructure health. | [Dynatrace on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/dynatrace/overview) |
-| ⚖️ **Legal productivity** | CoCounsel for Microsoft Word | Integrate CoCounsel legal drafting capabilities with Word. | [CoCounsel listing](https://marketplace.microsoft.com/en-us/product/WA200006174) |
+| **AI models** | Claude in Microsoft Foundry | Build generative AI applications using Anthropic models. | [Claude billing and offer](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing) |
+| **Observability** | Datadog – An Azure Native ISV Service | Monitor applications, infrastructure, logs, and alerts. | [Datadog on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/datadog/overview) |
+| **Search and security** | Elastic on Azure | Search data and investigate logs, applications, or security events. | [Elastic integrations](https://learn.microsoft.com/en-us/azure/partner-solutions/elastic/overview) |
+| **Real-time data** | Apache Kafka & Apache Flink on Confluent Cloud | Stream events and integrate data-driven applications. | [Confluent Cloud on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/overview) |
+| **Application data** | MongoDB Atlas | Work with a managed document database and vector search. | [MongoDB Atlas on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/mongo-db/overview) |
+| **Network security** | Cloud Next-Generation Firewall by Palo Alto Networks | Protect and inspect network traffic for Azure workloads. | [Palo Alto Networks on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/palo-alto/overview) |
+| **Backup and recovery** | Azure Native Commvault Cloud | Manage data-protection resources and backup plans. | [Commvault on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/commvault/overview) |
+| **Application performance** | Azure Native Dynatrace Service | Observe application and infrastructure health. | [Dynatrace on Azure](https://learn.microsoft.com/en-us/azure/partner-solutions/dynatrace/overview) |
+| **Legal productivity** | CoCounsel for Microsoft Word | Integrate CoCounsel legal drafting capabilities with Word. | [CoCounsel listing](https://marketplace.microsoft.com/en-us/product/WA200006174) |
 
 > [!IMPORTANT]
 > The catalog, plans, regions, pricing, integration, and procurement options change. **None of these examples is a blanket promise of MACC eligibility**: verify the exact offer and checkout for your account. The CoCounsel add-in requires a Thomson Reuters subscription and is not evidence that the underlying subscription is Azure-billed.
 
-### 📷 See the Marketplace experience
+### See the Marketplace experience
 
 | Browse solutions | Start from the Azure portal |
 | --- | --- |
@@ -123,7 +123,7 @@ Marketplace includes far more than AI models: explore software-as-a-service, inf
 
 *Screenshots: Microsoft Learn, [Microsoft Marketplace overview](https://learn.microsoft.com/en-us/marketplace/marketplace-overview). The interface can change.*
 
-### 🔗 What are Azure Native Integrations?
+### What are Azure Native Integrations?
 
 Some partner services provide a deeper integration with Azure: you can provision or manage an Azure resource through familiar tools while the partner operates its service. Specific capabilities can include Azure billing, Microsoft Entra single sign-on, telemetry forwarding, or portal management. Features and responsibilities vary by offering; a Marketplace listing does not automatically provide these integrations. See the [Azure Native Integrations partner directory](https://learn.microsoft.com/en-us/azure/partner-solutions/partners).
 
