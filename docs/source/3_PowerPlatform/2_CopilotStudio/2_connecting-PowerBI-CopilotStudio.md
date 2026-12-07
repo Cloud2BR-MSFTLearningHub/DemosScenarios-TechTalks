@@ -1,4 +1,4 @@
-# Demo: configure the Microsoft Fabric (Power BI) MCP connector in Copilot Studio
+# Demo: connect a Microsoft Fabric data agent to Copilot Studio
 
 Costa Rica
 
@@ -30,20 +30,14 @@ Last updated: 2026-01-29
 
 - [Prepare your data](#prepare-your-data)
 - [Use Fabric Data Agent Preferred for Semantic Models](#use-fabric-data-agent-preferred-for-semantic-models)
-- [Fabric Data linked to Copilot Studio MCP](#fabric-data-linked-to-copilot-studio-mcp)
+- [Fabric data agent linked to Copilot Studio](#fabric-data-agent-linked-to-copilot-studio)
 
 </details>
 
 <img width="1141" height="891" alt="MedallionArch-Fabric_Databricks-databricks+data-agents+copilot-Studio drawio" src="https://github.com/user-attachments/assets/2c4f94c6-de41-4b59-b812-0c122483ff53" />
 
 > [!NOTE]
-> About the licensing: [Microsoft 365 Copilot Pricing – AI Agents | Copilot Studio](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio?msockid) <br/>
-> Copilot Credit consumption rates:
-> - Regular (non-generative AI) = 1 Copilot Credit; and
-> - Generative AI (answers over your data) = 2 Copilot Credits.
-> Customers can use a mix of classic and generative AI messages with the capacity. [Learn more](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp//microsoft/bade/documents/products-and-services/en-us/bizapps/Power-Platform-Licensing-Guide-September-2025.pdf)
-> - Copilot Credits are offered via prepaid Copilot Credit pack subscription licenses. One Copilot Credit pack = 25,000 Copilot Credits.
-> - The Copilot Studio pay-as-you-go meter allows you to post-pay based on the actual number of Copilot Credits consumed in a month.
+> Review current [Copilot Studio licensing and credit guides](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing-subscriptions). Consumption depends on the agent's capabilities and usage; Fabric capacity charges and Copilot Studio licensing or consumption may both apply.
 
 <img width="1309" height="944" alt="image" src="https://github.com/user-attachments/assets/c633ed23-55dd-46a0-855b-df11894bd324" />
 
@@ -90,7 +84,7 @@ E.g:
  
     <https://github.com/user-attachments/assets/f0df6fb9-e139-4c97-9b68-a6ea05eb6584>
 
-3. **F2 Fabric capacity or higher**: Ensure you have the appropriate Fabric capacity.
+3. **Paid F2 or higher Fabric capacity**, or an eligible Power BI Premium per capacity (P1 or higher) with Fabric enabled. Check the current prerequisites above.
 4. **Workspace configured with Fabric Capacity**:
 
     <img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/7fbfb16d-a32a-4540-bd03-e6b3c0412a5b">
@@ -140,11 +134,13 @@ E.g:
 
 </details>
 
-## Fabric Data linked to Copilot Studio (MCP)
+## Fabric data agent linked to Copilot Studio
+
+This is the [connected-agent integration](https://learn.microsoft.com/en-us/fabric/data-science/data-agent-microsoft-copilot-studio), currently in preview, not an MCP connector configuration. Microsoft documents additional licensing, same-tenant, account, agent, and data-source permissions requirements. Responses may be processed or stored outside Fabric's compliance boundary or geographic region under Copilot Studio's applicable terms; review these before connecting.
 
 1. Create a Data Agent in Microsoft Fabric and connect it to your semantic model.
 2. Publish the agent and verify that it is running successfully.
-3. In Copilot Studio, go to `Agents → Add an agent`, then `select your Fabric Data Agent from the list.`
+3. In the Copilot Studio agent, select `Agents → Add`, choose Microsoft Fabric, configure the connection, and select the published data agent.
 4. Test the integration by running sample queries such as: `What was the revenue last quarter?`
 
 <img width="1898" height="993" alt="image" src="https://github.com/user-attachments/assets/94620e12-61df-4233-93db-b04af1bdd294" />

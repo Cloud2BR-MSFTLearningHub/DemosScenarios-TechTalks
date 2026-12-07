@@ -43,7 +43,7 @@ Last updated: 2026-01-29
 </details>
 
 > [!IMPORTANT]
-> By default, data that flows through those agents is not shared publicly and is not used to train other models. Clikc here to read more about [Microsoft Privacy Statement](https://www.microsoft.com/en-us/privacy/privacystatement)
+> Review [Copilot Studio security and governance](https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance) and the applicable product terms before connecting data or publishing an agent. Data handling and access depend on the selected channels, connectors, authentication, and provider settings.
 
 ## Overview 
 
@@ -60,10 +60,10 @@ Last updated: 2026-01-29
 
 ### Copilot Agents
 
-> **Tool**: Power Virtual Agents
+> **Tool**: Microsoft Copilot Studio (formerly Power Virtual Agents)
 
 **Steps**:
-1. **Sign in to Power Virtual Agents**: Go to the Power Virtual Agents website and sign in with your Microsoft account.
+1. **Sign in to Copilot Studio**: Go to [Copilot Studio](https://copilotstudio.microsoft.com/) and sign in with your work or school account.
 2. **Create a New Bot**: Click on `Create a bot` and follow the prompts to set up your bot.
 3. **Define Topics**: Add topics that your bot will handle. Topics are the different areas of conversation your bot can engage in.
 4. **Build Conversations**: Use the graphical interface to design the conversation flow for each topic.
@@ -71,25 +71,11 @@ Last updated: 2026-01-29
 
 ### Autonomous Copilots
 
-> **Tool**: Power Automate
-
-**Steps**:
-1. **Sign in to Power Automate**: Go to the Power Automate website and sign in with your Microsoft account.
-2. **Create a Flow**: Click on `Create` and choose the type of flow you want to build (e.g., automated, instant, scheduled).
-3. **Add Triggers and Actions**: Define the trigger that starts the flow and add the actions that the flow will perform.
-4. **Configure Details**: Set up the details for each action, such as specifying conditions and data inputs.
-5. **Test and Activate**: Test your flow to ensure it works correctly, then activate it to start running.
+> Autonomous agents can respond to events using configured triggers, instructions, and tools. A Power Automate flow can support a workflow, but creating a flow alone does not create an autonomous agent. See [event triggers](https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-trigger-event).
 
 ### Declarative Copilots
 
-> **Tool**: Power Automate
-
-**Steps**:
-1. **Sign in to Power Automate**: Go to the Power Automate website and sign in with your Microsoft account.
-2. **Create a Flow**: Click on `Create` and choose the type of flow you want to build.
-3. **Define Rules**: Use the graphical interface to set up rules and conditions that dictate how the flow operates.
-4. **Add Actions**: Specify the actions that the flow will take based on the defined rules.
-5. **Test and Deploy**: Test your flow to ensure it follows the rules correctly, then deploy it.
+> Declarative agents extend Microsoft 365 Copilot with configured instructions, knowledge, and supported capabilities; a Power Automate flow is not itself a declarative agent. See [declarative agents](https://learn.microsoft.com/en-us/plugins/overview-declarative-agent).
 
 ### Analytical Copilots
 
