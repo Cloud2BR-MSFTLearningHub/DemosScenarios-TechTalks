@@ -2,6 +2,12 @@
 
 > **Historical examples:** This page includes LUIS and QnA Maker. LUIS runtime and authoring endpoints are retired, so its example requests no longer work. For new conversational language applications, review Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) and current [conversational language understanding documentation](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview). The Bot Framework SDK and Emulator are archived and no longer maintained; SDK support tickets ended December 31, 2025. Review [Microsoft's SDK guidance](https://learn.microsoft.com/en-us/azure/bot-service/bot-service-resources-links-help?view=azure-bot-service-4.0) and consider the Microsoft 365 Agents SDK for new agent development. This SDK lifecycle notice does not mean every Azure Bot Service component has retired.
 
+> **Do not deploy the examples below as written.** They illustrate historical
+> architectures, include retired integrations and incomplete code, and have
+> not been validated. For a current code-first approach, see the
+> [Microsoft 365 Agents SDK](https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/agents-sdk-overview);
+> for low-code authoring, see [Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio).
+
 Costa Rica
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
@@ -24,11 +30,10 @@ Last updated: 2026-01-29
 
 </details>
 
-> Here are some of the key features of the Azure AI Bot Service: 
-1. **Integrated Development Environment**: Azure AI Bot Service provided an integrated development environment for bot building. Its integration with Power Virtual Agents, a fully hosted low-code platform, enabled developers of all technical abilities to build conversational AI bots.
-2. **Build Bots Quickly**: Users could make, test, and publish bots using a low-code graphical interface. They could also improve their bot applications over time.
-3. **Real-Time Notification**: Whenever anomalies were detected, Azure AI Bot Service was able to send real-time notifications through multiple channels using hooks.
-4. **Smart Diagnostic Insights**: Azure AI Bot Service combined anomalies detected on the same multi-dimensional metric into a diagnostic tree to help users analyze root cause into specific dimensions.
+Azure Bot Service provides channel connectivity for conversational applications;
+the application must implement and host its own behavior. Copilot Studio is a
+separate low-code authoring option. Select current tools and validate channel,
+identity, hosting, and licensing requirements for the scenario.
 
 ## Customer Service - Bot Services
 
@@ -55,32 +60,9 @@ Last updated: 2026-01-29
 > - The bot's logic will be implemented in a file called `index.js` (for JavaScript bots) or `echoBot.cs` (for C# bots).
 > - Implement the logic to handle common customer inquiries. For example, you could use a switch statement to handle different types of inquiries.
 > 
-> Here's a simple example of what the bot's logic might look like in JavaScript:
-> 
-> ```javascript
-> module.exports = function(context, req) {
->     context.log('JavaScript HTTP trigger function processed a request.');
-> 
->     const inquiry = (req.query.inquiry || (req.body && req.body.inquiry));
->     let response;
-> 
->     switch(inquiry) {
->         case 'hours':
->             response = 'Our hours are 9am-5pm, Monday-Friday.';
->             break;
->         case 'location':
->             response = 'We are located at 123 Main St.';
->             break;
->         default:
->             response = 'Sorry, I did not understand your inquiry.';
->     }
-> 
->     context.res = {
->         // status: 200, /* Defaults to 200 */
->         body: response
->     };
-> }
-> ```
+> A generic HTTP function does not implement the bot activity protocol. Use the
+> [Agents SDK documentation](https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/agents-sdk-overview)
+> and its supported samples instead of treating a simple HTTP response as a bot.
 > Step 4: Test the Bot
 > - After implementing the bot’s logic, you can test the bot directly in the Azure portal using the “Test in Web Chat” feature.
 > Step 5: Deploy the Bot
