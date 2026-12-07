@@ -1,5 +1,7 @@
 # Building a Custom AI Copilot with Azure AI Studio
 
+> **Historical walkthrough:** This page shows the classic portal and Prompt flow. Microsoft says Prompt flow in Foundry and Azure Machine Learning will retire on April 20, 2027 and is not recommended for new development. Follow the [migration guidance](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/prompt-flow-migration-overview) and current [Foundry documentation](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry). Screenshots, model availability, and deployment steps below may no longer apply.
+
 Costa Rica
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)

@@ -1,5 +1,7 @@
 # Understanding project vs Hub in Azure AI platform - Overview
 
+> These screenshots illustrate a historical Foundry experience. Deployment visibility depends on the selected resource, connections, and permissions; the screenshots are not an isolation or authorization guarantee. Consult the current [resource overview](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/ai-resources) and [access guidance](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/hub-rbac-azure-ai-foundry?view=foundry-classic).
+
 Costa Rica
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
@@ -34,7 +36,7 @@ E.g:
 
 <img width="1434" height="605" alt="image" src="https://github.com/user-attachments/assets/4244dc71-638a-4d76-bc43-0d1be1991a33" />
 
-- When I create a project under the project as parent resource, I can only view the model and endpoints tied to that specific project (e.g red marked) 
+- In this historical example, the selected project view shows its associated models and endpoints (red marked).
 
      <img width="1115" height="506" alt="image" src="https://github.com/user-attachments/assets/7ce89e2a-498e-4395-875b-1f9a34490acc" />
 
