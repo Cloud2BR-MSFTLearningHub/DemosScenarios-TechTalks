@@ -8,7 +8,7 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-> You can use the [drawio template](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/0_Azure/3_AzureAI/9_AzureOpenAI/demos/6_PrivateBot/docs/privateAzureOpenAIBot.drawio) as guidance to create your solution diagram.
+> This historical diagram is illustrative, not a validated deployment. Review each inbound and outbound connection, DNS, authentication, and public access setting using the [current architecture guide](../README.md) before adapting the [drawio template](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/0_Azure/3_AzureAI/9_AzureOpenAI/demos/6_PrivateBot/docs/privateAzureOpenAIBot.drawio).
 
 <img width="750" alt="image" src="https://github.com/user-attachments/assets/5d7c1976-23ed-4735-bd50-a9f973fa4078">
 
