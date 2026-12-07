@@ -14,7 +14,7 @@ Last updated: 2026-01-29
 <details>
 <summary><b>Table of Wiki </b> (Click to expand)</summary>
 
-- [Resolve errors when enabling or disabling Azure Arc on your AKS workload clusters in AKS enabled by Arc](https://learn.microsoft.com/en-us/azure/aks/hybrid/known-issues-arc)
+- [Troubleshoot AKS enabled by Azure Arc](https://learn.microsoft.com/en-us/azure/aks/aksarc/aks-troubleshoot)
 - [Azure Arc overview](https://learn.microsoft.com/en-us/azure/azure-arc/overview)
 - [Install the Azure Connected Machine agent to enable Azure Arc](https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-connected-machine-agent?tabs=WindowsScript)
 - [For VMs outside of Microsoft - Connect Windows Server machines to Azure through Azure Arc Setup](https://learn.microsoft.com/en-us/azure/azure-arc/servers/onboard-windows-server)

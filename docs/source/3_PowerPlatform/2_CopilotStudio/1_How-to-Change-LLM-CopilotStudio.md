@@ -5,71 +5,52 @@ Costa Rica
 [![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-01-29
+Last updated: 2026-12-06
 
 ----------
 
-> [!NOTE]
-> Why You Might Not See `LLM` Yet? <br/> 
-> - Your environment might not be part of the early release cycle.
-> - It may just be a matter of timing.
-> - Your tenant or admin settings might need to enable LLM manually once it's generally available.
+## Check availability and controls
 
-> [!TIP]
-> What You Can Do?
-> - Check with your tenant admin to see if your environment is part of the early release cycle.
-> - Look for updates in the Model selection dropdown in the agent settings, LLM should appear soon.
-> - Keep an eye on the Copilot Studio blog or release notes for rollout updates.
+The available models depend on the agent's harness, environment, region, release
+status, and administrator settings. A model may require data processing outside
+your region or approval for an external provider. Check the current Microsoft
+documentation before selecting a model:
 
-<details>
-<summary><b>List of References</b> (Click to expand)</summary>
+- [Standard harness model selection and availability](https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model)
+- [Microsoft Copilot harness model selection](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-select-agent-model)
+- [Preview and experimental model controls](https://learn.microsoft.com/en-us/power-platform/admin/preview-experimental-ai-models-rule)
+- [Copilot Studio release notes](https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new)
 
-- [Available today: GPT-5 in Microsoft Copilot Studio](https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/available-today-gpt-5-in-microsoft-copilot-studio/?msockid=38ec3806873362243e122ce086486339)
-- [Set up the Standard or Targeted release options](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/release-options-in-office-365?view=o365-worldwide)
-  
-</details>
+Ask your administrator to review environment settings and data residency before
+enabling preview, experimental, or external models. Microsoft advises against
+using preview or experimental models in production; testing and usage can incur
+charges. Do not assume a particular model will appear in every environment.
 
-<details>
-<summary><b>Table of Content</b> (Click to expand)</summary>
+## Choose a model
 
-- [Check Early Release Access](#check-early-release-access)
-- [How to change it in Agents](#how-to-change-it-in-agents)
+1. Open the agent in Copilot Studio and identify which harness it uses.
+2. For the standard harness, open **Overview** and select the primary model in
+   the **Model** section. For the Microsoft Copilot harness, open **Build**,
+   select the **Model** list in the components panel, choose a model, and save.
+3. Check the model's availability, release status, data handling, cost, and
+   retirement information. Test responses and connected actions before applying
+   your organization's normal publishing and change-control process.
 
-</details>
-
-## Check Early Release Access
-
-> Check your environment is part of the early release cycle
-
-1. Go to Microsoft 365 Admin Center:
-  - Please go to [Microsoft 365 Admin Center](https://admin.microsoft.com)
-  - Sign in with an account that has **admin privileges**.
-
-      <img width="1910" height="1001" alt="image" src="https://github.com/user-attachments/assets/77d051ce-fefd-48cb-a3ae-56cba9c8cd68" />
-
-2. Gp to Copilot Studio Settings:
-  - In the left-hand menu, go to **Settings** > **Org settings**.
-
-      <img width="1910" height="995" alt="image" src="https://github.com/user-attachments/assets/9aefedca-8f9d-4604-aada-77dcc212ab39" />
-
-  - Look for `Organization profile` > `Release preferences`:
-
-      <img width="1911" height="940" alt="image" src="https://github.com/user-attachments/assets/305b8cc9-78c1-4326-8c24-680d044141c9" />
-
-  - Choose `Targeted release for everyone`:
-
-    | **Release Option**                     | **What it Means**                                                   | **Good For**                                      |
-    |----------------------------------------|---------------------------------------------------------------------|---------------------------------------------------|
-    | **Standard release for everyone**      | Everyone in your company gets updates at the same time as others.  | Stability and fewer surprises.                   |
-    | **Targeted release for everyone**      | Everyone in your company gets updates early, before public release.| Trying out new features sooner.                  |
-    | **Targeted release for select users**  | Only specific people (chosen by the admin) get updates early.      | Testing new features with a small group first.   |
-
-      <img width="1906" height="937" alt="image" src="https://github.com/user-attachments/assets/87f3afe7-6f53-4f11-9552-55db5454a969" />
-
-
-## How to change it in Agents
+An earlier recording of the experience is available below; its interface may
+not match the current product:
 
 https://github.com/user-attachments/assets/809654cc-0278-4df5-8b19-486a51c54f46
+
+## Release preferences
+
+Power Platform environment settings and Microsoft 365 release preferences are
+separate controls. Microsoft 365 **Targeted release** is being retired in January
+2027; as of November 2026, commercial tenants cannot enroll additional users or
+tenants. Review Microsoft's [modern change management guidance](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/plan-for-change-management)
+for Standard, Deferred, and Frontier availability, including government-cloud
+limitations. Changing a Microsoft 365 release preference does not by itself
+guarantee that a Copilot Studio model is available.
+
 
 <!-- START BADGE -->
 <div align="center">

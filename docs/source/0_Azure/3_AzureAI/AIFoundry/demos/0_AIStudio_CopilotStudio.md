@@ -30,7 +30,7 @@ Last updated: 2026-01-29
 - [Quickstart: Create and deploy a copilot - Microsoft Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-get-started)
 - [Create Your Own Copilot Using Copilot Studio](https://techcommunity.microsoft.com/t5/educator-developer-blog/create-your-own-copilot-using-copilot-studio/ba-p/4174957)
 - [Publish a copilot to Azure Bot Service channels](https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-connect-bot-to-azure-bot-service-channels)
-- [Deciding between Copilot Studio and Azure Bot Services](https://learn.microsoft.com/en-us/microsoftteams/playbook/technology-choices/pvavsazurebot)
+- [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio) and [Microsoft 365 Agents SDK overview](https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/agents-sdk-overview)
 
 ## Overview 
 

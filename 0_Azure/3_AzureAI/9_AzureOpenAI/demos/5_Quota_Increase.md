@@ -16,7 +16,7 @@ Last updated: 2026-01-29
 - [Manage Azure OpenAI Service quota](https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/quota?tabs=rest)
 - [Azure OpenAI Service models](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models)
 - [Strategies for Optimizing High-Volume Token Usage with Azure OpenAI](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/strategies-for-optimizing-high-volume-token-usage-with-azure/ba-p/4007751)
-- [Azure OpenAI Service Multitenant Load Balancing and TPM Handling](https://learn.microsoft.com/en-us/samples/azure-samples/shared-azure-openai-tpm/azure-openai-service-multitenant-load-balancing-and-tpm-handling/)
+- [Azure OpenAI Service Multitenant Load Balancing and TPM Handling](https://github.com/Azure-Samples/shared-azure-openai-tpm)
 
 </details>
 

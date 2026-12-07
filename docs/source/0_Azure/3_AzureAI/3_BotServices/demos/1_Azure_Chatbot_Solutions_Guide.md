@@ -13,7 +13,7 @@ Last updated: 2026-01-29
 ## Wiki 
 
 - [Add a copilot to Azure Bot Service channels](https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-connect-bot-to-azure-bot-service-channels)
-- [Deciding between Copilot Studio and Azure Bot Services](https://learn.microsoft.com/en-us/microsoftteams/playbook/technology-choices/pvavsazurebot)
+- [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio) and [Microsoft 365 Agents SDK overview](https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/agents-sdk-overview)
 - [Choose the right chatbot solution for your use case](https://learn.microsoft.com/en-us/azure/bot-service/bot-overview?view=azure-bot-service-4.0)
 - [Azure AI Health Bot helps create copilot experiences with healthcare](https://azure.microsoft.com/en-us/blog/azure-ai-health-bot-helps-create-copilot-experiences-with-healthcare-safeguards/)
 - [Create Generative AI solutions with Power Virtual Agents and Azure](https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/create-generative-ai-solutions-with-power-virtual-agents-and-azure-openai-services/)
