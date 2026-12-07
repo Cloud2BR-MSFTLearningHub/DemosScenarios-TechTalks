@@ -11,7 +11,7 @@ Last updated: 2026-01-29
 
 ----------
 
-> Bulk upload glossary terms from the classic Purview to the new Unified Catalog
+> Historical walkthrough for existing Purview governance customers. The portal screenshots describe an earlier classic-to-Unified Catalog experience; they are not instructions for migrating to Fabric.
 
 
 <details>
@@ -33,7 +33,6 @@ Last updated: 2026-01-29
 <summary><b>Table of Content </b> (Click to expand)</summary>
 
 - [Prerequisites](#prerequisites)
-- [Create a Microsoft Purview Account](#create-a-microsoft-purview-account)
 - [Uploading Glossary Terms - Classic Purview](#uploading-glossary-terms---classic-purview)
 - [Downloading Glossary Terms - Classic Purview](#downloading-glossary-terms---classic-purview)
 - [How to transition data to - new Microsoft Purview portal](#how-to-transition-data-to---new-microsoft-purview-portal)
@@ -41,33 +40,9 @@ Last updated: 2026-01-29
 </details>
 
 ## Prerequisites
-1. **Microsoft Entra Tenant**:
-   - Ensure you have a Microsoft Entra tenant associated with your subscription.
-   - Required roles: Information Protection Administrator, Power BI Administrator (if scanning Power BI tenants).
-2. **Azure Subscription**: You need an active Azure subscription. If you don't have one, create a free subscription.
-3. **Resource Providers**: Register the following resource providers in your Azure subscription:
-     - `Microsoft.Storage`
-     - `Microsoft.EventHub` (optional)
-     - `Microsoft.Purview`
-
-        <img width="550" alt="image" src="https://github.com/user-attachments/assets/89697e6d-464b-4ec9-be5e-7539807cc26b" />
-
-        <img width="550" alt="image" src="https://github.com/user-attachments/assets/7603bd96-6b6a-40b2-9d4f-4fdffba15681" />
-
-## Create a Microsoft Purview Account
-1. **Navigate to Azure Portal**: Go to the Azure portal and search for `Microsoft Purview`.
-
-     <img width="550" alt="image" src="https://github.com/user-attachments/assets/9ebaf4cb-38cb-4285-8786-f286107a983b" />
-
-2. **Create Purview Account**: Click on "Create" and fill in the required details.
-    - Subscription
-    - Resource Group
-    - Purview Account Name
-    - Region
-    
-        <img width="550" alt="image" src="https://github.com/user-attachments/assets/0ab094df-3040-493e-9912-affb635371fe" />
-
-3. **Configure Event Hub (Optional)**: If you plan to use an existing Event Hubs namespace, configure it during account creation.
+Use an existing eligible governance account and verify the glossary permissions in
+the [classic import and export guidance](https://learn.microsoft.com/en-us/purview/legacy/how-to-import-export-glossary).
+New Purview data governance accounts can no longer be created.
 
 ## Uploading Glossary Terms - (Classic Purview)
 
@@ -122,7 +97,7 @@ Last updated: 2026-01-29
 ## How to transition data to - (new Microsoft Purview portal)
 
 > [!IMPORTANT]
-> The `data appears to have migrated seamlessly`. Please follow the steps below to `locate the glossary terms you created in the classic Purview portal within this new portal`. 
+> These historical steps show where terms appeared in one Unified Catalog experience. Validate the terms and metadata in your own existing account; they do not establish that the terms have migrated to Fabric.
 
 1. Switch to new portal:
 
@@ -140,7 +115,7 @@ Last updated: 2026-01-29
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/9f9fc5b2-13af-4531-a421-5f0ae5d16c1d" />
       
-5. You can click on the terms and perform all related actions with these glossary terms. Therefore, there is no need to migrate them as they are already reflected.
+5. Inspect the terms and verify their definitions and metadata. Follow Microsoft's current governance transition guidance to assess the separate migration to Fabric.
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/1a037ed1-e10a-4f78-97c4-0d55836f1b3e" />
 
