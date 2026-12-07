@@ -1,5 +1,7 @@
 # Comprehensive Guide to Azure-Based Chatbot Solutions
 
+> **Historical integrations:** LUIS and QnA Maker are retired. The Bot Framework SDK and Emulator are archived and no longer maintained; SDK support tickets ended December 31, 2025. For current options, review Microsoft's [language migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) and [Bot Framework SDK guidance](https://learn.microsoft.com/en-us/azure/bot-service/bot-service-resources-links-help?view=azure-bot-service-4.0). The SDK's lifecycle does not mean all Azure Bot Service components have retired.
+
 Costa Rica
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)

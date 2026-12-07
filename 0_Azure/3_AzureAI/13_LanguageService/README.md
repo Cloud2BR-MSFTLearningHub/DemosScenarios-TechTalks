@@ -1,6 +1,6 @@
 # Language Service - Overview 
 
-> **Retired services:** LUIS runtime and authoring endpoints are retired, and QnA Maker has also been retired. Entries below that refer to these products are historical, not available services. See Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) for conversational language understanding and custom question answering.
+> **Retired services:** LUIS runtime and authoring endpoints, QnA Maker, and Anomaly Detector are retired. Entries below that refer to these products are historical, not available services. See Microsoft's [language migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) and [Anomaly Detector notice](https://learn.microsoft.com/en-us/azure/ai-services/anomaly-detector/overview). The broader service-kind list below is historical and is not a current product catalog.
 
 Costa Rica
 

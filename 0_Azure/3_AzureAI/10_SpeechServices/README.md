@@ -1,6 +1,6 @@
 # Speech Services
 
-> **Historical voice-assistant example:** The example below uses LUIS, whose runtime and authoring endpoints have retired. Do not follow its LUIS setup steps for a new solution; see Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) and [conversational language understanding](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview).
+> **Historical voice-assistant example:** The example below uses LUIS, whose runtime and authoring endpoints have retired. Do not follow its LUIS setup steps for a new solution; see Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) and [conversational language understanding](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview). The Bot Framework SDK and Emulator are archived and no longer maintained; SDK support tickets ended December 31, 2025. See [Microsoft's SDK guidance](https://learn.microsoft.com/en-us/azure/bot-service/bot-service-resources-links-help?view=azure-bot-service-4.0).
 
 Costa Rica
 

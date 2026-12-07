@@ -1,5 +1,7 @@
 # Custom Vision
 
+> **Upcoming retirement:** Microsoft states that Custom Vision retires on September 25, 2028. Existing customers should plan their transition using Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/migration-options); alternatives depend on the scenario.
+
 Costa Rica
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)

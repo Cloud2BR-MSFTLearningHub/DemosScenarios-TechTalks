@@ -1,4 +1,6 @@
 # Computer Vision
+
+> **Upcoming retirement:** The Azure Vision Image Analysis API retires on September 25, 2028. This notice applies to Image Analysis, not every vision capability; review Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/migration-options) for alternatives appropriate to your workload.
  
 Costa Rica
 
