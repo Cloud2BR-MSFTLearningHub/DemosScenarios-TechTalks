@@ -30,36 +30,25 @@ Last updated: 2026-01-29
 
 From [Microsoft official documentation](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/how-to/provisioned-throughput-onboarding#model-independent-quota)
 
-> Explanation:
+## Estimate workload before sizing
 
-- **PTUs**: Provisioned Throughput Units represent the capacity of tokens that can be processed per minute.
-- **Calls per Minute**: The number of API calls that can be made per minute.
-- **Tokens in Prompt**: The number of tokens in the input prompt for each call.
-- **Tokens in Response**: The number of tokens in the model's response for each call.
-- **Tokens per Minute (TPM)**: The total number of tokens processed per minute, calculated as:
-
-1. **Tokens per Minute**: Calculate the total tokens per minute:
+PTUs represent provisioned model-processing capacity, not a fixed number of
+tokens per minute. A simple estimate of raw token volume is:
 
 $$
 \text{TPM} = \text{Calls per Minute} \times (\text{Tokens in Prompt} + \text{Tokens in Response})
 $$
 
-2. **Provisioned Throughput Units**: 
+For example, 100 requests per minute averaging 1,000 input and 500 output
+tokens use approximately 150,000 raw tokens per minute. This is **not** a PTU
+conversion: output and input tokens have different processing costs, which vary
+by model. Use Microsoft's [provisioned sizing guidance](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/provisioned-throughput-sizing)
+and current capacity calculator with your model, deployment type, request rate,
+input/output sizes, and workload mix. Validate with realistic load tests.
 
-$$
-\text{PTUs} = \frac{\text{TPM}}{\text{Tokens per PTU per Minute}}
-$$
-
-Where:
-- **TPM** = Total tokens you want to process per minute
-- **Tokens per PTU per Minute** = Depends on the model (e.g., 3,000 tokens/min for GPT-4.1 or GPT-4.1 Mini)
-
-> E.g
-> If you want to process **150,000 tokens per minute** using GPT-4.1:
-
-$$
-\text{PTUs} = \frac{150{,}000}{3{,}000} = 50
-$$
+Quota does not guarantee available deployment capacity. Check model and region
+availability, minimum deployment sizes, and pricing before purchasing a
+reservation.
 
 ## Provisioned Capacity Calculator
 

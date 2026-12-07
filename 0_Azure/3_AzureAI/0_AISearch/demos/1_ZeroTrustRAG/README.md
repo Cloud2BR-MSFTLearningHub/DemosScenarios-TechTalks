@@ -11,6 +11,10 @@ Last updated: 2026-01-29
 
 > For Azure AI Search and OpenAI in a Retrieval-Augmented Generation (RAG) setup, find below an example of how these components are interconnected within a secure Azure environment.
 
+> This is a conceptual illustration, not proof of a private or Zero Trust
+> deployment. Confirm the current accelerator architecture and validate every
+> identity, network path, data permission, and public-access setting.
+
 <details>
 <summary><b> References </b> (Click to expand)</summary>
    
@@ -42,7 +46,13 @@ From [Microsoft Security](https://www.microsoft.com/en-us/security/business/zero
    - **AI-services-subnet**: Hosts AI-related services.
    - **app-service-subnet**: Hosts application services.
 6. **VM for Data Science**: A virtual machine used for data science tasks within the AI-services-subnet.
-7. **App Service Plan and Web App**: Part of the app-service-subnet, used to host web applications.
+7. **App Service Plan and Web App**: Host the application; VNet integration and private endpoints are separate network configurations.
+
+An inbound [private endpoint for Search](https://learn.microsoft.com/en-us/azure/search/service-create-private-endpoint)
+does not by itself disable its public endpoint or make indexer connections private.
+For supported outbound sources, evaluate [shared private links](https://learn.microsoft.com/en-us/azure/search/search-indexer-howto-access-private),
+including tier, destination, DNS, and approval requirements. Apply least-privilege
+identity and document-level authorization independently of network controls.
 
 ## Workflow in Zero Trust Architecture
 
@@ -58,7 +68,7 @@ From [Microsoft Security](https://www.microsoft.com/en-us/security/business/zero
 
 1. **User Interaction**: The user initiates a request from their device.
 2. **Azure Front Door and WAF**: The request is routed through Azure Front Door and Web Application Firewall (WAF) for initial security checks.
-3. **App Service (Frontend)**: The request reaches the frontend application hosted on Azure App Service via a private endpoint.
+3. **App Service (Frontend)**: The application receives the request through the configured origin connection; verify the Front Door and private-link configuration for the chosen deployment.
 4. **Orchestrator (Azure Function)**: The frontend communicates with an orchestrator function within the VNet, which manages the flow of data.
 5. **Database Access**: The orchestrator accesses Azure Cosmos DB to retrieve conversation history.
 6. **Vector Embedding**: The orchestrator requests Azure OpenAI to generate vector embeddings from the user’s query.
