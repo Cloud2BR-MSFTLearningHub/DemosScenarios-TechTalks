@@ -28,6 +28,8 @@ Last updated: 2026-01-29
 
 ## Control Plane
 
+> Microsoft now calls this experience **Foundry governance**. Coverage and enforcement vary by workload and configuration; integrations such as Purview and Defender are not universally required or automatically enabled. See the [current governance overview](https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview).
+
 > The Control Plane is the central management layer that governs how your AI agents operate across an enterprise. It does not execute model inference (that’s the data plane); instead, it provides visibility, governance, and orchestration for everything running in the data plane.
 > `Think of it as mission control for your AI ecosystem, where you set policies, monitor performance, and enforce compliance across thousands of agents.` Click here to read more about [Azure control plane and data plane](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/control-plane-and-data-plane), and [Microsoft Foundry architecture
 ](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/architecture?view=foundry-classic)
@@ -38,10 +40,10 @@ Based on [What is the Microsoft Foundry Control Plane?](https://learn.microsoft.
 
 | **Function**              | **Description**                                                                  | **Example Use Case**                                                                      |
 | ------------------------- | -------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| **Fleet-wide Operations** | Centralized management of all AI agents and services across environments.        | Update pricing logic for 500 retail agents in one click; scale agents during peak demand. |
+| **Fleet-wide Operations** | Visibility and management for supported assets across configured scopes.        | Review supported agent inventory and investigate operational issues. |
 | **Observability**         | Real-time monitoring of performance, cost, latency, and anomalies.               | Detect an agent making ungrounded recommendations and fix before customer impact.         |
 | **Governance & Control**  | Apply policies, guardrails, and compliance rules across the fleet.               | Restrict finance agents to approved datasets; block marketing agents from accessing PII.  |
-| **Security**              | Identity, access control, and threat protection integrated with Microsoft tools. | Revoke compromised agent credentials instantly using Entra Agent ID and Defender.         |
+| **Security**              | Identity, access control, and supported security integrations. | Investigate an agent identity and respond using configured controls.         |
 
 <img width="1904" height="830" alt="image" src="https://github.com/user-attachments/assets/29dcf372-c5ef-41d1-8d83-1ff44a4c723f" />
 
@@ -58,7 +60,7 @@ Based on [What is the Microsoft Foundry Control Plane?](https://learn.microsoft.
 
 `Foundry IQ ~ embedded RAG (Retrieval-Augmented Generation) layer for enterprise AI agents.`
 
-> **Foundry IQ** is Microsoft’s **enterprise knowledge layer** designed to power Retrieval-Augmented Generation (RAG) for AI agents. It connects agents to organizational data securely and efficiently, enabling them to retrieve, reason, and respond with grounded context. `Think of it as the “knowledge engine” for your AI ecosystem, where agents can access structured and unstructured data across multiple sources without manual integration.` Click here to read more about [Foundry IQ: Unlocking ubiquitous knowledge for agents](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-unlocking-ubiquitous-knowledge-for-agents/4470812)
+> **Foundry IQ** provides knowledge retrieval APIs for agents using knowledge bases and supported sources. Setup, permissions, network access, and feature availability vary by connector. See [What is Foundry IQ?](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-foundry-iq).
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/12d582fe-bd33-4444-8c99-f08194210424" />
 
@@ -66,10 +68,10 @@ Based on [What is the Microsoft Foundry Control Plane?](https://learn.microsoft.
 
 | **Capability**                         | **Description**                                                        | **Example Use Case**                                                                            |
 | -------------------------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| **Unified Data Access**                | Connects to OneLake, SharePoint, Fabric IQ, Snowflake, S3, and more.   | An agent retrieves product specs from SharePoint and pricing from Snowflake in one query.       |
-| **Automated Indexing & Vectorization** | Converts enterprise data into searchable embeddings automatically.     | HR documents and product catalogs indexed for semantic search without manual setup.             |
+| **Unified Data Access**                | Connects supported knowledge sources, including selected indexed and remote sources.   | An agent retrieves relevant content from configured sources.       |
+| **Automated Indexing & Vectorization** | Can process supported indexed sources after configuration.     | Configure indexing and embeddings for supported document sources.             |
 | **Advanced Query Planning**            | Breaks down complex queries into multi-step retrieval tasks.           | A compliance agent queries “latest GDPR policy impact on EU marketing” across multiple sources. |
-| **Secure Retrieval**                   | Enforces Purview sensitivity labels and access policies at query time. | Finance agent blocked from accessing confidential HR data during retrieval.                     |
+| **Secure Retrieval**                   | Supports permission-aware retrieval and sensitivity labels for applicable sources and configurations. | Configure and test authorization before exposing sensitive content.                     |
 | **Multimodal RAG**                     | Supports text, tables, and structured data for richer grounding.       | AI assistant combines text from policy docs and tables from Excel for a complete answer.        |
 
 <img width="1897" height="833" alt="image" src="https://github.com/user-attachments/assets/1f7b565a-1a28-42c9-b11c-6870fc194e1c" />
@@ -81,7 +83,7 @@ Based on [What is the Microsoft Foundry Control Plane?](https://learn.microsoft.
 >
 > **Data Plane Role**:
 > - Foundry IQ operates in the **data plane**, serving as the retrieval and grounding engine for agents.
-> - It works under governance from the **Control Plane**, which enforces compliance and security.
+> - Governance and enforcement depend on the configured services, policies, identities, and supported integrations; a management dashboard alone is not enforcement.
 
 <!-- START BADGE -->
 <div align="center">

@@ -29,19 +29,20 @@ Last updated: 2026-01-29
 
 ## Classic vs. New Foundry
 
+> Classic Foundry also includes enterprise security, evaluations, and agent capabilities. The comparison below is a historical simplification, not a feature matrix or guarantee that all resources, governance, or monitoring are automatically configured. Check current feature availability and preview status.
+
 > - Unified AI Platform: Combines `infrastructure, models, agents, and tools under one management layer`
 > - Enterprise Ready: `Built-in monitoring, tracing, evaluations, and compliance features`
 > - Agent Centric: Designed around `AI agents and workflows rather than just models`
 > - Developer-Friendly: Simplifies `project setup, resource management, and SDK/API usage`
 
-`Classic = LLM sandbox` <br/>
-`New = Agent platform with enterprise governance`
+Both experiences support model and agent development; their capabilities and portal workflows differ.
 
 | Aspect | Foundry (Classic) | Foundry (New) |
 |--------|------------------|---------------|
-| **Focus** | `LLM deployment & experimentation` → Classic Foundry was designed around large language models. Developers could explore different LLMs, fine‑tune them with custom data, and embed them into applications. It was essentially a sandbox for working with generative AI models, not a full enterprise agent platform. | `Agent-first workflows, governance, observability` → The new Foundry shifts from just hosting LLMs to managing **AI agents** that use LLMs as components. It emphasizes workflows, compliance, monitoring, and enterprise‑scale deployment. Models are still there, but they’re part of a larger agent ecosystem. |
-| **Portal Experience** | `Fragmented resource creation` → Users had to separately configure model endpoints, storage, and monitoring. | `Streamlined project creation & unified portal` → One project setup provisions everything needed for agents, models, and observability. |
-| **Governance** | `Limited enterprise controls` → Basic access and monitoring, but not deep compliance. | `Full enterprise setup: tracing, monitoring, evaluations` → Governance is built in, with dashboards for performance, compliance, and policy enforcement. |
+| **Focus** | Supports model and agent development and evaluation. | Emphasizes integrated model and agent development, operations, and governance. |
+| **Portal Experience** | Classic portal workflows and resource models. | New portal workflows; required resources and setup depend on the workload. |
+| **Governance** | Supports enterprise identity, security, and monitoring features. | Adds a centralized governance experience; controls require appropriate configuration and permissions. |
 | **Integration** | `Separate tools for models, apps, infra` → Developers had to stitch together SDKs and services. | `Unified under one platform (agents + models + tools)` → A cohesive environment where agents, models, and data connectors work seamlessly. |
 | **Evolution** | `Azure AI Foundry branding` → Focused on LLM experimentation within Azure. | `Microsoft Foundry rebrand (Ignite 2025)` → Signals the strategic pivot to enterprise AI agents and unified workflows. |
 
@@ -56,8 +57,8 @@ Last updated: 2026-01-29
 
 | Feature | Description | Key Benefits |
 |---------|-------------|--------------|
-| [Hosted Agents](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/concepts/hosted-agents?view=foundry&tabs=cli) | Build, test, and deploy agents without managing infrastructure. No need for Kubernetes or containers. Supports multi-agent orchestration with shared memory and tools. | Simplifies deployment, reduces infra overhead, enables complex agent ecosystems for enterprise workflows and internal copilots. |
-| [Model Router](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-router?view=foundry-classic#supported-underlying-models) | Routes requests across multiple models (OpenAI, Claude, Gemini, etc.). Automatically selects the best model for the task. Supports fallback and load balancing. | Optimizes performance and cost, ensures reliability, allows seamless switching between models without code changes. |
+| [Hosted Agents](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/concepts/hosted-agents?view=foundry&tabs=cli) | Deploy agent code in a managed hosting environment; check current container, networking, and preview requirements. | Reduces infrastructure management while retaining application responsibilities. |
+| [Model Router](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router) | Selects among supported models based on the configured routing mode and API. Supported models and preview features change. | Evaluate quality, cost, latency, and fallback behavior for your workload; no outcome is guaranteed. |
 | [BYO Model Gateway](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/how-to/ai-gateway?view=foundry) | Bring your own model (BYOM) from Hugging Face, Azure ML, or custom endpoints. Integrates with Foundry’s governance and observability stack. | Flexibility to use custom or proprietary models, hybrid cloud/on-prem strategies, unified monitoring and compliance. |
 | [One-Click Deployment to Microsoft 365](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/how-to/publish-copilot?view=foundry) | Deploy agents directly into Teams, Outlook, SharePoint, and other M365 apps. Includes low-code/no-code templates for internal copilots. Supports user identity, permissions, and organizational data access. | Rapid enterprise adoption, seamless integration with daily productivity tools, secure identity-aware deployments. |
 | [Built-in Observability](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/observability-in-foundry-control-plane-empowering-developers-to-evaluate-and-opt/4471107) | Native tracing, telemetry, and evaluation dashboards. Human-in-the-loop feedback tools. Agent memory inspection and optimization tracking. | Improves reliability, enables debugging and optimization, ensures agents meet performance and compliance standards. Useful refs: [Exercise 04: Observe model utilization in Microsoft Foundry](https://microsoft.github.io/TechWorkshop-L300-AI-Apps-and-agents/docs/04_observability_ai_foundry/04_observability_ai_foundry.html), [Agent tracing overview (preview)](https://learn.microsoft.com/en-us/azure/ai-foundry/observability/concepts/trace-agent-concept?view=foundry), [Observability in generative AI](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/observability?view=foundry-classic), [Continuously evaluate your AI agents (preview)](https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/continuous-evaluation-agents?view=foundry-classic) |
@@ -71,7 +72,7 @@ From [Bring your own AI gateway to Azure AI Agent Service (preview)](https://lea
 
 > **Core Idea**: In all three cases, your **Agent service** (inside AI Foundry) sends API calls to an **AI Gateway**, which then forwards those calls to the actual AI model resource. The difference is **where the gateway lives** and **which models it connects to**.
 
-**Common Pattern**: 
+**Illustrative pattern** (verify supported gateway APIs, authentication, deployment, and feature status in the linked documentation):
 - **Agent service → Gateway → AI Resource**
 - Gateway abstracts the complexity of multiple AI backends.
 - Endpoints are consistent (`GET /models`, `POST /chat/completions`), so your agent doesn’t change when you switch backends.
