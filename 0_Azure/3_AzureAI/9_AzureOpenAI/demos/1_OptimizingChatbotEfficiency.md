@@ -26,9 +26,9 @@ Last updated: 2026-01-29
       
 > Find below strategies to enhance process efficiency, these approaches can significantly reduce computational demands and enhance model efficiency in chatbot applications.
 
-- [Contextual Memory](#implement-contextual-memory-in-the-application): Implement a server-side system that retains conversation context. This allows for sending only new user requests to the model, with the server adding necessary context before the API call.
+- [Contextual Memory](#implement-contextual-memory-in-the-application): Retain conversation context on the server and include relevant context with each model request. The model still processes the context sent with the request.
 - **Prompt Compression**: Apply techniques to shorten the prompt by removing non-essential words, simplifying sentences, and concentrating on key context and instructions.
-- **Batch Processing**: For multiple queries, group them into a single API call to decrease request numbers and boost efficiency.
+- **Batch Processing**: For suitable asynchronous workloads, evaluate [Global Batch](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/batch); it has different latency and quota characteristics from interactive requests.
 - **Parameterization**: Use a parameterized format for prompts to allow dynamic input substitution, reducing prompt size while keeping it flexible.
 - **Preprocessing**: Clean and preprocess input data to eliminate unnecessary whitespace, punctuation, and formatting issues, optimizing prompt processing efficiency.
 
@@ -62,7 +62,7 @@ Last updated: 2026-01-29
 
 ## Implement Contextual Memory in the Application
 
-> To implement contextual memory, you'll need to store and manage the conversation context on the server. This way, you only have to send the user's most recent request with each request. Here's a step-by-step guide to getting started:
+> Store and manage conversation context on the server. The application retrieves and sends the relevant context along with the latest message; storing it does not automatically make it available to the model.
 
 - Set Up a Server: To store the conversation context. This can be done using a web server with a database.
 - Store Conversation Context: When a user sends a message, store the conversation context in a database. This context can include the user’s previous messages, the bot’s responses, and any other relevant information.
@@ -72,6 +72,8 @@ Last updated: 2026-01-29
 ### Example
 
 > Here’s a simplified example using Python and a database like Azure SQL. See the [Azure SQL Python quickstart](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-python-quickstart?view=azuresql&tabs=windows%2Csql-auth#add-code-to-connect-to-azure-sql-database). Azure OpenAI On Your Data retired on October 14, 2026; see Microsoft's [migration guidance and alternatives](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/use-your-data).
+
+> This is a minimal illustration, not production-ready conversation storage. Authenticate and authorize each user, isolate tenants and conversations, prevent concurrent updates from overwriting one another, define retention and deletion, and use managed identity or a secure secret store instead of embedding credentials.
 
 ```python
 import pyodbc
@@ -91,12 +93,7 @@ connection_string = (
 
 def get_db_connection():
     ## Establish a connection to the Azure SQL database.## 
-    try:
-        conn = pyodbc.connect(connection_string)
-        return conn
-    except pyodbc.Error as e:
-        print(f"Error connecting to database: {e}")
-        return None
+    return pyodbc.connect(connection_string)
 
 def create_table():
     ## Create the context table if it doesn't exist.## 
@@ -159,13 +156,16 @@ client = AzureOpenAI(
 deployment_name='REPLACE_WITH_YOUR_DEPLOYMENT_NAME'
 
 # Function to send prompt to the model
-# Send a completion call to generate an answer
+# Use a deployed model that supports chat completions.
 def send_to_model(prompt):
-    print('Sending a test completion job')
-    start_phrase = 'Write a tagline for an ice cream shop. '
-    response = client.completions.create(model=deployment_name, prompt=start_phrase, max_tokens=10)
-    print(start_phrase+response.choices[0].text)
-    return response.choices[0].text.strip()
+    response = client.chat.completions.create(
+        model=deployment_name,
+        messages=[{"role": "user", "content": prompt}],
+    )
+    content = response.choices[0].message.content
+    if content is None:
+        raise ValueError("The model returned no text content")
+    return content.strip()
 
 # Example usage
 user_id = "user123"
