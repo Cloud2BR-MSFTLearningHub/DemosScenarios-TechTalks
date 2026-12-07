@@ -25,11 +25,11 @@ Last updated: 2026-01-29
 
 </details>
 
-> The service offered several APIs:  
-- Image Moderation API: This API scanned images and detected potential adult and racy content.
-- Text Moderation API: This API scanned text content and returned profanity terms and personal data.
-- Video Moderation API: This API scanned videos and detected potential adult and racy content.
-- List Management API: This API allowed users to create and manage custom exclusion or inclusion lists of images and text.
+> The [current service overview](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview) describes text and image analysis, Prompt Shields, and other features. Results include harm categories and severity; applications choose their own thresholds and actions.
+>
+> **Retirement:** Analyze Multimodal, rapid custom categories, connected and disconnected containers, the embedded SDK, and groundedness detection retire on April 30, 2027. See the overview for affected features and alternatives; this does not retire the entire service.
+>
+> The architectures below are illustrative, not tested implementations. Application code must interpret results, route them to a workflow, handle failures, and apply review policies. Content Safety does not itself post results directly to Logic Apps or guarantee a safe/unsafe decision.
 
 
 > [!NOTE]
@@ -97,21 +97,7 @@ It can be used to review product listings and reviews, ensuring they adhere to p
 > 4. Set up Azure Logic Apps to receive the moderation report from Azure AI Content Safety.
 > 5. In Azure Logic Apps, define the actions to be taken based on the moderation report.
 > 
-> Code Snippet
-> Here's a code snippet for the Azure Function:
-> 
-> ```python
-> import azure.functions as func
-> from azure.ai.contentsafety import ContentSafetyClient
-> 
-> def main(myblob: func.InputStream):
->     client = ContentSafetyClient("<endpoint>", "<api_key>")
->     response = client.text_moderation(myblob.read().decode())
-> 
->     # Send moderation report to Logic Apps
->     # ...
-> ```
-> Please replace <endpoint> and <api_key> with your Azure AI Content Safety endpoint and API key.
+> For a supported client example, see Microsoft's [text analysis quickstart](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-text). Implement the Logic Apps handoff and threshold decisions separately; use approved credential management.
 
 ```mermaid
 sequenceDiagram

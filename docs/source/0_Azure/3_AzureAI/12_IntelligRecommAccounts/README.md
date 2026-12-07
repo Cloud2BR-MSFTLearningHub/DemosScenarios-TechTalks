@@ -1,5 +1,7 @@
 # Intelligent Recommendations Accounts
 
+> **Retired service:** Azure Intelligent Recommendations retired on March 31, 2026; Azure Personalizer retired on October 1, 2026. The examples below are historical and cannot be deployed as written. Assess alternatives against your requirements. See the [archived Intelligent Recommendations retirement notice](https://mc.merill.net/message/AZ484943) and [Microsoft's 2026 lifecycle list](https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026).
+
 Costa Rica
 
 [![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
@@ -9,7 +11,7 @@ Last updated: 2026-01-29
 
 ----------
 
-> When creating a new Intelligent Recommendations account: You can `create and manage Azure resources for Intelligent Recommendations` via the Intelligent Recommendations Azure Resource Manager (ARM) portal. You'll create three resources: `Account (Parent resource), Serving (Child resource), and Modeling (Child resource).`
+> Historically, Intelligent Recommendations accounts used account, serving, and modeling resources. Do not follow the resource creation or API examples below for a new solution.
 
 <details>
 <summary><b>Table of Content</b> (Click to expand)</summary>

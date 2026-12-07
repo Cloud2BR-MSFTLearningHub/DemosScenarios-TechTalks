@@ -13,21 +13,15 @@ Last updated: 2026-01-29
 
 <img width="709" alt="image" src="../../img/migrated-assets/ai-ml-overview-2.png">
 
-Key Features: 
-- Accelerates time to value.
-- Provides a unified experience for data engineering, data science, and business analysis.
-- Enables data warehousing and data virtualization scenarios.
-- Extends T-SQL to address streaming and machine learning scenarios. 
-- Integrates AI with SQL by using machine learning models to score data.
-- Allows data engineers to use a code-free visual environment for managing data pipelines.
-- Automates query optimization.
-- Seamlessly integrates with Power BI, CosmosDB, and AzureML.
-- Develop with confidence.
-- Design responsibly.
-- Take advantage of key features for the full ML lifecycle. 
+Azure Machine Learning helps teams develop, train, deploy, monitor, and manage
+machine learning models. It supports shared workspaces, compute, data and
+environments, as well as notebooks, automated ML, visual pipelines, and MLOps.
+Data warehousing, T-SQL streaming, and database query optimization are not
+inherent Azure Machine Learning capabilities.
 
-Creating a new Azure Machine Learning Platform account: 
-- You can create and manage Azure resources for Azure Machine Learning Platform via the Azure portal. 
+Start with the [Azure Machine Learning overview](https://learn.microsoft.com/en-us/azure/machine-learning/overview-what-is-azure-machine-learning)
+and [workspace setup](https://learn.microsoft.com/en-us/azure/machine-learning/quickstart-create-resources).
+Review identity, networking, data access, region, and compute costs before deployment.
 
 <!-- START BADGE -->
 <div align="center">
