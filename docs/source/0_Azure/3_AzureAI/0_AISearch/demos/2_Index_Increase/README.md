@@ -67,7 +67,7 @@ Last updated: 2026-01-29
 
 <img width="740" height="278" alt="image" src="https://github.com/user-attachments/assets/457fb7d2-9d9c-478c-b1cf-20bdfe25c76e" />
 
-> - [Semantic ranker](https://learn.microsoft.com/en-us/azure/search/semantic-search-overview) = a component that improves relevance by applying transformer-based semantic understanding on top of BM25 results. `Semantic ranker is a tool for better search, enhancing keyword matches with contextual meaning.`
+> - [Semantic ranker](https://learn.microsoft.com/en-us/azure/search/semantic-search-overview) reranks an initial BM25- or RRF-ranked result set using text. It can improve relevance but cannot retrieve results missing from that initial set.
 
 <img width="710" height="399" alt="image" src="https://github.com/user-attachments/assets/7231be89-5aa0-4c63-9532-c232073a4b95" />
 
@@ -92,13 +92,13 @@ Last updated: 2026-01-29
 
 ## Why quotas differ? 
 
-- AI Search indexes are like the physical catalog cards: `you can only fit so many in a system before it breaks. That’s why Microsoft enforces hard caps (e.g., 1,000 in S3 HD).`
-- LLM quotas are like the number of questions you can ask the librarian per minute: `Microsoft can increase that by assigning more staff (GPU compute). It’s flexible throughput, not a structural limit.`
+- Search index limits vary by tier and configuration. Check the current [service limits](https://learn.microsoft.com/en-us/azure/search/search-limits-quotas-capacity); S3 HD limits are per partition as well as per service.
+- Model quotas govern deployment throughput or capacity. An increase can be requested, but approval and physical capacity are not guaranteed.
     
     | **Service** | **Limit Type** | **Why It’s Fixed or Flexible** |
     |-------------|----------------|--------------------------------|
-    | **Azure AI Search** | **Index limits (e.g., 1,000 in S3 HD)** | Each index is a heavy structural object tied to partitions and replicas. Allowing more would destabilize the cluster. Microsoft enforces hard caps to guarantee performance and reliability. |
-    | **Azure OpenAI (LLMs)** | **Quota limits (tokens per minute, requests per minute)** | These are throughput controls. Microsoft can allocate more GPU capacity to your tenant if approved. Quotas are “soft” limits that can be raised without changing the architecture. |
+    | **Azure AI Search** | **Index limits** | Limits depend on the tier and configuration; check current service limits. More indexes do not guarantee performance. |
+    | **Azure OpenAI (LLMs)** | **Quota limits** | Quota depends on model, deployment type, region, and subscription. An increase does not guarantee available deployment capacity. |
 
     > E.g: 
     
@@ -122,9 +122,9 @@ Last updated: 2026-01-29
 | **Domain‑Based Indexing** | 3–6 indexes across domains in one S3 service | 1 agent per domain; optional router agent | Logical isolation via filters | Organizes data by type, simplifies schema. Often combined with multi‑tenant design. Supports federated queries across domains. |
 | **Metadata Enrichment** | Same service/index count; focus on enrichment pipeline | Enrichment agent + SMEs | Logical isolation via metadata filters | Adds OCR, entity extraction, embeddings, canonical IDs. Fixes “missing info” issues. Enables hybrid keyword + vector search. Almost always paired with other approaches. |
 | **Partitions / Replicas Tuning** | Same service; scale partitions (storage) and replicas (QPS). Typical: 2–4 replicas, 2 partitions | No change | Same as base design | Improves performance and query completeness. Doesn’t increase index count. Used routinely once query load grows. |
-| **Multi‑Agent Orchestration** | Depends on index design; typically 1 router agent + 3–6 SME agents | Router agent + SMEs (invoices, contracts, compliance, catalogs) | Logical isolation enforced at agent layer | Router inspects query, selects SME agent, applies tenant filters. Useful for complex B2B SaaS with diverse domains. Adoption is early but promising. |
+| **Multi‑Agent Orchestration** | Depends on index design; typically 1 router agent + 3–6 SME agents | Router agent + SMEs (invoices, contracts, compliance, catalogs) | Depends on independently enforced authorization | A router may select an agent, but model or agent behavior alone is not a security boundary. Enforce tenant authorization in trusted application and retrieval layers. |
 | **Hybrid Model** | Example: 1 S3 HD service for ~50 large tenants (dedicated indexes) + 1 S3 service with 3 shared indexes for ~1,450 smaller tenants | Router agent + SME agents | Mixed: strong isolation for top tenants, logical for long tail | Balances compliance with scalability. Requires routing logic to decide “dedicated vs shared.” Increasingly popular in B2B SaaS. |
-| **Multiple S3 HD Services** | For 1,500 tenants each needing dedicated indexes: 2 services (1,000 + 500). If tenants grow, plan 3 services | 1 router agent | Strong isolation per service | Needed only for strict compliance or >1,000 indexes. Higher operational overhead. Requires tenant→service→index registry. |
+| **Multiple S3 HD Services** | Depends on partition, service, and workload limits | Optional router | Depends on the service and access design | Consider for capacity or isolation needs. Check current limits, indexing and private-network support; multiple services increase operational overhead. |
 
 ## Examples 
 
@@ -137,7 +137,7 @@ Last updated: 2026-01-29
 <details>
 <summary><b> Multiple Plans Within a Single Document </b> (Click to expand)</summary>
 
-> **Result**: Retrieval only returns chunks from the correct plan variation, even if language overlaps.
+> **Goal**: Return relevant chunks for the authorized plan. Validate filter enforcement and retrieval quality; results are not guaranteed.
 
 > Problem:
 > - One document contains multiple plan variations (PPO, HDHP, POS).
@@ -157,7 +157,7 @@ Last updated: 2026-01-29
 >    - Tag each chunk with `planType` (PPO, HDHP, POS).  
 >    - Add `planId` or enrollment ID if available.  
 > 3. **Hybrid Retrieval (BM25 + Semantic)**  
->    - BM25 filters on `planType` or enrollment ID.  
+>    - Apply an authorized OData filter on `planType` or enrollment ID; BM25 scores text matches.  
 >    - Semantic search reranks within the correct plan subset.  
 > 4. **Agent Enforcement (Optional)**: SME agent for “plan retrieval” ensures queries only hit the enrolled plan.  
 
@@ -166,13 +166,13 @@ Last updated: 2026-01-29
 
 ```mermaid
 flowchart LR
-    A[Chunk by plan boundaries] --> B[Add planType / planId metadata] --> C[BM25 filter on planType] --> D[Semantic rerank within correct plan] --> E[Optional SME agent enforcement]
+    A[Chunk by plan boundaries] --> B[Add planType / planId metadata] --> C[Apply authorized plan filter] --> D[Semantic rerank within filtered results] --> E[Optional SME agent]
 ```
 
 <details>
 <summary><b> Different Documents for Different Plans That Share Standardized Language </b> (Click to expand)</summary>
 
-> **Result**: Retrieval returns the correct plan document, even if text is semantically similar across plans.
+> **Goal**: Retrieve relevant authorized plan documents even when language is similar. Validate results and access controls.
   
 > **Problem**:
 > - Each plan has its own document.  
@@ -188,7 +188,7 @@ flowchart LR
 >    - Add `planId`, `effectiveDate`, `coverageLevel` to each document.  
 >    - Index numeric values (deductibles, copays) as structured fields.  
 > 2. **Hybrid Retrieval (BM25 + Semantic)**  
->    - BM25 anchors retrieval on exact numeric values and planId.  
+>    - Use structured filters for plan identifiers and numeric values; BM25 scores text matches.  
 >    - Semantic search reranks for contextual similarity.  
 > 3. **Agent Enforcement (Optional)**: SME agent for “plan comparison” ensures queries include numeric filters.  
 
@@ -196,7 +196,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A[Add planId + numeric metadata] --> B[Index numeric values as structured fields] --> C[BM25 filter on planId/numeric values] --> D[Semantic rerank for context] --> E[Optional SME agent enforcement]
+    A[Add planId + numeric metadata] --> B[Index numeric values as structured fields] --> C[Apply authorized structured filters] --> D[Semantic rerank for context] --> E[Optional SME agent]
 ```
 
 ## How to integrate vector embedding 
