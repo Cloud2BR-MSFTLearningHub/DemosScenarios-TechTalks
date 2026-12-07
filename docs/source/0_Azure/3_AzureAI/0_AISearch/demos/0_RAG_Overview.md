@@ -57,6 +57,8 @@ Last updated: 2026-01-29
 
 ## Overview 
 
+> RAG can improve grounding, but it does not guarantee current, correct, or authorized answers. Freshness depends on ingestion and source updates; evaluate retrieval, citations, security, and generated responses for your workload.
+
 | **Step**       | **Description**                                                                                                                                                                                                 |
 |----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Retrieval**  | The system retrieves relevant documents or pieces of information from a knowledge base or external data source based on the input query. This step ensures that the model has access to up-to-date and specific information that can enhance the response. |
@@ -83,15 +85,15 @@ graph LR
 
 | **Aspect**                | **Traditional Methods**                                                                 | **RAG Pattern**                                                                                   |
 |---------------------------|-----------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| **Model Type**            | Static, pre-trained models that rely on historical data. These models do not update dynamically and can become outdated. | Dynamic integration of retrieval and generative models, allowing for real-time data updates, keeping responses current and relevant. |
-| **Data Freshness**        | Relies on pre-trained data, which may not reflect the latest information.                | Retrieves the most recent data from external sources, ensuring up-to-date information.            |
-| **Context Understanding** | Often lacks the ability to fully understand the context of a query, leading to less accurate results. | Enhances context understanding by incorporating real-time information retrieval, providing richer context for responses. |
+| **Model Type**            | Pre-trained models can become outdated without additional context. | Integrates retrieval with generation; freshness depends on the source and indexing pipeline. |
+| **Data Freshness**        | Relies on pre-trained data, which may not reflect the latest information.                | Can retrieve external data, subject to source and index freshness.            |
+| **Context Understanding** | Responses depend on the prompt and model. | Retrieved passages can provide additional context when they are relevant and accessible. |
 | **Retrieval Techniques**  | Uses keyword matching techniques like BM25 and TF-IDF, which may not capture the semantic meaning of queries. | Employs advanced semantic search techniques that better understand the intent behind queries, leading to more relevant results. |
-| **Accuracy**              | May struggle with understanding context and semantic meaning, resulting in less accurate responses. | Improves accuracy by grounding responses in verified external knowledge, reducing the likelihood of errors. |
-| **Risk of Hallucinations**| Higher risk of generating incorrect information as responses are based solely on training data. | Reduces this risk by grounding responses in real-time, verified information from external sources. |
+| **Accuracy**              | Can produce incorrect responses. | Relevant context can help, but sources and responses must be evaluated. |
+| **Risk of Hallucinations**| Models can generate unsupported information. | Grounding can reduce this risk but does not eliminate it. |
 | **Flexibility**           | Limited to specific data types and formats, which can restrict their applicability.      | Capable of handling various data types, including text, images, and videos, making it more versatile. |
-| **Adaptability**          | Requires extensive retraining to incorporate new information, which can be time-consuming and costly. | More adaptable as it integrates real-time data without the need for frequent retraining.           |
-| **Cost Efficiency**       | Can be resource-intensive due to the need for frequent retraining and large labeled datasets. | More cost-effective as it minimizes the need for extensive retraining and leverages existing data sources. |
+| **Adaptability**          | Updating model knowledge can require additional context or model changes. | Updated sources can be retrieved without retraining, subject to indexing delays.           |
+| **Cost Efficiency**       | Cost varies by model and workload. | Retrieval, indexing, storage, and model inference add costs; compare alternatives for the workload. |
 | **Applications**          | Suitable for basic search and static content generation.                                | Ideal for complex applications such as healthcare, customer support, and content creation, where up-to-date and contextually relevant information is crucial. |
 
 ## Search Service 
@@ -318,7 +320,7 @@ Search with Semantic Ranker: <br/>
             {
               "@odata.type": "#Microsoft.Skills.Vision.OcrSkill",
               "description": "Extract text from images",
-              "context": "/document",
+              "context": "/document/normalized_images/*",
               "inputs": [
                 {
                   "name": "image",
@@ -332,17 +334,14 @@ Search with Semantic Ranker: <br/>
                 }
               ]
             }
-          ],
-          "cognitiveServices": {
-            "@odata.type": "#Microsoft.Azure.Search.CognitiveServicesByKey",
-            "description": "mycogsvcs",
-            "key": ""
-          }
+          ]
         }
         ```
   - If needed, you can click `+ Add new skill` to add a new template to the skillset:
 
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/7131d5af-533e-4a68-b5eb-d5d0c7e995fa">
+
+   - Configure image extraction, output mappings, and any required billable AI services resource as described in the [OCR skill documentation](https://learn.microsoft.com/en-us/azure/search/cognitive-search-skill-ocr). The snippet alone is not a complete deployment.
 
 2. **Create Indexer**:
    - Configure an indexer to use the skillset and specify the data source and target index.
@@ -373,14 +372,14 @@ Search with Semantic Ranker: <br/>
 
 Here's how it works:
 1. **Skill Parameters**:
-   - **detectOrientation**: Detects the orientation of the image.
+   - **detectOrientation**: A compatibility setting that applies only to the legacy OCR version.
    - **defaultLanguageCode**: Specifies the language of the input text.
 2. **Skill Inputs**: `image` The image field from which text is to be extracted.
 3. **Skill Outputs**:
    - **text**: The plain text extracted from the image.
    - **layoutText**: Structured text with information about the location of the text in the image.
 4. **Execution**:
-   - The OCR skill uses machine learning models from Azure AI Vision to recognize printed and handwritten text in various image formats (JPEG, PNG, BMP, TIFF).
+   - The OCR skill recognizes printed and handwritten text in supported image formats. Microsoft is transitioning processing from Azure Vision to Document Intelligence; availability and billing depend on when the update reaches the service.
    - The extracted text is added to the enrichment tree and can be used for further processing or directly indexed.
 
 ## Schedulers 
@@ -393,22 +392,11 @@ Here's how it works:
 | **Start Time**      | You can specify a start time for the scheduler in UTC. If omitted, the current time is used. This allows you to control when the first execution occurs.                                                                 |
 | **Use Cases**       | Schedulers are beneficial in scenarios where: <ul><li>Source data is frequently updated, and you want the indexer to process these changes automatically.</li><li>The dataset is very large, requiring a recurring schedule to index all content gradually.</li><li>Multiple sources are used to populate an index, and you need to stagger the indexing jobs to avoid conflicts.</li></ul> |
 | **Configuration**   | You can configure schedules through the Azure portal, REST APIs, or Azure SDKs. In the portal, you can set the schedule by navigating to the indexer's settings and choosing the desired interval and start time. |
-| **Behavior**        | Once an indexer is scheduled, it will continue to run at the specified intervals until the schedule is cleared or the indexer is disabled. If an indexer is still running when the next scheduled execution time arrives, the pending execution is postponed until the current job finishes. |
+| **Behavior**        | If an indexer is still running at a scheduled start, that occurrence is normally skipped and the next run waits for a later scheduled occurrence. Runs may also be delayed or queued in exceptional conditions. See [scheduling behavior](https://learn.microsoft.com/en-us/azure/search/search-howto-schedule-indexers). |
 
 ## Cost examples 
 
-> General idea of the costs associated with different tiers and features in Azure AI Search. For a more precise estimate, you can use the [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/details/search/) to input your expected usage and get a detailed cost breakdown.
-
-| **Tier**                  | **Cost**                  | **Features**                                                                                          | **Use Case**                                                                                         |
-|---------------------------|---------------------------|-------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
-| **Free Tier**             | \$0/month                 | Limited to 3 indexes, 50 MB storage, basic search capabilities                                        | Ideal for small projects or testing purposes                                                         |
-| **Basic Tier**            | \$73.73/month per SU      | Up to 15 indexes, 15 GB storage, moderate search capabilities                                         | Suitable for small to medium-sized applications with moderate search requirements                    |
-| **Standard S1 Tier**      | \$245.28/month per SU     | Up to 50 indexes, 160 GB storage, enhanced search capabilities                                        | Ideal for medium to large applications needing robust search functionality                           |
-| **Standard S2 Tier**      | \$981.12/month per SU     | Up to 200 indexes, 512 GB storage, high-performance search capabilities                               | Suitable for large applications with high search demands and large datasets                          |
-| **Standard S3 Tier**      | \$1,962.24/month per SU   | Up to 200 indexes (or 1,000 in high-density mode), 1 TB storage, premium search capabilities          | Best for enterprise-level applications with extensive search needs and very large datasets           |
-| **Storage Optimized L1**  | \$2,802.47/month per SU   | Up to 10 indexes, 2 TB storage, optimized for large-scale storage and search                          | Ideal for applications requiring extensive storage and optimized search performance                  |
-| **Storage Optimized L2**  | \$5,604.21/month per SU   | Up to 10 indexes, 4 TB storage, maximum storage optimization                                          | Suitable for applications with massive storage needs and high search performance requirements        |
-| **Additional Costs**      |                    | <ul><li>**Custom Entity Lookup**: \$1 per 1,000 text records for the first million records, with decreasing rates for higher volumes</li><li>**Image Extraction**: \$1 per 1,000 images for the first million images, with decreasing rates for higher volumes</li><li>**Semantic Ranker**: First 1,000 requests per month are free, then \$1 per 1,000 additional requests</li></ul> | Applicable for specific advanced features and additional processing needs                            |
+> Pricing and limits vary by region, tier, service configuration, and feature. Use the current [Search pricing page](https://azure.microsoft.com/en-us/pricing/details/search/), [service limits](https://learn.microsoft.com/en-us/azure/search/search-limits-quotas-capacity), and [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/). Include search units, semantic ranker, enrichment, storage, networking, and model usage as applicable.
 
 ## Zero Trust 
 

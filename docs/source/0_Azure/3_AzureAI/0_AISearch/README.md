@@ -9,7 +9,7 @@ Last updated: 2026-01-29
 
 ----------
 
-> Built-in indexers are available for `Azure Cosmos DB, Azure SQL Database, Azure Blob Storage, and Microsoft SQL Server hosted in Azure Virtual Machines`. Use Azure `Data Factory`, with more than 80 connectors, or `Azure Logic Apps` to connect to your data source. Alternatively, push data into an Azure AI Search index, which has no restrictions on data source type.
+> Built-in indexers support selected data sources; see the [current indexer overview](https://learn.microsoft.com/en-us/azure/search/search-indexer-overview). Applications can also push supported documents into an index. The architectures below are illustrative and require implementation, authorization, security, and operational validation.
 
 ![image](../../img/migrated-assets/ai-search-sdlc.png)
 
@@ -87,7 +87,7 @@ graph LR
 > 2. **Azure AI Search:** This is the core service that enables the search functionality. It creates an index of all the documents stored in the Blob Storage. <br/>
 > 3. **AI Enrichment:** Azure AI Search uses built-in AI capabilities to extract more insights from the documents. It can extract key phrases, recognize entities, and more. This enriched data is also stored in the search index. <br/>
 > 4. **Search Application:** The company builds a search application that uses the Azure AI Search service. Employees can use this application to search the knowledge base. They can perform full-text search, get highlighted results, and even see document previews. <br/>
-> 5. **Azure Active Directory:** To ensure secure access to the documents, the search application integrates with Azure Active Directory. This way, only authorized employees can search and view the documents. <br/>
+> 5. **Microsoft Entra ID:** Authenticate users and services, then enforce document-level authorization in the retrieval design. Authentication alone does not ensure that search results respect each user's permissions. <br/>
 > 6. **Azure Monitor and Azure Application Insights:** These services are used to monitor the performance of the search application and to get insights about its usage. This helps the company to continuously improve the search experience for its employees. <br/>
 
 > This setup allows the company to facilitate content discovery and retrieval for its employees, enhancing productivity and efficiency. It's a great example of how Azure AI Search can be used in the context of content and document management. <br/>
@@ -117,7 +117,7 @@ In this diagram:
 - **Azure AI Search** creates an index of all the documents stored in the Blob Storage.
 - **AI Enrichment** uses built-in AI capabilities to extract more insights from the documents.
 - **Search Application** is built by the company and uses the Azure AI Search service. Employees use this application to search the knowledge base.
-- **Azure Active Directory** ensures secure access to the documents, so only authorized employees can search and view the documents.
+- **Microsoft Entra ID** supplies identities; the application and retrieval design must also enforce document-level access.
 - **Azure Monitor** and **Azure Application Insights** are used to monitor the performance of the search application and to get insights about its usage.
 
 ## Enterprise Search - Azure AI Search:
@@ -156,9 +156,10 @@ def main(mytimer: func.TimerRequest) -> None:
 > 3. **Search**: With the data indexed, you can now implement the search experience. Azure AI Search provides a robust REST API and SDKs for popular programming languages.
 ```python
 # Example of using the Python SDK to search
+from azure.identity import DefaultAzureCredential
 from azure.search.documents import SearchClient
 
-client = SearchClient("<endpoint>", "<index name>", "<api key>")
+client = SearchClient("<endpoint>", "<index name>", DefaultAzureCredential())
 results = client.search(search_text="example query")
 ```
 > 4. **User Interface**: Finally, you need a user interface for users to interact with. This could be a web application, a mobile app, or even a chatbot. The UI sends queries to Azure AI Search and displays the results. <br/> 
@@ -270,7 +271,7 @@ graph TB
 > - **Azure Blob Storage**: Store raw multimedia content such as videos, audio files, news articles, blogs, and podcasts.
 > 
 > 2. Content Processing
-> - **Azure Media Services**: Extract metadata and transcripts from video and audio files.
+> - **Azure AI Video Indexer**: Evaluate its supported video and audio insights for metadata and transcripts.
 > - **Azure Cognitive Services**: Extract key phrases, entities, and sentiment from news articles and blogs.
 > 
 > 3. Indexing
@@ -280,7 +281,7 @@ graph TB
 > - **Azure AI Search**: Implement full-text search over the indexed content. It supports faceted navigation, filters, and sorting to enhance content discovery.
 > 
 > 5. Personalized Recommendations
-> - **Azure Personalizer**: Use reinforcement learning to provide personalized recommendations for movies, music, and TV shows based on user behavior.
+> - **Recommendation application**: Evaluate an appropriate supported recommendation solution. Azure Personalizer retired on October 1, 2026.
 > 
 > 6. User Interface
 > - **Web App / Mobile App**: A user-friendly interface where users can search for and discover content, and receive personalized recommendations.
@@ -290,10 +291,10 @@ graph TB
 ```mermaid
 graph LR
     A[Azure Blob Storage]
-    B[Azure Media Services]
+    B[Azure AI Video Indexer]
     C[Azure Cognitive Services]
     D[Azure AI Search]
-    E[Azure Personalizer]
+    E[Recommendation application]
     F[Web App / Mobile App]
     A --> B
     A --> C
@@ -406,7 +407,7 @@ graph LR
 > 2. Azure Functions are triggered whenever there is new data in Blob Storage. These functions process the data and store it in Cosmos DB.
 > 3. Azure AI Search indexes the data from Cosmos DB. It uses cognitive skills for extracting more information from the data.
 > 4. Users interact with a front-end application. Whenever they perform a search, the application queries Azure AI Search and presents the results to the user.
-> 5. If the user performs a search for sensitive data, the application uses Azure Key Vault to ensure the search is secure.
+> 5. Enforce user and document authorization in the application and retrieval layer. Key Vault can protect secrets or keys but does not itself authorize search results.
 >
 > This architecture provides a robust and scalable solution for financial services platforms.
 
@@ -416,7 +417,7 @@ graph TB
     B -->|Processes data| C[Azure Cosmos DB]
     C -->|Indexes data| D[Azure AI Search]
     E[Front-end Application] -->|Queries| D
-    F[Azure Key Vault] -->|Secures sensitive data| E
+    F[Azure Key Vault] -->|Protects application secrets| E
     D -->|Presents results| E
 ```
 
