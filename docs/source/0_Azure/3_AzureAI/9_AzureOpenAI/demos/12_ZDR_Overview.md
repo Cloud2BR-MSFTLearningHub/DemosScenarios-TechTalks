@@ -1,67 +1,31 @@
-# Zero Data Retention on Azure Open AI - Overview 
+# Data retention and modified abuse monitoring for Azure OpenAI
 
-[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
+[Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-01-29
+This overview concerns Azure OpenAI models sold by Azure in Microsoft Foundry, not the separate OpenAI platform. Review Microsoft's [data, privacy, and security documentation](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy) for the applicable service and features.
 
-------------------------------------------
+## Understand the scope
 
-<details>
-<summary><b>List of References </b> (Click to expand)</summary>
+The models are stateless: prompts and completions aren't stored in the model or used to train, retrain, or improve the base models. This does **not** mean all application data is never stored. Depending on features and configuration, uploaded files, batch jobs, Responses API state, assistant threads, stored completions, application logs, and external services may retain data.
 
-- [Data, privacy, and security for Azure Direct Models in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy?view=foundry-classic&tabs=azure-portal#how-can-a-customer-verify-if-data-storage-for-abuse-monitoring-is-off)
+Modified abuse monitoring concerns the abuse-monitoring data storage and human review process; it does not disable all safety filtering or eliminate every possible source of retention. Eligible managed customers can apply for modified abuse monitoring. Even with approval, automated review may still occur. See [abuse monitoring](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/abuse-monitoring).
 
-</details>
-
-> ZDR - Microsoft is committed to not retaining any customer requests or response data beyond what is strictly necessary for real-time processing. Once the data has fulfilled its intended purpose, it is promptly deleted, ensuring that prompts and completions are not stored for training, debugging, or analytics purposes.
-
-<img width="943" height="1052" alt="flow-3" src="https://github.com/user-attachments/assets/efe3ce83-75f5-4567-8ab3-384bb61fff36" />
-
-From [How does Foundry process data to provide Azure Direct Models?](https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy?view=foundry-classic&tabs=azure-portal#how-does-foundry-process-data-to-provide-azure-direct-models)
+Microsoft states that existing approvals continue for models made available before November 1, 2026. For models made available on or after that date, modified abuse monitoring will become unavailable beginning on a future date to be announced; customers will receive at least 30 days' notice before it becomes unavailable for a given model. Check the linked documentation for updates and any preview-specific terms.
 
 ## How can a customer verify if data storage for abuse monitoring is off?
 
-> Once approval is granted, data storage for abuse monitoring will be disabled. You can confirm this status using the Azure portal or Azure CLI. For further details, please consult the documentation here: [How can a customer verify if data storage for abuse monitoring is off?](https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy?view=foundry-classic&tabs=azure-portal#how-can-a-customer-verify-if-data-storage-for-abuse-monitoring-is-off)
-
-> Using [Azure CLI](https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy?view=foundry-classic&tabs=azure-cli#prerequisites):
+After approval and configuration, inspect the resource's capabilities in the Azure portal or with Azure CLI:
 
 ```azurecli
-az cognitiveservices account show -n resource\_name -g resource \_group
+az cognitiveservices account show --name <resource-name> --resource-group <resource-group>
 ```
 
-> [!NOTE]
-> The system will return a JSON response. If abuse monitoring logging is disabled, you will find a value labeled `ContentLogging`, which will be set to `FALSE`.
+In the capabilities list, `ContentLogging` appears with value `false` when abuse-monitoring data storage is off. Microsoft notes that the property does not appear when that storage is on. Verify the applicable resource and model; this property alone is not evidence that other feature or application storage is disabled.
 
+## Plan for retention and compliance
 
-> Using [Azure Portal](https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy?view=foundry-classic&tabs=azure-portal#prerequisites):
+- Inventory enabled stateful APIs, uploaded data, connected services, logging, and their retention and deletion settings.
+- Review where requests are processed and stored for the selected Regional, Data Zone, or Global deployment.
+- Confirm your organization's requirements and applicable product terms before making a zero-retention claim.
 
-For example: In my Azure OpenAI instance, I'm not able to find the `ContentLogging` attribute. `This attribute is only visible when set to false, indicating that abuse monitoring has been disabled.` In this case, for me is on.
-
-<img width="1911" height="830" alt="image" src="https://github.com/user-attachments/assets/35f43b1b-35cb-49f0-bf57-048575cbd6d5" />
-
-<img width="1883" height="827" alt="image" src="https://github.com/user-attachments/assets/4814d8e9-84fd-485a-8f8f-03126d09bf2a" />
-
-> When it is set to `off`, you should be able to view the following:
-
-```
-{
-    "name":"ContentLogging",
-    "value":"false"
-}
-```
-
-> [!TIP]
-> In essence, `data storage for abuse monitoring is off` means the same thing as `Zero Data Retention (ZDR) with abuse monitoring disabled`, but the terminology depends on the platform:
-> - On the OpenAI platform, ZDR guarantees that prompts and completions are not saved or used for training purposes. But, abuse monitoring may require temporary data storage to identify harmful activity. If you have ZDR approval and have opted out of abuse monitoring, then your data will not be stored for this purpose.
->     - [Enterprise privacy at OpenAI](https://openai.com/enterprise-privacy/)
->     - [Business data privacy, security, and compliance](https://openai.com/business-data/)
->  - From the Azure OpenAI standpoint, `Azure does not use the term ZDR, and by default, prompts and completions are not stored for training purposes.` Regarding `abuse monitoring`, it is `enabled by default and may require temporary data storage`. But, we can request to disable this storage, which also turns off abuse monitoring data storage.
->      - [Abuse Monitoring](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/abuse-monitoring?view=foundry-classic)
->      - [How can a customer verify if data storage for abuse monitoring is off?](https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy?view=foundry-classic&tabs=azure-portal#how-can-a-customer-verify-if-data-storage-for-abuse-monitoring-is-off)
-
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
+See Microsoft's [privacy documentation](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy#how-can-a-customer-verify-if-data-storage-for-abuse-monitoring-is-off) for the current verification procedure.
