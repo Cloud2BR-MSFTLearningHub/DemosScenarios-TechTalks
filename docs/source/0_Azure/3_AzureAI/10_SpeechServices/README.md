@@ -15,7 +15,7 @@ Last updated: 2026-01-29
 > - **Speech to Text**: Transcribe audio into text, either in real-time or asynchronously with batch transcription.
 > - **Text to Speech**: Produce natural-sounding text-to-speech voices.
 > - **Speech Translation**: Translate spoken audio.
-> - **Speaker Recognition**: Use speaker recognition during conversations.
+> - **Speaker diarization**: Distinguish speakers in supported transcription scenarios without identifying their real-world identities. The separate Speaker Recognition service retired on September 30, 2025.
 
 <details>
 <summary><b>Table of Content</b> (Click to expand)</summary>
@@ -103,6 +103,8 @@ Azure Speech Services can be used to transcribe audio into text in real time. Th
 ## Speech Translation - Azure Speech Services:
 
 Azure Speech Services can provide real-time, multi-language speech translation. This can be used in international conferences, customer support centers, or any scenario where there's a need to communicate across different languages.
+
+> **Historical example:** The SDK event sample below is not validated and should not be used as-is. Follow Microsoft's [speech translation quickstart](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-speech-translation) for current SDK usage.
 
 > [!IMPORTANT]
 > Here’s an example of an end-to-end solution using Azure resources and Azure Speech Services:

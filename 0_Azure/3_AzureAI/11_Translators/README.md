@@ -1,5 +1,7 @@
 # Translators
 
+> **Historical examples:** The SDK snippets on this page are not validated and may use obsolete libraries or incomplete authentication. Use Microsoft's [current Translator quickstart](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/quickstart/client-library-sdk) and protect credentials outside source code.
+
 Costa Rica
 
 [![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
@@ -177,7 +179,7 @@ Azure Translators can be integrated into language learning applications to provi
 ## Accessibility - Azure Translators:
 
 
-Azure Translators can be used to make content more accessible for people with disabilities. For example, it can be used to translate text into sign language for the hearing impaired, or to convert text into audio for the visually impaired.
+Azure Translator can translate text, and Azure Speech can convert supported text into audio. These services do not by themselves translate text into sign language.
 
 > [!IMPORTANT]
 > Here’s an example of an end-to-end solution using Azure resources and Azure Translators: This solution aims to make content more accessible for people with disabilities using Azure services.
