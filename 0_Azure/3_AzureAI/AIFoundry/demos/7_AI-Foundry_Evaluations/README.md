@@ -71,7 +71,7 @@ From [Observability in generative AI](https://learn.microsoft.com/en-us/azure/ai
 
 ## How it works?
 
-> Here’s a handy reference with all the details about the parameters for textual similarity: [Textual similarity evaluators](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-evaluators/textual-similarit…). The approach is to experiment with different scenarios to identify the one with best results for the intended use case.
+> Here’s a handy reference with all the details about the parameters for textual similarity: [Textual similarity evaluators](https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/textual-similarity-evaluators?view=foundry-classic). The approach is to experiment with different scenarios to identify the one with best results for the intended use case.
 
 E.g: 
 
