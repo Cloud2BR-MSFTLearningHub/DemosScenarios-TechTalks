@@ -27,7 +27,9 @@ Last updated: 2026-01-29
 
 ## Overview 
 
-> Evaluation features,  enhance how developers assess and monitor fine-tuned models. 
+> This walkthrough illustrates historical fine-tuning and evaluation features. Availability, model support, steps, and preview status vary; use the [current Foundry evaluation guidance](https://learn.microsoft.com/en-us/azure/foundry/how-to/evaluate-generative-ai-app) for your project. The example thresholds and results below are illustrative, not production acceptance criteria.
+
+> Evaluation features can help developers assess and monitor models and applications.
 
 1. **RFT Observability ("Auto-Evals")**: Offers real-time visibility into Reinforcement Fine-Tuning (RFT) jobs.
     *   **How it works**: Automatically launches a linked evaluation job when an RFT job starts. This job tracks intermediate results (prompts, responses, and grader scores) at each checkpoint.

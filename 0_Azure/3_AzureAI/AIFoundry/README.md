@@ -8,10 +8,10 @@ Last updated: 2026-01-29
 
 ----------
 
-> You can create and manage Azure resources for Azure AI Studio via the Azure portal. 
-
 > [!IMPORTANT]
-> Please be aware that prior to being named AI Studio, AI Foundry introduced new components and optimized the backend operations.
+> This page preserves an older Azure AI Studio and hub-based walkthrough. Screenshots, portal steps, service names, model availability, and capabilities can differ from current Microsoft Foundry experiences. Not all projects require a hub. For current setup, see [What is Microsoft Foundry?](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry). Verify network, identity, pricing, and regional availability for your chosen services.
+
+> Prompt flow in Microsoft Foundry and Azure Machine Learning retires April 20, 2027 and is not recommended for new development. See the [migration guidance](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/prompt-flow-migration-overview).
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -95,9 +95,7 @@ Last updated: 2026-01-29
   <img src="https://github.com/user-attachments/assets/ab6f3f19-dafb-413f-8b9d-fe73dc4dd420" width="450" height="250" />
 </p>
 
-The model catalog offers two distinct `ways to deploy models` for your use:
-- Managed Compute
-- Serverless API.
+Deployment options depend on the model, region, provider, and project type. Review the current model details and pricing before deploying.
   
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/1f6d2b05-be72-46ed-bb2a-4141c4eadf6b">
 
@@ -191,27 +189,7 @@ The model catalog offers two distinct `ways to deploy models` for your use:
    
 ### AI Studio SDK
 
-> The AI Studio SDK provides tools and libraries for developers to interact programmatically with Azure AI Studio. It allows for the automation of tasks such as model training, deployment, and management, making it easier to integrate AI capabilities into applications. It supports:
-
-| Key Aspect     | Description                                                                                          |
-|----------------|------------------------------------------------------------------------------------------------------|
-| **Automation** | Automate tasks like model training, deployment, and management.                                      |
-| **Integration**| Easily integrate AI capabilities into applications, streamlining the development process.            |
-| **Flexibility**| The SDK supports various programming languages and frameworks, making it adaptable to different development environments. |
-
-> Using the AI Studio SDK:
-1. **Install the SDK**: Use pip to install the SDK: `pip install azure-ai-studio-sdk`.
-2. **Authenticate**: Set up authentication using Azure CLI or a service principal.
-3. **Initialize the SDK**:
-   ```python
-   from azure.ai.studio import AIStudioClient
-   client = AIStudioClient(subscription_id, resource_group, hub_name)
-   ```
-4. **Perform Operations**: Example: Train a model
-     ```python
-     model = client.models.create_or_update(model_name, model_config)
-     client.models.train(model)
-     ```
+Choose the supported SDK and authentication method for your project and API. Start with the [Microsoft Foundry documentation](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry) and its current quickstarts; SDK packages and APIs differ by experience.
      
 ### RBAC and Permissions
 
