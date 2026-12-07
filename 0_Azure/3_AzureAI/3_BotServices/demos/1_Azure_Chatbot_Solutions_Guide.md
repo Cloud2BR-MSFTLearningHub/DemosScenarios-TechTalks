@@ -27,19 +27,25 @@ Last updated: 2026-01-29
 
 ## Copilot Studio and Azure Bot Service:
 
-| **Feature**                | **Copilot Studio**                                                                 | **Azure Bot Service**                                                                 |
-|----------------------------|------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
-| **Ease of Use**            | User-friendly, easy to set up and manage without extensive technical knowledge.    | Requires more technical expertise to set up and manage.                              |
-| **Customization**          | Offers a range of customization options to tailor the chatbot to specific needs.    | Highly customizable with advanced features and capabilities.                         |
-| **Integration**            | Seamlessly integrates with various Microsoft products and services.                | Easily integrates with other Azure services and existing infrastructure.             |
-| **Scalability**            | Suitable for small to medium-sized implementations.                                | Highly scalable, suitable for large enterprises with high traffic.                   |
-| **Advanced Features**      | Basic to moderate AI capabilities.                                                 | Advanced AI and machine learning capabilities, including natural language processing.|
-| **Security**               | Standard security features.                                                        | Robust security features and compliance with various industry standards.             |
-| **Budget**                 | Generally more cost-effective.                                                     | Might have higher costs due to advanced features and scalability.                    |
-| **Technical Expertise**    | Accessible for teams with limited technical skills.                                | Requires a higher level of technical expertise.                                      |
-| **Specific Needs**         | Suitable for basic to moderate chatbot functionalities.                            | Ideal for advanced AI capabilities and complex requirements.                         |
+| Consideration | Copilot Studio | Azure Bot Service and custom agents |
+| --- | --- | --- |
+| Authoring | Low-code agent authoring, with extensibility and supported integrations. | Channel connectivity and hosting choices for custom-developed agents. |
+| Implementation | Configure knowledge, tools, channels, identity, and governance for the use case. | Select a supported SDK, model, hosting, identity, and channel architecture. |
+| Operations | Validate capacity, quotas, licensing, security controls, and workload needs. | Validate service limits, hosting, networking, security controls, and total cost. |
+
+Neither option is inherently limited to small deployments or automatically more
+secure or less expensive. Compare current capabilities and test the intended
+workload. For code-first agents, see the [Microsoft 365 Agents SDK migration guidance](https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/bf-migration-guidance).
 
 ## Azure-Based Chatbot Solutions Examples
+
+The following inventory is **historical**, not a current product comparison or
+deployment recommendation. Power Virtual Agents is now Copilot Studio; LUIS and
+QnA Maker are retired, and the Bot Framework SDK is archived. The listed
+accelerators and sample architectures require independent lifecycle, security,
+and deployment validation. Azure AI services are not automatically Copilot
+experiences, and the presence of a private endpoint alone does not establish an
+end-to-end private architecture.
 
 | **Category**               | **Solution**                              | **Description**                                                                                     | **Key Features**                                                                                       | **Uses Copilot** | **Best For**                                                                                       |
 |----------------------------|-------------------------------------------|-----------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|------------------|-----------------------------------------------------------------------------------------------------|
