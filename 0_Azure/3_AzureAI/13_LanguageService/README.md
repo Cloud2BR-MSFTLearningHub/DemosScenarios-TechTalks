@@ -1,5 +1,7 @@
 # Language Service - Overview 
 
+> **Retired services:** LUIS runtime and authoring endpoints are retired, and QnA Maker has also been retired. Entries below that refer to these products are historical, not available services. See Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) for conversational language understanding and custom question answering.
+
 Costa Rica
 
 [![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)

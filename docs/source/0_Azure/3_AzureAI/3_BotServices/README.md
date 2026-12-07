@@ -1,5 +1,7 @@
 # Bot Services
 
+> **Historical examples:** This page includes LUIS and QnA Maker. LUIS runtime and authoring endpoints are retired, so its example requests no longer work. For new conversational language applications, review Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) and current [conversational language understanding documentation](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview). Review the bot framework and channel guidance separately before implementing these older examples.
+
 Costa Rica
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)

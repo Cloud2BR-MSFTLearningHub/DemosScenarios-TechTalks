@@ -1,5 +1,7 @@
 # Speech Services
 
+> **Historical voice-assistant example:** The example below uses LUIS, whose runtime and authoring endpoints have retired. Do not follow its LUIS setup steps for a new solution; see Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) and [conversational language understanding](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview).
+
 Costa Rica
 
 [![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)

@@ -1,5 +1,7 @@
 # Understanding AI Studio & Copilot Studio
 
+> **Historical walkthrough:** The LUIS-based instructions below are obsolete: LUIS runtime and authoring endpoints have retired. For language understanding, see Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate). Product names and integration steps have also changed; consult current [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry) and [Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/) documentation.
+
 Costa Rica
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
