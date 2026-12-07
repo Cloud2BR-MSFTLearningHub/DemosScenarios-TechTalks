@@ -29,7 +29,7 @@ Last updated: 2026-01-29
 - [Authorize database access to SQL Database, SQL Managed Instance, and more](https://learn.microsoft.com/en-us/azure/azure-sql/database/logins-create-manage?view=azuresql)
 - [Microsoft Entra authentication - Azure SQL Database & Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-overview?view=azuresql)
 - [Azure SQL Database security overview](https://learn.microsoft.com/en-us/azure/azure-sql/database/security-overview?view=azuresql)
-- [Azure SQL Database performance best practices](https://learn.microsoft.com/en-us/azure/azure-sql/database/performance-best-practices?view=azuresql)
+- [Azure SQL Database performance best practices](https://learn.microsoft.com/en-us/azure/azure-sql/database/performance-guidance?view=azuresql)
 
 </details>
 

@@ -12,7 +12,7 @@ Last updated: 2026-01-29
 
 - [Set up your Oracle database connection](https://learn.microsoft.com/en-us/fabric/data-factory/connector-oracle-database): This article outlines the steps to create an Oracle database connection in Microsoft Fabric. It includes details on supported authentication types, prerequisites, and how to set up your connection in a data pipeline.
 - [Oracle database connector overview](https://learn.microsoft.com/en-us/fabric/data-factory/connector-oracle-database#oracle-database-connector-overview): This provides an overview of the supported capabilities of the Oracle database connector in Microsoft Fabric, including support in data pipelines and the necessary prerequisites.
-- [Move data from Oracle to Fabric Lakehouse via pipeline](https://learn.microsoft.com/en-us/fabric/data-factory/tutorial-oracle-to-fabric-lakehouse): This tutorial guides you through the process of moving data from an Oracle database to a Fabric Lakehouse using a pipeline and an on-premises data gateway.
+- [Move data from Oracle to Fabric Lakehouse via pipeline](https://learn.microsoft.com/en-us/fabric/data-factory/tutorial-move-data-from-oracle-to-lakehouse-pipeline): This tutorial guides you through the process of moving data from an Oracle database to a Fabric Lakehouse using a pipeline and an on-premises data gateway.
 - [Connnect to oracle database and load data - Community](https://community.fabric.microsoft.com/t5/Desktop/Connnect-to-oracle-database-and-load-data/td-p/3680668)
 
 > Prerequisites: 
