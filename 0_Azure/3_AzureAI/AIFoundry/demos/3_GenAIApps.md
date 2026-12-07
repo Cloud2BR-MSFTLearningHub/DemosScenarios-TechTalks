@@ -176,7 +176,7 @@ Last updated: 2026-01-29
         <details>
         <summary><strong>Retrieval-Augmented Generation (RAG)</strong></summary>
         <ul>
-            <li>Definition: Enhances language models by retrieving external knowledge in real-time. This allows the model to access up-to-date information while generating responses.</li>
+            <li>Definition: Enhances generation with retrieved external information. Freshness depends on the source and indexing pipeline, and correctness is not guaranteed.</li>
             <li>Key Features:
                 <ul>
                     <li>Real-time Data Retrieval</li>
@@ -200,12 +200,12 @@ Last updated: 2026-01-29
         <details>
         <summary><strong>Cache-Augmented Generation (CAG)</strong></summary>
         <ul>
-            <li>Definition: Uses preloaded knowledge stored within the model for faster and more precise responses. This approach is ideal for scenarios where the information is stable and doesn't change frequently.</li>
+            <li>Definition: Reuses cached context or intermediate computation where supported. Caching does not itself update model weights or guarantee accurate answers.</li>
             <li>Key Features:
                 <ul>
                     <li>Preloaded Knowledge</li>
                     <li>Precomputed Memory (Key-Value Cache)</li>
-                    <li>Fast and Error-free Responses</li>
+                    <li>Potential latency savings</li>
                     <li>Efficient Context Management</li>
                 </ul>
             </li>
@@ -303,25 +303,12 @@ Last updated: 2026-01-29
 | **RL**      | Reinforcement Learning | AI Field | A type of machine learning where an agent learns to make decisions by taking actions in an environment to maximize cumulative reward. The agent learns through trial and error, receiving feedback from its actions. | - Trial and error learning<br/>- Reward-based feedback<br/>- Policy optimization<br/>- Exploration and exploitation | - Robotics<br/>- Game playing<br/>- Recommendation systems<br/>- Autonomous systems<br/>- Financial trading |
 | **LLM**     | Large Language Model | Model | Large-scale neural networks trained on vast amounts of text data to generate human-like text. These models can perform a wide range of language tasks, from answering questions to writing essays. | - Pre-training and fine-tuning<br/>- Transformer architecture<br/>- Contextual understanding<br/>- High scalability | - Text generation<br/>- Question answering<br/>- Conversational agents<br/>- Content creation<br/>- Code generation |
 | **GAN**     | Generative Adversarial Network | Model | A class of machine learning frameworks where two neural networks contest with each other to generate new, synthetic data. One network generates data (generator) while the other evaluates it (discriminator). | - Generator and discriminator networks<br/>- Adversarial training<br/>- Realistic data generation<br/>- Data augmentation | - Image synthesis<br/>- Data augmentation<br/>- Style transfer<br/>- Deepfake creation<br/>- Art generation |
-| **RAG**     | Retrieval-Augmented Generation | Technique | Enhances language models by retrieving external knowledge in real-time. This allows the model to access up-to-date information while generating responses. | - Real-time data retrieval<br/>- Dynamic knowledge access<br/>- Flexible and up-to-date responses<br/>- Integration with external databases or APIs | - Real-time information retrieval<br/>- Dynamic content generation<br/>- Complex query handling<br/>- Customer support |
-| **CAG**     | Cache-Augmented Generation | Technique | Uses preloaded knowledge stored within the model for faster and more precise responses. This approach is ideal for scenarios where the information is stable and doesn't change frequently. | - Preloaded knowledge<br/>- Precomputed memory (key-value cache)<br/>- Fast and error-free responses<br/>- Efficient context management | - Static knowledge retrieval<br/>- Efficient response generation<br/>- Scenarios with stable information<br/>- Offline applications |
+| **RAG**     | Retrieval-Augmented Generation | Technique | Retrieves external context for generation; freshness and accuracy depend on the source and retrieval design. | - Retrieval<br/>- External data integration<br/>- Context augmentation | - Question answering<br/>- Customer support |
+| **CAG**     | Cache-Augmented Generation | Technique | Reuses cached context or computation where supported; it does not guarantee error-free responses. | - Cached context<br/>- Potential latency savings | - Repeated context processing |
 
 ## Deploy a language model with Azure AI Foundry
 
-| **Activity**        | **Azure OpenAI models**                                                             | **Models deployed as Serverless APIs (pay-as-you-go)**                          | **Models deployed with user-managed compute**                                  |
-|---------------------|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
-| **Deploy the model**| No, you aren’t billed for deploying an Azure OpenAI model to your project.          | Yes, you’re billed minimally per the infrastructure of the endpoint.            | Yes, you’re billed for the infrastructure hosting the model per minute.        |
-| **Call the endpoint**| Yes, you’re billed based on your token usage.                                       | Yes, you’re billed based on your token usage.                                   | None.                                                                          |
-| **Setup Complexity**| Low - Managed by Azure, minimal setup required.                                      | Medium - Requires setting up serverless functions and endpoints.                | High - Requires setting up and managing infrastructure.                        |
-| **Scalability**     | High - Automatically scales with demand.                                            | Medium - Scales with serverless infrastructure, but may have limits.            | High - Can be scaled based on infrastructure capacity.                         |
-| **Maintenance**     | Low - Managed by Azure, minimal maintenance required.                               | Medium - Requires monitoring and maintaining serverless functions.              | High - Requires ongoing maintenance of infrastructure and updates.             |
-| **Cost Efficiency** | Variable - Costs based on token usage, can be cost-effective for low to moderate usage. | Variable - Costs based on token usage and infrastructure, can be cost-effective for moderate usage. | Variable - Costs based on infrastructure usage, can be cost-effective for high usage. |
-| **Flexibility**     | Medium - Limited to Azure OpenAI models and configurations.                         | High - Can deploy custom models and configurations.                             | High - Full control over model deployment and configurations.                  |
-| **Security**        | High - Managed by Azure with built-in security features.                            | Medium - Security depends on serverless infrastructure and configurations.      | High - Full control over security configurations and compliance.               |
-| **Performance**     | High - Optimized by Azure for performance and reliability.                          | Medium - Performance depends on serverless infrastructure and configurations.   | High - Performance can be optimized based on infrastructure specifications.    |
-| **Integration**     | High - Seamless integration with other Azure services.                              | Medium - Can integrate with other services, but may require additional setup.   | High - Full control over integration with other services and systems.          |
-| **Customization**   | Low - Limited customization options.                                                | High - Can customize models and endpoints as needed.                            | High - Full customization of models, infrastructure, and endpoints.            |
-| **Support**         | High - Azure provides extensive support and documentation.                          | Medium - Support depends on the serverless platform and configurations.         | High - Full control over support and troubleshooting.                          |
+Model hosting and billing depend on the model, provider, and deployment type. Standard deployments commonly use consumption-based billing; provisioned deployments bill for allocated PTUs even when idle. Managed-compute deployments have infrastructure charges. Serverless API hosting is a deployment option, not a requirement to build Azure Functions. Check current [deployment types](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types) and applicable pricing before choosing.
 
 ## Understand the development lifecycle of a large language model (LLM) app
 
@@ -380,6 +367,8 @@ graph TD
       - **User Feedback**: Collect and analyze user feedback to identify areas for improvement and ensure the application meets user needs.
 
 ## Large Language Model (LLM) application with prompt flow
+
+> **Historical:** Prompt flow in Microsoft Foundry and Azure Machine Learning retires April 20, 2027 and is not recommended for new development. See the [migration guidance](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/prompt-flow-migration-overview).
 
 > `Prompt flow is a feature within Azure AI Foundry that allows you to create and manage executable workflows`.
 
