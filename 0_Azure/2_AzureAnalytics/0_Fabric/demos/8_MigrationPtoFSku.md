@@ -4,7 +4,7 @@ Costa Rica
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-01-29
+Last updated: 2026-12-08
 
 ----------
 
@@ -21,6 +21,8 @@ https://github.com/user-attachments/assets/16fd8e90-22cc-48d3-8dce-e79e4ee9789b
 
 - [Important update to Power BI Premium licensing](https://www.microsoft.com/en-us/licensing/news/power-bi-premium-sku-retirement)
 - [Important update coming to Power BI Premium licensing - Blog](https://powerbi.microsoft.com/en-us/blog/important-update-coming-to-power-bi-premium-licensing/)
+- [Power BI Premium to Microsoft Fabric migration overview](https://learn.microsoft.com/en-us/power-bi/support/premium-migration-overview)
+- [Power BI Premium to Microsoft Fabric migration FAQ](https://learn.microsoft.com/en-us/power-bi/support/premium-migration-faq)
 - [Microsoft Fabric concepts and licenses](https://learn.microsoft.com/en-us/fabric/enterprise/licenses#per-user-licenses)
 - [Moving Fabric (Power BI) Workspaces from Premium or Free Trial to new F SKUs](https://techcommunity.microsoft.com/t5/healthcare-and-life-sciences/moving-fabric-power-bi-workspaces-from-premium-or-free-trial-to/ba-p/4176482)
 - [Deploying Microsoft Fabric Capacity Using Terraform](https://murggu.medium.com/deploying-microsoft-fabric-azure-capacity-using-terraform-8dfcbab16f64)
@@ -54,9 +56,11 @@ https://github.com/user-attachments/assets/16fd8e90-22cc-48d3-8dce-e79e4ee9789b
 
 | Update                          | Details                                                                                                                                                                                                 |
 |---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Retirement of P-SKUs**        | - **New Customers**: As of July 1, 2024, new customers will no longer be able to purchase Power BI Premium per capacity (P-SKUs).<br> - **Existing Customers**: Those without an Enterprise Agreement (EA) can renew their P-SKUs until January 1, 2025. After this date, they will need to transition to Fabric SKUs at the end of their agreement. |
-| **Transition to Fabric SKUs**   | - **Flexibility**: Fabric SKUs offer more flexibility in terms of size and billing options, including pay-as-you-go.<br> - **Azure Integration**: Fabric SKUs provide access to Azure-only features and are eligible for Microsoft Azure Consumption Commitment (MACC).<br> - **Unified Platform**: Microsoft Fabric combines Power BI, Azure Synapse Analytics, and Azure Data Factory into a single SaaS platform, offering all the capabilities of Power BI Premium plus additional workloads. |
-| **Impact on Different Agreements** | - **Enterprise Agreement (EA) Customers**: Can continue to renew their P-SKUs annually until the end of their EA agreement. If the agreement ends after January 1, 2025, they will need to transition to Fabric SKUs.<br> - **Sovereign Cloud Customers**: Not impacted by this change as they do not currently have access to Microsoft Fabric. |
+| **Retirement of P-SKUs** | Microsoft is consolidating purchase options and retiring Power BI Premium per-capacity (P-SKU) subscriptions. P SKUs remain available only to customers with an active Enterprise Agreement; new customers should purchase Microsoft Fabric capacity (F SKUs). Confirm current availability and renewal terms with Microsoft or your licensing partner before planning a purchase. |
+| **Transition to Fabric SKUs** | **Flexibility:** F SKUs can be purchased in Azure with regional pricing and billing by the second (one-minute minimum).<br>**Azure integration:** F SKUs support Azure-native management, reservations, ARM APIs, and managed private endpoints.<br>**Unified platform:** Microsoft Fabric brings Power BI and the full Fabric workloads into one capacity model. |
+| **Agreement considerations** | - **Enterprise Agreement (EA) customers:** P-SKU renewal and availability depend on the active EA and its end date. Plan to move to F SKUs before relying on P-SKU renewals.<br>- **Sovereign clouds:** Availability varies by cloud and region. Verify Microsoft Fabric and required workloads in the target sovereign environment. |
+
+> Confirm exact contract dates, SKUs, and pricing with Microsoft or your licensing partner. Public documentation describes the general purchase and migration direction, but entitlement rules can vary by agreement.
 
 > `P SKU`: Best for organizations focused solely on `Power BI` with fixed capacity needs and AutoScale. <br/>
 > `F SKU`: Ideal for those looking for a `more integrated, flexible, and scalable solution` that leverages Azure’s full capabilities.
@@ -65,7 +69,7 @@ https://github.com/user-attachments/assets/16fd8e90-22cc-48d3-8dce-e79e4ee9789b
 |------------------------------------|--------------------------------------------|---------------------------------------------|
 | **Flexibility and Scalability**    | Fixed capacity with predefined resource limits. Suitable for organizations with stable, predictable workloads. | Offers flexible options, including pay-as-you-go and various sizes to better match dynamic needs. Ideal for organizations with fluctuating workloads. |
 | **Integration with Azure**         | Primarily focused on Power BI capabilities. Limited integration with other Azure services. | Integrates Power BI with Azure Synapse Analytics and Azure Data Factory, providing a unified platform for comprehensive data analytics and processing. |
-| **AutoScale Feature**              | Includes AutoScale, which automatically adjusts capacity based on demand, ensuring optimal performance during peak times. | AutoScale is currently not available but is planned for future updates, aiming to provide similar dynamic scaling capabilities. |
+| **Autoscale** | Autoscale is available for Power BI Premium capacity. | Autoscale isn't available for Fabric capacities. Manually resize F SKUs or use capacity planning and workload monitoring. |
 | **Azure-Only Features**            | Limited to Power BI features, with no access to exclusive Azure functionalities. | Provides access to additional Azure-only features, enhancing data processing, analytics, and integration capabilities. |
 | **Microsoft Azure Consumption Commitment (MACC)** | Not eligible for MACC, meaning Azure consumption commitments cannot be applied towards purchasing P1 SKUs. | Eligible for MACC, allowing organizations to use their Azure consumption commitments towards purchasing Fabric SKUs, optimizing overall cloud spending. |
 | **Usage and Workloads**            | Designed for enterprises needing a complete BI solution with fixed capacity. Suitable for stable, predictable BI workloads. | Supports a broader range of workloads, including those from Power BI, Azure Synapse, and Azure Data Factory. Ideal for organizations needing a versatile, integrated data analytics platform. |
@@ -81,8 +85,8 @@ https://github.com/user-attachments/assets/16fd8e90-22cc-48d3-8dce-e79e4ee9789b
 | **Seamless Transition**| - **No Immediate Changes**: Your existing reports and dashboards will continue to function as they do now during the transition period.<br> - **Migration Support**: Microsoft provides tools and support to help migrate your content from P-SKUs to F-SKUs, ensuring a smooth transition. |
 | **Enhanced Capabilities** | - **New Features**: Once migrated, you’ll have access to additional features and capabilities available in Microsoft Fabric, which can enhance your reports and dashboards.<br> - **Improved Performance**: Fabric SKUs are designed to offer better performance and scalability, which can improve the responsiveness and efficiency of your reports. |
 | **Integration with Azure** | **Azure-Only Features**: You’ll gain access to Azure-only features that can be integrated into your existing reports and dashboards, providing more advanced analytics and data processing options. |
-| **No Data Loss**       | **Data Integrity**: The migration process ensures that there is no loss of data or functionality in your existing reports and dashboards. |
-| **Components needing recreation** | Since it's cross-region, `Fabric components` like lake houses, warehouses, and real-time analytics components `needs to be recreated` | 
+| **Data integrity** | Reassigning a workspace does not deliberately rebuild report or semantic model data. Validate refreshes, credentials, permissions, gateways, and large semantic models after migration. Some cross-region moves require redeployment of content. |
+| **Components requiring recreation** | Workspaces that contain non-Power BI Fabric items cannot be moved between regions. Delete or migrate those items, move the workspace, and recreate or redeploy the Fabric items in the destination region as required. Large-storage-format semantic models also can't be moved between regions and must be redeployed. |
 
 > [!IMPORTANT]
 > - Data Refresh Settings: After migrating a workspace to a new capacity, the data refresh settings should remain intact. However, please verify the settings post-migration to ensure they are configured as expected. <br/>
@@ -96,7 +100,7 @@ https://github.com/user-attachments/assets/16fd8e90-22cc-48d3-8dce-e79e4ee9789b
 > - **Migrating workspace with only Power BI items** (`within the same region`): If the workspace contains only Power BI items (and no Fabric items), you can move the workspace to a different capacity within the same region. This process is supported and straightforward. <br/>
 > - **Migrating workspace with only Power BI items** (`to a different region`): If the workspace contains only Power BI items (and no Fabric items), moving it to another region is not supported directly. However, you can perform a backup and restore of semantic models using Power BI Premium. For detailed steps, refer to the  [Backup and restore semantic models with Power BI Premium](https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-backup-restore-dataset) documentation. Also, review the [Considerations and limitations](https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-backup-restore-dataset#considerations-and-limitations) before proceeding. <br/>
 > - **Migrating workspace with both Fabric and Power BI items** (`within the same region)`: If the workspace contains both Fabric and Power BI items, you can move it from one capacity to another within the same region. This migration is supported and can be done without any special considerations.
-> - **Migrating workspace with both Fabric and Power BI items** (`to a different region`): Moving workspaces that contain Fabric items to a different region is not supported. If you need to migrate such workspaces, you must first delete all Fabric artifacts. Once the workspace contains only Power BI items, you can then follow the migration process for workspaces with only Power BI items.
+> - **Migrating a workspace with both Fabric and Power BI items** (`to a different region`): Workspaces that contain non-Power BI Fabric items cannot be moved between regions. Plan to delete or migrate those items, move the workspace only after it contains no non-Power BI Fabric items, and redeploy Fabric items in the destination region. This is a content migration, not just a capacity reassignment.
 
 ## Same region 
 
@@ -151,78 +155,31 @@ https://github.com/user-attachments/assets/16fd8e90-22cc-48d3-8dce-e79e4ee9789b
 ## Across Region
 
 > [!NOTE]
-> 🔺 If the `across region`, you need to `also export/import reports and semantic models, recreate dashboards`.
+> Use Multi-Geo to place a new Fabric capacity in another region. Moving an existing workspace across regions is not equivalent to moving tenant metadata or a P SKU: validate the [Multi-Geo limitations](https://learn.microsoft.com/en-us/fabric/admin/service-admin-premium-multi-geo#considerations-and-limitations), back up required content, and redeploy non-Power BI Fabric items where necessary.
+>
+> - Workspaces containing only supported Power BI items can be reassigned to a capacity in another region when the source and destination content supports the change.
+> - Workspaces containing non-Power BI Fabric items cannot be moved between regions. Delete or otherwise migrate those items before moving the workspace, then recreate or redeploy them in the destination region.
+> - Large-storage-format semantic models must be deployed again in the destination region; moving them is unsupported.
 
 
 https://github.com/user-attachments/assets/3fd19a65-1fd7-47ea-bc3c-a73314bb2d0b
 
 
-5. Data Export and Import: `-> Sematic Models/Dataset`
-   - `For small Datasets`: Use Power BI’s export features to export datasets from the P1 capacity.
-      1. **Identify Data Sources**: List all datasets you need to export from the P1 capacity.
-      2. **Export Data Using Power BI**:
-         - Go to the Power BI service.
-         - Navigate to the workspace containing the datasets.
-         - Select the dataset you want to export.
-         - Click on the **Export** option and choose the desired format (e.g., CSV, Excel).
-      3. **Import Data into F64 Capacity**:
-         - Go to the Power BI service in the F64 capacity.
-         - Navigate to the workspace where you want to import the datasets.
-         - Click on **Upload** > **Upload a file** and select the exported files.
-         - Verify that the data is correctly imported and update any data connections if necessary.
-   - `For large Datasets`: Consider using scripts, Power BI XMLA or Data Factory to facilitate the export.
-      - Backup and Restore requires using XMLA-based tools, such as SQL Server Management Studio (SSMS):
-          - If not sure if small dataset or large dataset, click here: [Large semantic models in Power BI Premium](https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-large-models)
-          - Detailed method: [Backup and restore semantic models with Power BI Premium](https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-backup-restore-dataset)
+5. **Plan the destination**:
+   - Create the Fabric capacity in Azure and select the required region.
+   - Confirm that both capacities are active and keep them active until reassignment completes.
+   - Inventory Power BI and non-Power BI items, gateways, refresh schedules, credentials, embedded dependencies, and large-storage semantic models.
 
-          | **Step**                | **Description**                                                                                                                                                                                                 |
-          |-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-          | **Requirements**        | - Power BI Premium or Premium Per User (PPU) license. Click here to see [What is Power BI Premium?](https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-what-is) <br> - Use XMLA-based tools like SQL Server Management Studio (SSMS).   |
-          | **Backup Process**      | - **Connect to Power BI**: Use SSMS to connect to your Power BI Premium workspace.<br>- **Backup Command**: Execute a backup command to save the dataset to an Azure Data Lake Storage Gen2 (ADLS Gen2) account. |
-          | **Restore Process**     | - **Prepare Backup Files**: Ensure the backup files (.abf) are in the correct folder in your ADLS Gen2 account.<br>- **Restore Command**: Use SSMS to execute a restore command, specifying the backup file and target dataset. |
-          | **Considerations**      | - **Storage Account Configuration**: Backup and Restore use an ADLS Gen2 storage account configured at the tenant or workspace level.<br>- **Permissions**: Only users with appropriate permissions (admin or contributor) can perform backup and restore operations.<br>- **Limitations**: Ensure your ADLS Gen2 account is accessible and not restricted by VNET or firewall settings. |
+6. **Prepare and move supported content**:
+   - For workspaces that contain only supported Power BI items, reassign the workspace to the destination capacity from workspace settings or through the Admin portal.
+   - Remove or redeploy non-Power BI Fabric items before moving a workspace; deleting or recreating items will need to follow your organization's backup and change-control process.
+   - Redeploy large-storage-format semantic models in the destination region as new models, following [Microsoft's Multi-Geo limitations](https://learn.microsoft.com/en-us/fabric/admin/service-admin-premium-multi-geo#considerations-and-limitations).
+   - Reconfigure data sources, gateway mappings, refresh schedules, credentials, and access where required. Do not treat exporting source data to CSV or Excel as a general migration method for semantic models.
 
-      - Using Data Factory:
-          1. **Set Up Data Factory in Microsoft Fabric**:
-             - Go to the Microsoft Fabric portal.
-             - Navigate to `Data Factory`.
-          2. **Create a Data Pipeline**:
-             - In Data Factory, create a new `Data Pipeline`.
-             - Add a **Copy Data** activity to the pipeline.
-             - Configure the source to be your P1 capacity data source.
-             - Configure the destination to be a storage account or directly to the F64 capacity.
-    
-                <img width="421" alt="image" src="https://github.com/user-attachments/assets/4e6b4bd6-c746-49c4-baeb-5da12d59afb5">
-     
-          3. **Run the Pipeline**:
-             - Execute the pipeline to transfer the data.
-             - Monitor the pipeline execution to ensure data is transferred successfully.
-          4. **Import Data into F64 Capacity**:
-             - If the data was copied to a storage account, use Data Factory to import it into the F64 capacity.
-             - Create a new pipeline in Data Factory to copy data from the storage account to the F64 capacity.
-             - Execute the pipeline and verify that the data is correctly imported.
+## For both approaches
 
-6. Migrate `Reports and Dashboards`: 
-   - Export Reports and Dashboards from P1 Capacity
-      1. **Identify Reports and Dashboards**: List all reports and dashboards you need to migrate.
-      2. **Export Reports**:
-         - Go to the Power BI service.
-         - Navigate to the workspace containing the reports.
-         - Select the report you want to export.
-         - Click on **File** > **Download this report** to download the .pbix file.
-      3. **Export Dashboards**: Dashboards cannot be directly exported. Note the configuration and visuals used in each dashboard for recreation.
-   - Import Reports and Dashboards into F64 Capacity
-      1. **Import Reports**:
-         - Go to the Power BI service in the F64 capacity.
-         - Navigate to the workspace where you want to import the reports.
-         - Click on **Upload** > **Upload a file** and select the .pbix file you downloaded.
-         - Update data sources and connections to point to the new F64 capacity.
-      2. **Recreate Dashboards**: Manually recreate the dashboards in the F64 capacity by pinning the necessary visuals from the imported reports.
-
-## For both approaches 
-        
 > [!NOTE]
-> 🔺 `Verify the `migration and documentation` are steps recommended for `both approaches, same region migration or across region.`
+> Verification and documentation are required for both same-region reassignment and across-region migration.
          
 7. **Verify Migration**:
    - **Check Functionality**:
@@ -248,6 +205,6 @@ https://github.com/user-attachments/assets/3fd19a65-1fd7-47ea-bc3c-a73314bb2d0b
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
+  <p>Refresh Date: 2026-12-08</p>
 </div>
 <!-- END BADGE -->
