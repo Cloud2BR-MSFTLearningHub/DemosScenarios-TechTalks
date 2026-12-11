@@ -38,6 +38,7 @@ Last updated: 2026-01-29
     - [Power Apps](./3_PowerPlatform/0_PowerApps/) <br/>
     - [Power Bi](./3_PowerPlatform/1_PowerBI/) <br/>
 5. [Marketplace](./4_Marketplace/README.md) <br/>
+6. [Visual Studio](./5_VisualStudio/README.md) <br/>
 </details>
 
 <div align="center">

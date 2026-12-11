@@ -69,4 +69,7 @@ nav:
   - Marketplace:
       - Overview: source/4_Marketplace/README.md
       - Purchase Claude through Marketplace: source/4_Marketplace/demos/0_How-to-purchase-Claude-through-Marketplace.md
+  - Visual Studio:
+      - Overview: source/5_VisualStudio/README.md
+      - Visual Studio 2015 license review: source/5_VisualStudio/demos/visual-studio-2015-license-review.md
   - Source library: source-library.md
