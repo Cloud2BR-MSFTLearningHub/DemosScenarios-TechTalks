@@ -1,8 +1,8 @@
 # Visual Studio 2015 license review
 
-**Purpose:** Help a partner or customer prepare for a review when they ask whether a Visual Studio 2015 license can still be reviewed or used today.
+> **Purpose:** Help a partner or customer prepare for a review when they ask whether a Visual Studio 2015 license can still be reviewed or used today.
 
-**Scope:** Visual Studio licensing facts available in December 2026. This is a review guide, not a legal determination.
+> **Scope:** Visual Studio licensing facts available in December 2026. This is a review guide, not a legal determination.
 
 ## Short answer
 
