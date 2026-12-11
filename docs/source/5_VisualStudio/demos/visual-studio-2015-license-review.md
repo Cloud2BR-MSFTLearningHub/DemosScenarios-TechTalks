@@ -15,6 +15,12 @@ Separate four facts before making a determination:
 
 An old purchase does not automatically disappear, but an expired subscription may no longer provide subscription downloads or allow new product keys to be claimed.
 
+<p align="center">
+  <img src="./images/visual-studio-2015-review-flow.png" alt="Visual Studio 2015 license review decision flow" width="900">
+</p>
+
+*Figure 1 — Start with purchase evidence, then validate the channel, user, rights, and outcome.*
+
 ## Today: review steps
 
 ### 1. Identify the edition and user
@@ -42,6 +48,12 @@ An installation or downloaded file is not proof of the right to use the software
 For CSP on-premises software, customers or partners use the relevant Microsoft portal to view and download software and keys. A CSP download link is time-limited. Preserve the media and key using the customer's approved process if continued use is permitted.
 
 For EA and Volume Licensing customers, use the agreement, line-item evidence, Product Terms, Product Use Rights, and the applicable portal rather than assuming an old agreement makes every product available.
+
+<p align="center">
+  <img src="./images/visual-studio-2015-csp-vs-ea.png" alt="CSP versus EA Visual Studio 2015 review paths" width="900">
+</p>
+
+*Figure 2 — CSP and EA use different entitlement and key-review paths.*
 
 ### 3. Determine perpetual IDE rights
 
@@ -109,6 +121,12 @@ Continuing to use 2015 should be based on valid perpetual rights or a valid stan
 6. Use the Microsoft Product Terms and Product Use Rights applicable to the purchase date and agreement terms for the final determination.
 
 ## Customer review checklist
+
+<p align="center">
+  <img src="./images/visual-studio-2015-evidence-checklist.png" alt="Visual Studio 2015 customer evidence checklist" width="900">
+</p>
+
+*Figure 3 — Use this evidence checklist to prepare the customer conversation.*
 
 - [ ] Identify entitlement by SKU, edition, agreement, and purchase date.
 - [ ] Identify the channel: CSP, EA, retail, Marketplace, or Microsoft Store.
