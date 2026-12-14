@@ -1,7 +1,5 @@
 # Copilot Studio publish, refresh, versions, and rollback
 
-Atlanta, USA
-
 **Purpose:** Explain why publishing again creates a new published version even
 when no visible content changed, what users see in each connected channel, and
 how to plan a safe rollback.

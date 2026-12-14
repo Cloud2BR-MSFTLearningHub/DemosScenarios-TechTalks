@@ -1,7 +1,5 @@
 # Microsoft Copilot Studio
 
-Atlanta, USA
-
 > Practical Copilot Studio scenarios, publishing guidance, and operational
 > rollback examples.
 
