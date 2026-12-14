@@ -18,6 +18,7 @@ Last updated: 2026-01-29
 - [Power Platform](./3_PowerPlatform/) 
     - [Power Apps](./3_PowerPlatform/0_PowerApps/) 
     - [Power Bi](./3_PowerPlatform/1_PowerBI/) 
+    - [Copilot Studio](./3_PowerPlatform/2_CopilotStudio/)
 
 </details>
 
