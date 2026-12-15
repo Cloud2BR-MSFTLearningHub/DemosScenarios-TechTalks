@@ -1,6 +1,6 @@
 # What's New on Azure? - Overviews 
 
-Costa Rica
+Atlanta, USA
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
@@ -15,6 +15,7 @@ Last updated: 2026-01-29
 - [Microsoft Ignite 2024: Overview of AI Innovations](./0_IgniteNews_2024.md)
 - [​What's new in Azure AI Vision?​ - March 2025 Overview](./1_AIvisionMarch2025.md)
 - [Microsoft Fabric Community Conference (Las Vegas 2025) - Overview](./2_FabricConfVegas2025.md)
+- [Azure Updates and Upcoming Americas Events](./4_AzureUpdates-and-Events.md)
 
 <!-- START BADGE -->
 <div align="center">
