@@ -8,14 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
-
-
 ```mermaid
 graph TD
     A[Azure Databricks] --> B[Azure Synapse Analytics]
@@ -75,3 +67,10 @@ df.write.format("com.microsoft.sqlserver.jdbc.spark") \
     .mode("overwrite") \
     .save()
 ```
+
+<!-- START BADGE -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
+  <p>Refresh Date: 2026-04-07</p>
+</div>
+<!-- END BADGE -->

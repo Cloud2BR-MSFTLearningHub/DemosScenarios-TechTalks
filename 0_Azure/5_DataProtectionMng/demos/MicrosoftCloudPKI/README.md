@@ -144,8 +144,6 @@ Licensing and included-capability eligibility can change. Confirm current tenant
 - [ ] Verify RBAC and scope tags.
 - [ ] Document the fallback and lifecycle model.
 
-## Badge
-
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

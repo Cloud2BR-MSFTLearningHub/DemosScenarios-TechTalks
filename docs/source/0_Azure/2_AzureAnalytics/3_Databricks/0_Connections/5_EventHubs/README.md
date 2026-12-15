@@ -8,13 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
-
 ```mermaid
 graph TD
     A[Azure Event Hubs] -->|Ingest Data| B[Azure Databricks]
@@ -92,3 +85,10 @@ graph TD
       query = processedDF.writeStream.outputMode("append").format("parquet").option("path", "/mnt/datalake/processed_data").option("checkpointLocation", "/mnt/datalake/checkpoints").start()
       query.awaitTermination()
       ```
+
+<!-- START BADGE -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
+  <p>Refresh Date: 2026-04-07</p>
+</div>
+<!-- END BADGE -->

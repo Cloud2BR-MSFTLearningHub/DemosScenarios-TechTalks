@@ -32,13 +32,6 @@ Last updated: 2026-01-29
 
 </details>
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
-
 ## How to Integrate Microsoft Fabric with Azure Databricks
 
 ```mermaid
@@ -112,3 +105,10 @@ graph TD
       - Use Power BI in Microsoft Fabric to connect directly to your OneLake data.
    - **Create Reports**: 
       - Build and share reports based on the data processed in Azure Databricks.
+
+<!-- START BADGE -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
+  <p>Refresh Date: 2026-04-07</p>
+</div>
+<!-- END BADGE -->

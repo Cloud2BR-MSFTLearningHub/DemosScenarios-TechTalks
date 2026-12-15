@@ -8,13 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
-
 ```mermaid
 graph TD
     A[Azure Databricks] --> B[Azure Data Lake Storage Gen2]
@@ -77,3 +70,10 @@ df.show()
 output_path = f"abfss://{container_name}@{storage_account_name}.dfs.core.windows.net/output_folder"
 df.write.format("csv").save(output_path)
 ```
+
+<!-- START BADGE -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
+  <p>Refresh Date: 2026-04-07</p>
+</div>
+<!-- END BADGE -->

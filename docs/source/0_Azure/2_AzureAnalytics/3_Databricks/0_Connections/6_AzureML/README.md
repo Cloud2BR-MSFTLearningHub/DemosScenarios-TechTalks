@@ -10,13 +10,6 @@ Last updated: 2026-01-29
 
 ----------
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
-
 1. Set Up Azure Databricks
    - **Create a Databricks Workspace**: Go to the Azure portal and create a new Databricks workspace.
    - **Create a Cluster**: In the Databricks workspace, create a new cluster.
@@ -111,3 +104,10 @@ graph TD
     end
     Setup --> Connectivity --> Deployment
 ```
+
+<!-- START BADGE -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
+  <p>Refresh Date: 2026-04-07</p>
+</div>
+<!-- END BADGE -->

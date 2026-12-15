@@ -85,11 +85,11 @@ This folder contains all Microsoft badges and trophies earned during the learnin
 57. [Explore security concepts in Azure Machine Learning](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/_certifications/AzureAIMLDSpath/0_badges/57-Explore%20security%20concepts%20in%20Azure%20Machine%20Learning.pdf)
 58. [Introduction to Azure Database for PostgreSQL](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/_certifications/AzureAIMLDSpath/0_badges/58-Introduction%20to%20Azure%20Database%20for%20PostgreSQL.pdf)
 
+Last updated: 2026-01-29
+
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
   <p>Refresh Date: 2026-04-07</p>
 </div>
 <!-- END BADGE -->
-
-Last updated: 2026-01-29
