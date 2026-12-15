@@ -78,4 +78,5 @@ nav:
   - Visual Studio:
       - Overview: source/5_VisualStudio/README.md
       - Visual Studio 2015 license review: source/5_VisualStudio/demos/visual-studio-2015-license-review.md
+      - Azure Plan for Dev/Test: source/5_VisualStudio/demos/azure-plan-devtest.md
   - Source library: source-library.md

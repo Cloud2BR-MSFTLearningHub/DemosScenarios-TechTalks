@@ -14,6 +14,7 @@ Microsoft Visual Studio licensing resources and customer-review scenarios.
 ## Demos
 
 1. [Visual Studio 2015 license review](./demos/visual-studio-2015-license-review.md)
+2. [Azure Plan for Dev/Test and Visual Studio agreements](./demos/azure-plan-devtest.md)
 
 ## Important
 

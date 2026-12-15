@@ -33,6 +33,7 @@ Last updated: 2026-01-29
 ## Demos
 
 1. [Visual Studio 2015 license review](./demos/visual-studio-2015-license-review.md)
+2. [Azure Plan for Dev/Test and Visual Studio agreements](./demos/azure-plan-devtest.md)
 
 ## Important
 
