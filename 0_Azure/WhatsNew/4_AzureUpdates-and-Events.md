@@ -29,6 +29,12 @@ Last updated: 2026-01-29
 
 Use all three together: Azure Updates provides product and feature change information, the Microsoft Events catalog provides official event discovery, and the Americas event page provides a curated opportunity view that may include partner and community sessions.
 
+<p align="center">
+  <img src="./images/azure-updates-to-customer-action.png" alt="Azure updates from announcement to customer action" width="900">
+</p>
+
+*Figure 1 — Turn Azure announcements into an owned customer-action record.*
+
 ## Azure Updates
 
 The Azure Updates catalog is the primary place to review official product and feature changes.
@@ -56,6 +62,12 @@ For customer planning, capture:
 - Follow-up owner
 
 Azure Updates is useful for roadmap and change-control discussions, but it is not a commitment that every item will be available in every region or license program on the displayed date.
+
+<p align="center">
+  <img src="./images/microsoft-americas-event-discovery.png" alt="Microsoft and Americas event discovery" width="900">
+</p>
+
+*Figure 2 — Start with official Microsoft event discovery, then validate curated Americas sessions.*
 
 ## Microsoft Events Search Catalog
 
@@ -86,6 +98,12 @@ The Azure Upcoming Events — Americas page provides a curated event view that m
 - Registration and waitlist links
 
 Use the event page as a planning aid, not as the sole source of truth. Confirm event dates, locations, speakers, registration, travel, and cancellation terms with the official registration or event provider.
+
+<p align="center">
+  <img src="./images/azure-updates-events-review-workflow.png" alt="Azure updates and events review workflow" width="900">
+</p>
+
+*Figure 3 — Follow a consistent review workflow for updates, availability, events, and follow-up.*
 
 ## Recommended review workflow
 

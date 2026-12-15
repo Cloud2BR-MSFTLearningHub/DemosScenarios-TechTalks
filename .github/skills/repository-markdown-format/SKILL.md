@@ -51,6 +51,7 @@ Do not place reference bullets at the end of the page or use a separate `## Refe
 ## Required badge block
 
 Do not add a `Badge`, `Badges`, or `#attachment:Pasted Image` heading. Place the badge HTML directly at the end of the page as the final content.
+Do not create a standalone `Pasted Image`, `Attachment`, or `#attachment` section. Integrate images directly in the relevant explanation with alt text and an optional source/caption line.
 
 ```md
 <!-- START BADGE -->
