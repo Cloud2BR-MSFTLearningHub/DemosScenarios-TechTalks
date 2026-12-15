@@ -1,4 +1,4 @@
-﻿# Fabric Copilot Power Bi - Demo
+# Fabric Copilot Power Bi - Demo
 
 Costa Rica
 
@@ -8,25 +8,25 @@ Last updated: 2026-01-29
 
 ----------
 
-> Prerequisites:
+> Prerequisites: 
 >  - **Admin Account**: Ensure you have admin privileges in Microsoft Fabric.
 >  - **Licenses**: You need a paid Fabric capacity (F64 or higher) or Power BI Premium capacity (P1 or higher).
 
-## Wiki
+## Wiki 
 
 - [Enable Copilot in Fabric - Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/get-started/copilot-enable-fabric)
 - [Enable Fabric Copilot for Power BI - Power BI](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-enable-power-bi)
 - [How to enable Copilot in Fabric for Everyone](https://blog.fabric.microsoft.com/en-us/blog/how-to-enable-copilot-in-fabric-for-everyone-2/)
 
-## How to
+## How to 
 
-### Tenant configuration
+### Tenant configuration 
 
 1. **Sign In**: Log in to Microsoft Fabric using your admin account credentials.
 2. **Access Admin Portal**: Go to the Fabric settings and select the Admin portal from the menu.
 
    <img width="550" alt="image" src="https://github.com/user-attachments/assets/cc31e851-61b0-4030-a948-a9ccfe3f4ab7">
-
+   
 3. **Tenant Settings**: Navigate to the Tenant settings in the Admin portal.
 4. **Enable Copilot**: Use the search feature to locate the Copilot settings. Toggle the switch to enable Copilot in Fabric.
 
@@ -38,7 +38,7 @@ Last updated: 2026-01-29
 
 ### Configure Workspaces
 1. **Workspace Settings**: Ensure that your reports are located in a workspace with either Premium Power BI (P1 and above) or paid Fabric (F64 and above) capacity.
-
+   
     <img width="300" alt="image" src="https://github.com/user-attachments/assets/10399d45-a5e9-426f-818c-09cbded9b3b5">
 
 2. **Apply Capacity**: Check your license type in the Workspace settings and apply either Premium capacity or Fabric capacity to the workspace.

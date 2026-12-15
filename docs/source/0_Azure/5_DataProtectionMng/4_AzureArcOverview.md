@@ -1,8 +1,8 @@
-﻿# Azure Arc Overview
+# Azure Arc Overview 
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -26,7 +26,7 @@ Last updated: 2026-01-29
 - [What are Azure Arc-enabled data services?](https://learn.microsoft.com/en-us/azure/azure-arc/data/overview)
 - [Create Azure Arc data controller from Azure portal - Direct connectivity mode](https://learn.microsoft.com/en-us/azure/azure-arc/data/create-data-controller-direct-azure-portal)
 - [Create Azure Arc data controller in direct connectivity mode using CLI](https://learn.microsoft.com/en-us/azure/azure-arc/data/create-data-controller-direct-cli?tabs=windows)
-
+  
 </details>
 
 <details>
@@ -38,7 +38,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Arc Agents
+## Arc Agents 
 
 > The table below provides a comparison of the two agents, highlighting their specific uses and the types of resources they manage:
 

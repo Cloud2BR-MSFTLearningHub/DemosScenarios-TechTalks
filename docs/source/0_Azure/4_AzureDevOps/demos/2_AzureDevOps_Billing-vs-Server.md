@@ -1,4 +1,4 @@
-﻿# Azure DevOps Services vs Azure DevOps Server â€“ Technical Recap
+# Azure DevOps Services vs Azure DevOps Server – Technical Recap
 
 Costa Rica
 
@@ -39,7 +39,7 @@ Pros / Cons:
 - Cloud pros: low operational burden, automatic HA, global endpoints. Cons: less control over maintenance windows, compliance exceptions may apply.
 - On-Prem pros: absolute control over network and storage location. Cons: CAPEX and dedicated admin teams.
 
-Checklist if you choose Onâ€‘Prem:
+Checklist if you choose On‑Prem:
 - Size SQL Server (IOPS, memory), design backups and DR.
 - Plan maintenance windows and staging upgrades.
 - Define network segmentation and firewall rules.
@@ -54,7 +54,7 @@ What it means:
 
 Financial implications:
 - Cloud: predictable monthly billing, easier to scale up/down; watch usage spikes like pipeline minutes and artifact storage.
-- Onâ€‘Prem: higher upfront cost, possible lower long-term marginal cost, but staff & power are recurring.
+- On‑Prem: higher upfront cost, possible lower long-term marginal cost, but staff & power are recurring.
 
 Optimization tips:
 - Use self-hosted agents to reduce hosted pipeline minute costs.
@@ -65,23 +65,23 @@ Optimization tips:
 <summary><strong>Maintenance </strong></summary>
 
 - Cloud behavior: Microsoft pushes feature updates, security patches and platform improvements continuously. No server maintenance required.
-- Onâ€‘Prem responsibilities: You must plan upgrades, test migrations, apply security patches to OS/SQL, and maintain backups.
+- On‑Prem responsibilities: You must plan upgrades, test migrations, apply security patches to OS/SQL, and maintain backups.
 
 Best practices:
 - Cloud: follow Microsoft release notes; test critical pipelines in isolated projects after major changes.
-- Onâ€‘Prem: maintain a test/staging environment for upgrades and automate backups with restore drills.
-
+- On‑Prem: maintain a test/staging environment for upgrades and automate backups with restore drills.
+  
 </details>
 
 <details>
 <summary><strong>Scalability </strong></summary>
 
 - Cloud advantages: Elastic compute for hosted agents, storage scaled by the provider, and global endpoints for distributed teams.
-- Onâ€‘Prem constraints: Scale requires provisioning additional VMs/servers, storage and possibly database sharding/replication.
+- On‑Prem constraints: Scale requires provisioning additional VMs/servers, storage and possibly database sharding/replication.
 
 Capacity planning:
 - Cloud: rely on autoscaling and pay-as-you-grow.
-- Onâ€‘Prem: implement monitoring, capacity reserves and purchase cycles.
+- On‑Prem: implement monitoring, capacity reserves and purchase cycles.
 
 </details>
 
@@ -89,11 +89,11 @@ Capacity planning:
 <summary><strong>Security </strong></summary>
 
 - Cloud controls: Integrates with Microsoft Entra ID: SSO, MFA, Conditional Access and RBAC at organization/project level.
-- Onâ€‘Prem controls: Use AD, ADFS or custom auth; implement internal SIEM, bespoke firewall rules, HSMs and advanced network segmentation.
+- On‑Prem controls: Use AD, ADFS or custom auth; implement internal SIEM, bespoke firewall rules, HSMs and advanced network segmentation.
 
 Trade-offs:
 - Cloud reduces operational security burden but implies a shared responsibility model.
-- Onâ€‘Prem grants total control but requires mature security ops.
+- On‑Prem grants total control but requires mature security ops.
 
 Operational checklist:
 - Enforce least privilege, enable MFA, centralize audit logs, and periodically review access.
@@ -103,7 +103,7 @@ Operational checklist:
 <summary><strong>Integration </strong></summary>
 
 - Cloud strengths: Native connectors to Azure services, GitHub, marketplace extensions, webhooks and SaaS tooling.
-- Onâ€‘Prem strengths: Direct network access to internal systems (databases, legacy build systems, SCADA), enabling simpler internal integrations.
+- On‑Prem strengths: Direct network access to internal systems (databases, legacy build systems, SCADA), enabling simpler internal integrations.
 - Bridging strategies: Use self-hosted agents or secure gateway/proxy patterns to enable hybrid connectivity.
 
 </details>
@@ -112,11 +112,11 @@ Operational checklist:
 <summary><strong>Offline Use </strong></summary>
 
 Explanation:
-- Cloud requires internet access to reach Microsoft-managed endpoints; not suitable for strictly airâ€‘gapped environments.
-- Onâ€‘Prem can be fully offline, supporting builds, releases and artifact storage without external connectivity.
+- Cloud requires internet access to reach Microsoft-managed endpoints; not suitable for strictly air‑gapped environments.
+- On‑Prem can be fully offline, supporting builds, releases and artifact storage without external connectivity.
 
-- When to choose Onâ€‘Prem: Classified projects, OT/manufacturing environments, or government systems mandating network isolation.
-- Operational tips: For airâ€‘gapped Onâ€‘Prem, plan internal distribution of updates and secure artifact promotion procedures.
+- When to choose On‑Prem: Classified projects, OT/manufacturing environments, or government systems mandating network isolation.
+- Operational tips: For air‑gapped On‑Prem, plan internal distribution of updates and secure artifact promotion procedures.
 
 </details>
 
@@ -124,8 +124,8 @@ Explanation:
 <summary><strong>Compliance </strong></summary>
 
 - Cloud compliance:Microsoft maintains many certifications (ISO, SOC, GDPR, HIPAA etc.) and provides attestation packages.
-- Onâ€‘Prem compliance: Enables physical control, in-country data residency and customized retention/audit policies required by some regulations.
-- Decision guidance: Map specific regulatory controls to cloud provider attestations; choose Onâ€‘Prem if any required control cannot be satisfied by cloud attestations.
+- On‑Prem compliance: Enables physical control, in-country data residency and customized retention/audit policies required by some regulations.
+- Decision guidance: Map specific regulatory controls to cloud provider attestations; choose On‑Prem if any required control cannot be satisfied by cloud attestations.
 
 </details>
 
@@ -144,7 +144,7 @@ Billing Options:
 | Invoice Billing (Pay-As-You-Go) | No (after approval) | Requires credit check        |
 
 <details>
-<summary><strong>Payâ€‘Asâ€‘Youâ€‘Go</strong></summary>
+<summary><strong>Pay‑As‑You‑Go</strong></summary>
 
 - Description: Standard Azure subscription billing with monthly charges tied to consumption and purchased licenses.
 - When to choose: Small organizations, pilots, or projects with variable usage.
@@ -153,7 +153,7 @@ Billing Options:
 
 Operational tips:
 - Use budgets + alerts to prevent surprises.
-- Move heavy CI workloads to selfâ€‘hosted agents where cost-effective.
+- Move heavy CI workloads to self‑hosted agents where cost-effective.
 - Enable caching and incremental builds to reduce minutes.
 </details>
 
@@ -172,13 +172,13 @@ Operational tips:
 - Description: Partner-managed billing (billing handled by a CSP).
 - When to choose: Organizations that want partner-managed billing, consolidated vendor support or managed services.
 - Notes: Simplifies procurement but ties invoicing/support to the partner.
-
+  
 </details>
 
 <details>
-<summary><strong>Invoice Billing (Pay-As-You-Go â†’ Invoice)</strong></summary>
+<summary><strong>Invoice Billing (Pay-As-You-Go → Invoice)</strong></summary>
 
-- Description: Convert Payâ€‘Asâ€‘Youâ€‘Go to invoice billing for PO-driven organizations.
+- Description: Convert Pay‑As‑You‑Go to invoice billing for PO-driven organizations.
 - Requirements: Credit checks and Azure support engagement; expect lead time.
 - Operational note: Prepare procurement contacts and documentation before requesting conversion.
 
@@ -191,11 +191,11 @@ Primary cost drivers:
 - Marketplace paid extensions and premium Test Plans
 
 Billing roles (examples):
-- Billing owner: Azure subscription Owner, responsible for payment methods and invoices.
+- Billing owner: Azure subscription Owner, responsible for payment methods and invoices.  
 - Organization billing admin: Azure DevOps organization owner, links org to subscription and purchases organization licenses.
 
 Cost controls & best practices:
-- Use self-hosted agents: offload heavy builds to reduce hosted-minute cost.
+- Use self-hosted agents: offload heavy builds to reduce hosted-minute cost.  
 - Apply artifact retention policies: delete stale artifacts automatically.
 - Assign Stakeholder access for non-devs: reduce paid Basic seats.
 
@@ -307,10 +307,10 @@ Setup:
 - Key benefits:
   - Multi-stage CI/CD: YAML pipelines, artifact promotion, approvals and release gates.
   - Hybrid agent model: Microsoft-hosted agents for low ops and self-hosted agents inside your network for sensitive workloads.
-  - Traceability: Link work items â†’ commits â†’ builds â†’ releases for audit and reporting.
+  - Traceability: Link work items → commits → builds → releases for audit and reporting.
   - Test & artifacts: Integrated Test Plans and Azure Artifacts with retention controls.
 - Practical examples:
-  - Implement a multi-stage YAML pipeline that promotes an artifact dev â†’ staging â†’ prod with approval gates.
+  - Implement a multi-stage YAML pipeline that promotes an artifact dev → staging → prod with approval gates.
   - Deploy self-hosted agent pools inside a VNet to access internal DBs or private registries.
   - Use Azure Boards to link backlog items to PRs and pipeline runs for release notes and compliance evidence.
 - Implementation checklist:
@@ -362,10 +362,10 @@ Setup:
 </details>
 
 <details>
-<summary><strong>Offline / Airâ€‘gapped workflows</strong></summary>
+<summary><strong>Offline / Air‑gapped workflows</strong></summary>
 
-- When to choose Onâ€‘Prem: Classified projects, OT/manufacturing, or government systems that cannot accept external connectivity.
-- Operational checklist for airâ€‘gapped deployments:
+- When to choose On‑Prem: Classified projects, OT/manufacturing, or government systems that cannot accept external connectivity.
+- Operational checklist for air‑gapped deployments:
   - Plan internal distribution of updates and signed packages.
   - Implement strict artifact promotion and verification processes.
   - Run internal build agents and maintain private artifact registries.

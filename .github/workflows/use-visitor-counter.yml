@@ -1,4 +1,4 @@
-﻿name: Use Visitor Counter Logic
+name: Use Visitor Counter Logic
 
 on:
   pull_request:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:  # Allows manual triggering
   # schedule:
   #   - cron: '0 0 * * *' # Runs daily at midnight
-
+  
 permissions:
   contents: write
   pull-requests: write

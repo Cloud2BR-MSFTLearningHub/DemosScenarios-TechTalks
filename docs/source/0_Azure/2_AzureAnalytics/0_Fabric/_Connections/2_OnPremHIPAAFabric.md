@@ -1,4 +1,4 @@
-﻿# Integrating On-Premises Data into Microsoft Fabric
+# Integrating On-Premises Data into Microsoft Fabric
 
 Costa Rica
 
@@ -8,7 +8,7 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki
+## Wiki 
 
 - [How to access on-premises data sources in Data Factory/Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/data-factory/how-to-access-on-premises-data)
 - [Integrating On-Premises Data into Microsoft Fabric Using Data Pipelines - Blog](https://blog.fabric.microsoft.com/en-us/blog/integrating-on-premises-data-into-microsoft-fabric-using-data-pipelines-in-data-factory?ft=All)
@@ -28,12 +28,12 @@ Ensuring HIPAA compliance when connecting on-premises data to Microsoft Fabric i
 | **Business Associate Agreement (BAA)** | **Sign a BAA with Microsoft:** Ensure that you have a signed Business Associate Agreement with Microsoft, which outlines their responsibilities in protecting your data. |
 | **Training and Awareness**  | - **Staff Training:** Provide regular training to your staff on HIPAA compliance and data protection best practices.   <br/> - **Awareness Programs:** Implement awareness programs to keep staff informed about the importance of data security and compliance.                 |
 
-## How to connect
+## How to connect 
 
 > General Considerations: <br/>
 > - **Business Associate Agreement (BAA)**: Have a signed BAA with Microsoft to ensure they are also compliant with HIPAA requirements. <br/>
 > - **Regular Audits**: Conduct regular audits to ensure compliance to maintain compliance across the method. <br/>
-> - **Training and Awareness**: Provide staff training and implement awareness programs.
+> - **Training and Awareness**: Provide staff training and implement awareness programs. 
 
 There are a few methods to connect on-premises data to Microsoft Fabric:
 
@@ -58,7 +58,7 @@ There are a few methods to connect on-premises data to Microsoft Fabric:
    - Navigate to the admin portal in Microsoft Fabric.
    - Select the settings icon (gear icon) at the top right of the page.
    - Choose "Manage connections and gateways" from the dropdown menu.
-
+     
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/0acdb168-c806-45f2-8f77-6562f9ec258b">
 
    - In the New connection dialog, select "On-premises" and provide your gateway cluster, resource type, and relevant information.

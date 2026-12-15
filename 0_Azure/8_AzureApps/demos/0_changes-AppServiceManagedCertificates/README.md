@@ -1,4 +1,4 @@
-﻿# Important Changes to App Service Managed Certificates: Is Your Certificate Affected? - Overview
+# Important Changes to App Service Managed Certificates: Is Your Certificate Affected? - Overview 
 
 Costa Rica
 
@@ -15,7 +15,7 @@ Last updated: 2026-01-29
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
 
-- [App Service Managed Certificate (ASMC) changes â€“ July 28, 2025](https://learn.microsoft.com/en-us/azure/app-service/app-service-managed-certificate-changes-july-2025)
+- [App Service Managed Certificate (ASMC) changes – July 28, 2025](https://learn.microsoft.com/en-us/azure/app-service/app-service-managed-certificate-changes-july-2025)
 - [Important Changes to App Service Managed Certificates: Is Your Certificate Affected?](https://techcommunity.microsoft.com/blog/appsonazureblog/important-changes-to-app-service-managed-certificates-is-your-certificate-affect/4435193)
 
 </details>
@@ -32,8 +32,8 @@ Last updated: 2026-01-29
 <details>
 <summary><b> Public Network </b> (Click to expand)</summary>
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/b81befa9-a84b-40fc-9268-23bce1da7b5e" />
-
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/b81befa9-a84b-40fc-9268-23bce1da7b5e" /> 
+ 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/4b6c7b74-7dd7-4877-b340-e800ae675a48" />
 
 </details>
@@ -41,18 +41,18 @@ Last updated: 2026-01-29
 <details>
 <summary><b> Private Network </b> (Click to expand)</summary>
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/ac55c945-1b01-4687-a417-29bb87a19508" />
-
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/ac55c945-1b01-4687-a417-29bb87a19508" /> 
+ 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/477e8b23-c43f-425e-a3ef-93a46bad37a7" />
 
 <img width="700" height="962" alt="image" src="https://github.com/user-attachments/assets/aaf516b2-a081-4a84-a13c-bd5b3fc47b60" />
 
 </details>
 
-> Youâ€™re affected if public accessibility is blocked in any of these ways:
+> You’re affected if public accessibility is blocked in any of these ways:
 > - `Public network access = Disabled`
 > - `Private endpoints` only (VNet-only access)
-> - `IP restrictions` that `donâ€™t allow the CAâ€™s HTTP challenge`
+> - `IP restrictions` that `don’t allow the CA’s HTTP challenge`
 > - `Client-certificate enforcement` on incoming requests
 
 [This query](./query-how_to_know_if_your_site_is_not_publicly_accessible.kql), finds any App Service that meets any of those four conditions
@@ -61,15 +61,15 @@ https://github.com/user-attachments/assets/13cac993-764f-4fb7-972e-3c54d2f3cb8f
 
 ## Your site uses Azure Traffic Manager "nested" or "external" endpoints
 
-> **Youâ€™re affected if your App Service uses Azure Traffic Manager with any of these endpoint types:**
-> - `Nested endpoints`
+> **You’re affected if your App Service uses Azure Traffic Manager with any of these endpoint types:**  
+> - `Nested endpoints`  
 > - `External endpoints`
 
 > [!TIP]
->  Only **Azure Endpoints** in Traffic Manager are supported for App Service Managed Certificate creation and renewal.
-> **Action:**
-> - Transition to using  [Azure Endpoints for your Traffic Manager profile](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-endpoint-types#azure-endpoints)
-> - If you cannot switch, you must obtain and bind your own [SSL certificate for the custom domain](https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-certificate?tabs=apex%2Crbac%2Cazure-cli)
+>  Only **Azure Endpoints** in Traffic Manager are supported for App Service Managed Certificate creation and renewal.  
+> **Action:**  
+> - Transition to using  [Azure Endpoints for your Traffic Manager profile](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-endpoint-types#azure-endpoints)  
+> - If you cannot switch, you must obtain and bind your own [SSL certificate for the custom domain](https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-certificate?tabs=apex%2Crbac%2Cazure-cli)  
 
 
 <!-- START BADGE -->

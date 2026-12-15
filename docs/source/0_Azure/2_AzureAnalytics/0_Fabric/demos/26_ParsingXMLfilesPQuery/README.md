@@ -1,4 +1,4 @@
-﻿# Parsing XML files in Power Query - Overview
+# Parsing XML files in Power Query - Overview 
 
 Costa Rica
 
@@ -10,7 +10,7 @@ Last updated: 2026-01-29
 
 > Parsing an XML file and converting it into columns and rows using Microsoft Fabric's Data Factory
 
-## Wiki
+## Wiki 
 
 <details>
 <summary><b>List of References </b> (Click to expand)</summary>
@@ -21,7 +21,7 @@ Last updated: 2026-01-29
 </details>
 
 
-## Content
+## Content 
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>
@@ -39,7 +39,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+## Overview 
 
 | **Technical Overview**       | **Details**                                                                                                                                                       |
 |------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -49,7 +49,7 @@ Last updated: 2026-01-29
 | **Copy Activity Configuration** | `Source Settings`:<br/>  - **XmlSource**: Specifies the XML source settings, including the root node path, which defines the starting point for data extraction.<br/>  - **Compression**: Configure compression settings if the XML file is compressed, ensuring that the data is properly decompressed before processing.<br/>`Destination (sink) Settings`:<br/>  - **SqlDestination (sink)**: Specifies the SQL Destination (sink) settings or other destination settings, including table names and data types.<br/>  - **Column Mapping**: Map the XML elements to the destination columns, ensuring that each piece of data is correctly placed in the target schema. |
 | **Running the Pipeline**  | - **Validation**: Validate the pipeline to ensure there are no configuration errors, checking for issues such as missing fields or incorrect data types.<br/>- **Debugging**: Debug the pipeline to test the data flow and ensure it works as expected, identifying and resolving any issues that arise during the process.<br/>- **Execution**: Run the pipeline to parse the XML file and load the data into the destination, monitoring the process to ensure successful completion and data accuracy. |
 
-## Demo
+## Demo 
 
 > [!IMPORTANT]
 > Tips
@@ -143,7 +143,7 @@ Last updated: 2026-01-29
       - **Delimiter**: Specify the delimiter (e.g., comma `,`).
       - **Header**: Choose whether to include headers in the output file.
       - **Compression**: If needed, specify the compression type (e.g., gzip).
-
+   
            <img width="550" alt="image" src="https://github.com/user-attachments/assets/ef38a2ec-19bb-4056-8dfd-4c172b92b9fd" />
 
 3. **Copy Behavior**: Ensure that the copy behavior is set correctly to avoid the error. Since you are copying from a folder to a single file, you need to specify the correct behavior. In the Destination (sink) settings, `set the Copy behavior to PreserveHierarchy`.

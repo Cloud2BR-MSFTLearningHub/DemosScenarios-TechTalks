@@ -1,4 +1,4 @@
-﻿# Fabric: Medallion Architecture Overview
+# Fabric: Medallion Architecture Overview 
 
 Costa Rica
 
@@ -35,7 +35,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+## Overview 
 
 > The medallion architecture is a data design pattern used in data lakes and lakehouses to organize data at different levels of refinement. It's a best practice for managing the data lifecycle and ensuring data quality
 
@@ -56,7 +56,7 @@ Last updated: 2026-01-29
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/4bbb5f10-415b-44b2-8fd0-a5a12482ce2c">
 
-## Demo
+## Demo 
 
 Implementing a medallion architecture provides several benefits:
 - **Data Quality**: By organizing data into layers, you can apply quality checks and transformations in a structured manner, ensuring that the data in the Gold layer is reliable and ready for analysis.
@@ -73,7 +73,7 @@ Implementing a medallion architecture provides several benefits:
    - Navigate to the Fabric portal.
    - Click on `Create a resource` and select `Fabric Workspace`.
    - Provide a name and other required details, then create the workspace.
-
+     
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/8f259cac-1dcb-4129-9070-0b31899c4ab4">
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/2f3225fc-6aa6-4eeb-8207-75038b36f18f">
@@ -83,9 +83,9 @@ Implementing a medallion architecture provides several benefits:
 2. **Create Lakehouses**: Set up three lakehouses for the Bronze, Silver, and Gold layers.
    - In your Fabric workspace, create three lakehouses named `raw_Bronze`, `cleansed_Silver`, and `curated_Gold`.
 
-    |  Go to Data Engineering   |   Create the 3 lakehouses  |
-    | --- | --- |
-    |<img src="https://github.com/user-attachments/assets/f0f5baf2-9ad2-4422-9089-14aa28ae5181" width="250"> | <img src="https://github.com/user-attachments/assets/5827c73a-1291-4fb6-a2c6-0c61f4808164" width="550"> |
+    |  Go to Data Engineering   |   Create the 3 lakehouses  | 
+    | --- | --- | 
+    |<img src="https://github.com/user-attachments/assets/f0f5baf2-9ad2-4422-9089-14aa28ae5181" width="250"> | <img src="https://github.com/user-attachments/assets/5827c73a-1291-4fb6-a2c6-0c61f4808164" width="550"> | 
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/ca3c64c7-d414-4ec0-8cbc-cf39548bf758">
 
@@ -97,25 +97,25 @@ Implementing a medallion architecture provides several benefits:
    - List all the data sources such as databases, APIs, file systems, etc.
 
      > Let's suppose you have your data locally as csv, you can upload your data to the raw layer:
-
+        
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/0ebd4ca9-80f6-4d1c-a28c-fc7ab6988538">
 
      > You need to load the data as tables, either to a new table or to a existing one:
-
-        |  Load information as table   |   To a new one or existing one |
-        | --- | --- |
-        |  <img width="550" alt="image" src="https://github.com/user-attachments/assets/09994e75-3029-4f61-aac8-b50f7c5fd2b1"> |  <img width="550" alt="image" src="https://github.com/user-attachments/assets/2b25d187-85e2-48e7-9a97-e7549f28ed9c"> |
+     
+        |  Load information as table   |   To a new one or existing one | 
+        | --- | --- | 
+        |  <img width="550" alt="image" src="https://github.com/user-attachments/assets/09994e75-3029-4f61-aac8-b50f7c5fd2b1"> |  <img width="550" alt="image" src="https://github.com/user-attachments/assets/2b25d187-85e2-48e7-9a97-e7549f28ed9c"> | 
 
 2. **Create Dataflows or Pipelines**: Use Data Factory to create dataflows or pipelines that ingest data into the Bronze lakehouse.
    - In Data Factory, create a new pipeline.
    - Add activities to the pipeline to ingest data from the identified sources.
 
      > Image you want to extract data from your `sql database`
-
+     
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/1b186362-8041-4bd7-b797-ea2061d80b63">
 
         > Sample table:
-
+        
         ```sql
         CREATE TABLE dbo.Employees (
             EmployeeID INT PRIMARY KEY,
@@ -126,9 +126,9 @@ Implementing a medallion architecture provides several benefits:
             JobTitle VARCHAR(50),
             Salary DECIMAL(10, 4)
         );
-
+        
         INSERT INTO dbo.Employees (EmployeeID, FirstName, LastName, BirthDate, HireDate, JobTitle, Salary)
-        VALUES
+        VALUES 
         (1, 'John', 'Doe', '1985-11-15', '2010-03-10', 'Software Engineer', 75000.0000),
         (2, 'Jane', 'Smith', '1990-05-22', '2012-07-18', 'Project Manager', 85000.0000),
         (3, 'Emily', 'Jones', '1988-04-17', '2014-06-25', 'Data Analyst', 65000.0000),
@@ -180,16 +180,16 @@ Implementing a medallion architecture provides several benefits:
 
         # Perform transformations (if any)
         silver_df = bronze_df  # Assuming no transformations for simplicity
-
+        
         # Write data to the Silver layer
         silver_df.write.mode("overwrite").option("mergeSchema", "true").format("delta").save("abfss://<your-container-name>@<your-storage-account-name>.dfs.core.windows.net/<your-silver-lakehousename>.Lakehouse/Tables/<table_name>")
         ```
-
+  
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/16181f57-67b6-4141-8259-cf2ca0fc072e">
 
-
+        
         > If you want see more, click [here](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/2_AzureAnalytics/0_Fabric/demos/15_FabricMedallionArch/src/0_notebook_bronze_to_silver.ipynb) to see a sample of the notebook.
-
+        
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/5affce77-ec21-4b03-881e-877ff2425b9d">
 
 ### Step 4: Curate Data in the Gold Layer
@@ -211,14 +211,14 @@ Implementing a medallion architecture provides several benefits:
         ```python
         # Read data from the Silver layer
         silver_df = spark.read.format("delta").load("abfss://<your-container-name>@<your-storage-account-name>.dfs.core.windows.net/<your-silver-lakehouse>.Lakehouse/Tables/<table name>")
-
+        
         # Perform aggregations
         gold_df = silver_df.groupBy("Name").agg(
             sum("Count").alias("TotalCount"),
             avg("price").alias("AveragePrice"),
             avg("tax").alias("AverageTax")
         )
-
+        
         # Write data to the Gold layer
         gold_df.write.mode("overwrite").option("mergeSchema", "true").format("delta").save("abfss://<your-container-name>@<your-storage-account-name>.dfs.core.windows.net/<your-gold-lakehouse name>.Lakehouse/Tables/<your table name>")
         ```
@@ -235,18 +235,18 @@ Implementing a medallion architecture provides several benefits:
 
 ### Step 6: Enable Data Access for Reporting
 1. **Configure SQL Analytics Endpoint**:
-   - Validate if you have the SQL Analytics Endpoint configured, you can review it from workspace view, primarly is required for Gold layer to be accessible to your reporting tools.
+   - Validate if you have the SQL Analytics Endpoint configured, you can review it from workspace view, primarly is required for Gold layer to be accessible to your reporting tools. 
 
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/77b4cbf9-6dba-4cc5-bc20-5755ae14bc8b">
 
 2. Create a semantic models with the required tables for the report.
 
    - Go to your gold layer.
-
+        
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/8b4b7de1-fff4-4d1e-acda-15ef00aa88a2">
 
    - Create the semantic model:
-
+        
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/91464446-262a-4dd1-9234-69cf7d889876">
 
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/2cd16d3a-3ac8-4546-bb14-9d066cdabb62">
@@ -264,15 +264,15 @@ Implementing a medallion architecture provides several benefits:
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/1ae58ad5-8c91-452b-ad79-2e14e38c69a1">
 
         > If you click `auto-create report` Copilot will create a draft report for you:
-
+        
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/2c3403ca-0cde-4008-a8c1-ae3c92f196e8">
 
         > You can edit your report:
-
+        
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/69ecd0e9-0a1a-42ac-b39c-23ec65257fa1">
-
+        
         > Also, you can levarage AI capabilities with Copilot:
-
+        
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/01cb521f-8529-4097-95bf-7c30a92fefd2">
 
 <!-- START BADGE -->

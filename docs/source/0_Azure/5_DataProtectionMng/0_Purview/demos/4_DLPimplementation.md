@@ -1,4 +1,4 @@
-﻿# Data Loss Prevention (DLP) in Azure Purview - How to configure it
+# Data Loss Prevention (DLP) in Azure Purview - How to configure it 
 
 Costa Rica
 
@@ -11,7 +11,7 @@ Last updated: 2026-01-29
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
-
+  
 - [Learn about the new Microsoft Purview portal](https://learn.microsoft.com/en-us/purview/purview-portal)
 - [Microsoft Purview compliance portal](https://learn.microsoft.com/en-us/purview/purview-compliance-portal)
 
@@ -55,7 +55,7 @@ Last updated: 2026-01-29
 
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/bab1c3cf-2bc0-4646-aa8f-92805d68e30f" />
 
-
+        
   https://github.com/user-attachments/assets/a9165b97-f197-4f37-877e-9776015a3297
 
 
@@ -65,7 +65,7 @@ Last updated: 2026-01-29
 - Customize notification messages to inform users about the policy and the actions taken.
 
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/a827175b-8520-4b01-8d26-e95e599850db">
-
+    
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/5b44727d-013a-45f6-9e57-91bd4294cf0e" />
 
 ## Customize access and override settings
@@ -91,7 +91,7 @@ https://github.com/user-attachments/assets/eb3d57d3-5bef-43f2-b069-1d25c3ef047b
 
 - **Endpoint DLP**: Configure settings for endpoint devices to restrict actions like copying, printing, or transferring sensitive data
 - **Integration with Microsoft Defender**: Extend DLP alerts to Microsoft Defender XDR and Microsoft Sentinel for advanced threat detection and response
-
+     
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

@@ -1,15 +1,15 @@
-﻿# Azure Cosmos DB Partition Merge: Overview
+# Azure Cosmos DB Partition Merge: Overview 
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
 
 ----------
 
-## Wiki
+## Wiki 
 
 - [Merge partitions in Azure Cosmos DB (preview)](https://learn.microsoft.com/en-us/azure/cosmos-db/merge?tabs=azure-powershell%2Cnosql)
 - [Redistribute throughput across partitions (preview)](https://learn.microsoft.com/en-us/azure/cosmos-db/nosql/distribute-throughput-across-partitions?tabs=azure-powershell%2Cnosql)
@@ -22,7 +22,7 @@ Last updated: 2026-01-29
 - [Live Migrate Azure Cosmos DB SQL API Containers data with Spark Connector and Azure Databricks](https://github.com/Azure/azure-sdk-for-java/tree/main/sdk/cosmos/azure-cosmos-spark_3_2-12/Samples/DatabricksLiveContainerMigration)
 
 
-## Requirements
+## Requirements 
 
 To be eligible for the partition merge preview in Azure Cosmos DB, your account must meet the following criteria:
 
@@ -36,19 +36,19 @@ To be eligible for the partition merge preview in Azure Cosmos DB, your account 
 
 ## How to Pass the Eligibility Check
 
-1. **Update SDKs**:
+1. **Update SDKs**: 
    - Ensure your applications are using the supported SDK versions. Update them if necessary.
    - **Steps**:
      - Check your current SDK version in your project dependencies.
      - Update to the latest supported version using your package manager (e.g., NuGet for .NET, Maven for Java).
-2. **Monitor Throughput and Storage**:
+2. **Monitor Throughput and Storage**: 
    - Regularly check your containers to ensure they meet the throughput and storage conditions.
    - **Steps**:
      - Use the Azure portal to monitor RU/s and storage metrics.
      - Adjust throughput settings if necessary to stay within the required limits.
 3. **Check Backup Mode**:
    - Navigate to the **Backup & Restore** section in the Azure portal for your Cosmos DB account.
-   - Ensure that your account is not configured for Point-in-Time Restore (PITR).
+   - Ensure that your account is not configured for Point-in-Time Restore (PITR). 
    - **Steps**:
      - Go to your Cosmos DB account in the Azure portal.
      - Select **Backup & Restore**.
@@ -64,9 +64,9 @@ To be eligible for the partition merge preview in Azure Cosmos DB, your account 
    - **Steps**:
      - Follow the on-screen instructions to complete the diagnostic.
      - Review the results and take any recommended actions.
-
+       
        <img width="450" alt="image" src="https://github.com/user-attachments/assets/93301f2d-bdab-4f02-a762-cedef8414a84">
-
+   
 ## Troubleshooting Guide: Additional Steps if Fails
 
 ### if Backup Policy Needs Adjustment
@@ -81,7 +81,7 @@ To be eligible for the partition merge preview in Azure Cosmos DB, your account 
 > [!Note]
 > You would have to create a new Azure Cosmos DB account with the periodic backup policy and migrate your data to this new account.
 
-Workaround - Create a New Account with Periodic Backups:
+Workaround - Create a New Account with Periodic Backups: 
 
 1. **Create a New Cosmos DB Account**:
    - Navigate to the Azure portal and select **Create a resource**.
@@ -95,7 +95,7 @@ Workaround - Create a New Account with Periodic Backups:
 2. **Migrate Data to the New Account**:
    - Use Azure Data Migration tools, Azure Data Factory or scripts to transfer your data from the existing account to the new one.
    - Ensure that all data and configurations are correctly migrated.
-
+  
 | **Method**                | **Steps**                                                                                     | **Suitable For**                                                                 |
 |---------------------------|-----------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
 | **Data Migration Tool**   | 1. **Install the Tool**: Download and install from GitHub.<br/>2. **Prepare Databases**: Set up source and target databases.<br/>3. **Configure Tool**: Set up source and target connections.<br/>4. **Perform Migration**: Select data and start migration.<br/>5. **Verify Data**: Check data integrity.<br/>6. **Update Applications**: Update connection strings and test applications. | Small to medium-sized migrations, one-time migrations, and scenarios where a simple tool is sufficient. |
@@ -138,7 +138,7 @@ Workaround - Create a New Account with Periodic Backups:
      - Once the migration is complete, verify that all data has been correctly transferred to the target database.
      - Ensure that the data structure and configurations are intact.
 - Step 6: Update Applications
-  1. **Update Connection Strings**: Update your applicationâ€™s connection strings to point to the new Cosmos DB account.
+  1. **Update Connection Strings**: Update your application’s connection strings to point to the new Cosmos DB account.
   2. **Test Applications**: Run tests to ensure that your applications are functioning correctly with the new database.
 
 ### Using Azure Data Factory
@@ -175,7 +175,7 @@ Workaround - Create a New Account with Periodic Backups:
      ```
      com.azure.cosmos.spark:azure-cosmos-spark_3_2-12:<version>
      ```
-3. **Configure the Spark Session**: Configure your Spark session to use the Azure Cosmos DB Spark connector. Hereâ€™s an example configuration:
+3. **Configure the Spark Session**: Configure your Spark session to use the Azure Cosmos DB Spark connector. Here’s an example configuration:
      ```scala
      import com.azure.cosmos.spark._
      import org.apache.spark.sql.SparkSession
@@ -188,7 +188,7 @@ Workaround - Create a New Account with Periodic Backups:
        .config("spark.cosmos.container", "<source-container>")
        .getOrCreate()
      ```
-
+     
 4. **Read Data from the Source Cosmos DB**: Use the Spark DataFrame API to read data from the source Cosmos DB container:
      ```scala
      val sourceDF = spark.read.cosmos()
@@ -209,10 +209,10 @@ Workaround - Create a New Account with Periodic Backups:
        .mode("append")
        .save()
      ```
-
+     
 6. **Monitor the Migration**: Use Databricks monitoring tools to track the progress and performance of your migration job.
 
-## Risks & Mitigation
+## Risks & Mitigation 
 
 | **Risk**                         | **Description**                                                                 | **Mitigation Strategies**                                                                                   |
 |----------------------------------|---------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|

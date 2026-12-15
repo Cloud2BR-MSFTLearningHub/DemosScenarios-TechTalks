@@ -1,4 +1,4 @@
-﻿# HDAP Azure Data resources related - Overview
+# HDAP Azure Data resources related - Overview 
 
 > Housing and Disability Advocacy Program (HDAP)
 
@@ -25,12 +25,12 @@ Last updated: 2026-01-29
 </details>
 
 
-## Azure Key Vault
+## Azure Key Vault 
 
 > `Azure Key Vault` is a cloud service for securely storing and accessing secrets, such as API keys, passwords, certificates, and cryptographic keys.
 
 > [!NOTE]
-> Azure Key Vault is essential for HDAP (Housing and Disability Advocacy Program) as it securely stores and manages sensitive information like API keys, passwords, and certificates. It supports different key types and protection methods, ensuring robust security. It uses Microsoft Entra ID (formerly Azure Active Directory) for authentication and role-based access control (RBAC), providing detailed logs and configurable alerts for monitoring access and usage.
+> Azure Key Vault is essential for HDAP (Housing and Disability Advocacy Program) as it securely stores and manages sensitive information like API keys, passwords, and certificates. It supports different key types and protection methods, ensuring robust security. It uses Microsoft Entra ID (formerly Azure Active Directory) for authentication and role-based access control (RBAC), providing detailed logs and configurable alerts for monitoring access and usage. 
 
 | Feature | Description |
 |---------|-------------|
@@ -89,7 +89,7 @@ From [Choose an Azure compute service](https://learn.microsoft.com/en-us/azure/a
 | **Storage Options** | - Can use Azure Disks for persistent storage attached to VMs. |
 | **Scalability and Availability** | - Azure Virtual Machine Scale Sets allow you to create and manage a group of identical VMs for high availability and scalability. <br/> - Availability Sets ensure that VMs are distributed across multiple physical servers to avoid single points of failure. |
 
-
+  
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

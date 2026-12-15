@@ -1,15 +1,15 @@
-﻿#  Arc SQL Server - How to setup
+#  Arc SQL Server - How to setup
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
 
 ----------
 
-## Wiki
+## Wiki 
 
 <details>
 <summary><b>Table of Wiki </b> (Click to expand)</summary>
@@ -18,11 +18,11 @@ Last updated: 2026-01-29
 - [Azure Arc overview](https://learn.microsoft.com/en-us/azure/azure-arc/overview)
 - [Install the Azure Connected Machine agent to enable Azure Arc](https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-connected-machine-agent?tabs=WindowsScript)
 - [For VMs outside of Microsoft - Connect Windows Server machines to Azure through Azure Arc Setup](https://learn.microsoft.com/en-us/azure/azure-arc/servers/onboard-windows-server)
-
+  
 </details>
 
 
-## Content
+## Content 
 
 <details>
 <summary><b>Table of Content </b> (Click to expand)</summary>
@@ -71,9 +71,9 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
 - Step 2: Connect SQL Server to Azure Arc
    1. **Generate Onboarding Script**:
       - In the Azure portal, navigate to **Azure Arc** > **SQL Server** > **+ Add**.
-
+        
         <img width="700" alt="image" src="https://github.com/user-attachments/assets/62f4be21-c24b-490a-bb1e-b41a88711b72">
-
+        
       - Follow the wizard to generate an onboarding script. This script will connect your SQL Server instance to Azure Arc.
    2. **Run the Script**: Execute the script on your SQL Server machine. This will install the necessary extensions and connect your SQL Server instance to Azure Arc.
 - Step 3: Validate the Connection
@@ -128,7 +128,7 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
     1. Go to your AKS and run the instructions via Azure CLI:
 
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/8623dd30-6bce-4c2b-9179-9755696363bd">
-
+  
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/5021f8b8-6145-48a1-b2f5-41c37ff12233">
 
         - Connect your AKS cluster to Azure Arc:  `az connectedk8s connect --name <clusterName> --resource-group <resourceGroupName> --location <location> --tags <key1=value1> <key2=value2> --correlation-id <correlationId>`
@@ -140,11 +140,11 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
             <img width="550" alt="image" src="https://github.com/user-attachments/assets/5469daa0-8e97-42b4-a658-8f8cd701be24">
 
        - Run the following command in the k8s: `az k8s-extension create --name azuremonitor-containers --extension-type Microsoft.AzureMonitor.Containers --scope cluster --cluster-name <clusterName> --resource-group <resourceGroupName> --cluster-type connectedClusters`
-
+       
            <img width="550" alt="image" src="https://github.com/user-attachments/assets/c14d0add-47b8-4ae1-a1d0-39b8494586c8">
 
         - Validate that the extention was added:
-
+          
             <img width="550" alt="image" src="https://github.com/user-attachments/assets/92c4db6b-c0dc-483b-a6db-a272c7cdd9ec">
 
        - Run the following command in the k8s: `az aks enable-addons --addons monitoring --name <cluster-name> --resource-group <resource-group-name>`
@@ -152,7 +152,7 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
             <img width="550" alt="image" src="https://github.com/user-attachments/assets/7ef454aa-3d5b-4739-b6a2-8381b8726226">
 
 - Step 4: **Create Custom Location**:
-  - Install the required Azure CLI extensions: `az extension add --name customlocation`
+  - Install the required Azure CLI extensions: `az extension add --name customlocation` 
   - Enable the custom locations feature: `az connectedk8s enable-features -n <clusterName> -g <resourceGroupName> --features cluster-connect custom-locations`
 
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/4069fbaf-0da2-4c46-adb7-d9bb6c58fe60">
@@ -171,21 +171,21 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
       - Get the Host Resource ID: `az connectedk8s show --name <clusterName> --resource-group <resourceGroupName>`
       - If want to explore the a GUI method, you can go to the Azure portal, navigate to **Custom locations** under **Azure Arc**.
           - Click on **+ Add** and follow the prompts to create a custom location linked to your Kubernetes cluster.
-
+        
             <img width="550" alt="image" src="https://github.com/user-attachments/assets/78a79f8d-aab2-403b-b732-f2d57f505491">
-
+    
             <img width="550" alt="image" src="https://github.com/user-attachments/assets/2b041545-c425-4167-b4aa-592a132c0b28">
-
+    
             <img width="550" alt="image" src="https://github.com/user-attachments/assets/0fb0e335-7c2f-40d6-98a7-ec63dbb2babf">
-
+    
           - Validate that the custom location is created, you should see something like this:
-
+    
             <img width="550" alt="image" src="https://github.com/user-attachments/assets/0ac58efb-8a8e-4097-a049-30ef8dfe8bea">
 
 - Step 5: Set Up Azure Arc Data Controller
 
   > The Azure Arc data controller is a key component of Azure Arc-enabled data services. It allows you to run Azure data services on-premises, at the edge, and in multi-cloud environments using Kubernetes.
-
+  
     | **Feature**                | **Description**                                                                 |
     |----------------------------|---------------------------------------------------------------------------------|
     | **Provisioning and Management** | Consistent way to provision, manage, and monitor data services across environments. |
@@ -195,7 +195,7 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
     | **Azure Integration**      | Integrates with Azure for additional functionalities like monitoring and security. |
 
     > Understanding Azure Arc data controller types of connection
-
+    
     | Feature/Aspect                | Directly Connected Mode                                                                 | Indirectly Connected Mode                                                                 |
     |-------------------------------|-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
     | **Real-time Integration**     | Yes, real-time integration with Azure services like Azure Monitor, Security Center, etc. | No, periodic synchronization with Azure                                                   |
@@ -214,7 +214,7 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
     2. Create the Data Controller:
 
        `az arcdata dc create --name <data-controller-name> --resource-group <resource-group> --custom-location <custom-location> --connectivity-mode <direct|indirect> --location <location> --k8s-namespace <namespace>`
-
+       
         - You can also use the Azure Portal:
 
           <img width="550" alt="image" src="https://github.com/user-attachments/assets/d5b8aa74-81f9-4a0f-90f2-315d1d035710">
@@ -229,7 +229,7 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
 
     3. Connect SQL Managed Instance to Azure Arc
        - **Navigate to Azure Arc Data Services**: Go to the Azure portal. In the left-hand menu, select **Azure Arc** > **Data services**.
-
+        
            <img width="550" alt="image" src="https://github.com/user-attachments/assets/8710b913-5f1e-4a6e-af92-cd2cf9f99dca">
 
        - **Add SQL Managed Instance**:
@@ -306,7 +306,7 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
 8. **SQL Server Settings**: Configure SQL Server settings such as SQL authentication mode, SQL connectivity, and storage configuration.
 
     - Ensure the **SQL Server port (1433)** is open for inbound traffic.
-
+    
         <img width="613" alt="image" src="https://github.com/user-attachments/assets/bd884281-fec5-4f68-ba1d-5b4ebb042eb4" />
 
 9. **Review + Create**: Review all the settings and click **Create** to deploy the VM.
@@ -368,7 +368,7 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/86a0edf1-c85a-45f8-8e90-d461ad02231a" />
 
 > [!IMPORTANT]
-> To connect a SQL Server running on an Azure VM to Azure Arc, you don't need to create an Azure Arc Data Controller. You should use the Azure Connected Machine Agent to onboard the VM to Azure Arc and then install the Azure extension for SQL Server.
+> To connect a SQL Server running on an Azure VM to Azure Arc, you don't need to create an Azure Arc Data Controller. You should use the Azure Connected Machine Agent to onboard the VM to Azure Arc and then install the Azure extension for SQL Server. 
 
 5. **Install the Azure Connected Machine Agent**:
    - **Download the agent**: Go to the Azure Portal, navigate to **Azure Arc** > **Servers** > **Add**.
@@ -383,7 +383,7 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
    - After the extension is installed, verify that the SQL Server instance is registered with Azure Arc.
    - Go to **Azure Arc** > **SQL Server** in the Azure Portal and check for the newly registered SQL Server instance.
 
-
+  
 9. **Generate the Onboarding Script**: Follow [this steps](https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-connected-machine-agent?tabs=WindowsScript#generate-an-installation-script) to create the script.
 
     |Steps | Visual guidance |
@@ -403,7 +403,7 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
        > - Download the agent from the Microsoft Download Center. <br/>
        > - Install the agent on the server. <br/>
        > - Create the Azure Arc-enabled server resource and associate it with the agent.
-
+  
 
       <img width="821" alt="image" src="https://github.com/user-attachments/assets/8d8c0cc7-8a57-4b95-a8b7-a2fdcc2f74d1" />
 
@@ -416,9 +416,9 @@ Azure Sentinel: Enhance security by using Azure Sentinel for SIEM (security info
    - After running the script, go back to the Azure portal.
    - Navigate to **Azure Arc** > **SQL Server**.
    - Check if your SQL Server instance is listed and verify its status.
-
-        | Before the setup |  After the setup |
-        | ----- | ---- |
+    
+        | Before the setup |  After the setup | 
+        | ----- | ---- | 
         | <img width="550" alt="image" src="https://github.com/user-attachments/assets/383934f9-75ba-437d-8ed8-2da001f70e34"> |  |
 
 ## Recommended Trainings

@@ -1,8 +1,8 @@
-﻿# Azure SQL Database - Overview
+# Azure SQL Database - Overview
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -11,7 +11,7 @@ Last updated: 2026-01-29
 
 > Azure SQL Database is a relational database-as-a-service (DBaaS) that supports both standalone databases and elastic pools. It uses the latest stable version of the SQL Server Database Engine and offers features like T-SQL commands for creating tables, bulk loading data, and querying data
 
-## Wiki
+## Wiki 
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>
@@ -52,7 +52,7 @@ Last updated: 2026-01-29
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/ec41ae87-b441-4791-8b2a-b48cf9de8723">
 
    - Choose the deployment option:
-
+     
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/631f176f-2724-4f71-9ab7-e7edebe03587">
 
       | Deployment Option          | Description                                                                 | Features                                      | Use Case                                                                                   | Resource Type          |
@@ -64,9 +64,9 @@ Last updated: 2026-01-29
 
        - If you don't have a SQL server in place, please create one.
           - Fill in the required details like server name, admin login, and password.
-
+       
              <img width="550" alt="image" src="https://github.com/user-attachments/assets/ecf6b6aa-e1d9-4e38-82ae-8664d4002b69">
-
+             
              | Topic                        | Description                                                                                                                                                                                                 |
              |------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
              | **Availability of Services** | Not all Azure services and features are available in every region. It's important to check the [Azure Products by Region page](https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/) to see which services are available in your desired region.                     |
@@ -77,7 +77,7 @@ Last updated: 2026-01-29
              | **Microsoft Entra Admin**    | The Microsoft Entra admin center is a unified portal for managing Microsoft Entra products, including identity and access management solutions. It provides tools for user and group management, device management, application management, security and compliance, and identity governance. This centralized interface helps streamline administrative tasks and enhances security. |
 
    - Choose the pricing tier and performance level that suits your needs.
-
+       
       <img width="370" alt="image" src="https://github.com/user-attachments/assets/26488350-7622-494e-8980-262f78b663e3">
 
       | Topic                          | Description                                                                                                                                                                                                 |
@@ -88,7 +88,7 @@ Last updated: 2026-01-29
       | **Backup Storage Redundancy**  | - **Locally Redundant Storage (LRS)**: Replicates data three times within a single physical location in the primary region. <br> - **Zone-Redundant Storage (ZRS)**: Replicates data synchronously across three Azure availability zones in the primary region. <br> - **Geo-Redundant Storage (GRS)**: Replicates data asynchronously to a secondary region, providing high durability across regions. |
 
       - Compute and Storage options:
-
+   
          | Category              | Description                                                                                       | Options                                                                                     |
          |-----------------------|---------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
          | **Region**            | The geographic location where your Azure SQL Database will be hosted. Choosing the right region can impact performance, compliance, and cost. | Examples: East US, West US, North Europe, Southeast Asia, Australia East, etc.              |
@@ -99,7 +99,7 @@ Last updated: 2026-01-29
          | **Hardware Type**     | The type of hardware used for the database server.                                                | - **Standard-series (Gen 5)**: Intel-based processors suitable for general-purpose workloads. <br> - **Fsv2-series**: Optimized for compute-intensive workloads with high CPU-to-memory ratio. <br> - **DC-series**: Provides confidential computing capabilities with hardware-based security. |
          | **Instance**          | The number of virtual cores (vCores) allocated to your database. More vCores provide higher compute power. | Examples: 2 vCore, 4 vCore, 6 vCore, 8 vCore, etc.                                          |
          | **Disaster Recovery** | Options for high availability and disaster recovery. This determines how your data is replicated and protected. | - **Primary or Geo Replica**: Main instance or a secondary instance in a different region for disaster recovery. <br> - **Standby Replica**: A secondary instance that can take over in case the primary instance fails. |
-
+      
 2. **Configure Networking**:
    - Set up firewall rules to allow access to your SQL Server.
    - Choose the appropriate network settings based on your security requirements.
@@ -115,7 +115,7 @@ Last updated: 2026-01-29
 3. **Configure Security**:
 
    <img width="550" alt="image" src="https://github.com/user-attachments/assets/1e0d9519-fd0c-43cb-a825-ceaaf27731be">
-
+   
    | Option                                      | Description                                                                                       | Use Case                                                                                       |
    |---------------------------------------------|---------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
    | **Microsoft Defender for SQL**              | Protects data using a unified security package including vulnerability assessments and advanced threat protection. | Use this to enhance the security of your SQL databases by identifying and mitigating potential vulnerabilities and threats. |

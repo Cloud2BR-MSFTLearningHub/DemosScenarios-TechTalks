@@ -1,4 +1,4 @@
-﻿# Connecting Microsoft Fabric to Oracle Database
+# Connecting Microsoft Fabric to Oracle Database
 
 Costa Rica
 
@@ -8,18 +8,18 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki
+## Wiki 
 
 - [Set up your Oracle database connection](https://learn.microsoft.com/en-us/fabric/data-factory/connector-oracle-database): This article outlines the steps to create an Oracle database connection in Microsoft Fabric. It includes details on supported authentication types, prerequisites, and how to set up your connection in a data pipeline.
 - [Oracle database connector overview](https://learn.microsoft.com/en-us/fabric/data-factory/connector-oracle-database#oracle-database-connector-overview): This provides an overview of the supported capabilities of the Oracle database connector in Microsoft Fabric, including support in data pipelines and the necessary prerequisites.
 - [Move data from Oracle to Fabric Lakehouse via pipeline](https://learn.microsoft.com/en-us/fabric/data-factory/tutorial-move-data-from-oracle-to-lakehouse-pipeline): This tutorial guides you through the process of moving data from an Oracle database to a Fabric Lakehouse using a pipeline and an on-premises data gateway.
 - [Connnect to oracle database and load data - Community](https://community.fabric.microsoft.com/t5/Desktop/Connnect-to-oracle-database-and-load-data/td-p/3680668)
 
-> Prerequisites:
-> 1. **Install On-Premises Data Gateway**: Ensure you have an on-premises data gateway installed and configured. <br/>
+> Prerequisites: 
+> 1. **Install On-Premises Data Gateway**: Ensure you have an on-premises data gateway installed and configured. <br/> 
 > 2. **Install Oracle Client for Microsoft Tools (OCMT)**: Download and install the 64-bit OCMT on the computer running the on-premises data gateway.
 
-## How to
+## How to 
 
 ```mermaid
 graph LR
@@ -43,17 +43,17 @@ graph LR
 
 1. **Open Data Factory**: Go to the Data Factory pipeline in Microsoft Fabric.
 
-   <img width="200" alt="image" src="https://github.com/user-attachments/assets/c722730e-b104-4577-ad44-d6e595026e0b">
+   <img width="200" alt="image" src="https://github.com/user-attachments/assets/c722730e-b104-4577-ad44-d6e595026e0b"> 
 
 2. **Create a New Data Pipeline**:
-    - Click on the â€œCreate pipelineâ€ button.
-
+    - Click on the “Create pipeline” button.
+      
       <img width="400" alt="image" src="https://github.com/user-attachments/assets/8f5048f1-4ffc-43af-8150-caa768afd620"> <br/>
 
       <img width="400" alt="image" src="https://github.com/user-attachments/assets/69d3c597-77f3-461b-97e6-7a4078fb4642">
 
     - Add activities to your pipeline, such as **Copy data assistant**, to define the data transformation and movement.
-
+      
       <img width="400" alt="image" src="https://github.com/user-attachments/assets/0f77c890-aa0b-4589-8c6f-e234cb8a80d3">
 
 3. Select the `Oracle DB` connector:

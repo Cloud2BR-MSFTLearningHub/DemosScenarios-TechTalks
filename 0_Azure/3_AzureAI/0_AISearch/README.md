@@ -1,8 +1,8 @@
-﻿# AI Search
+# AI Search 
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -15,7 +15,7 @@ Last updated: 2026-01-29
 
 <details>
 <summary><b>Table of Content</b> (Click to expand)</summary>
-
+  
 - [E-commerce and Retail - Azure AI Search:](#e-commerce-and-retail---azure-ai-search)
 - [Content and Document Management - Azure AI Search:](#content-and-document-management---azure-ai-search)
 - [Enterprise Search - Azure AI Search:](#enterprise-search---azure-ai-search)
@@ -113,7 +113,7 @@ graph TB
 In this diagram:
 
 - The **Multinational Corporation** is divided into **Employees** and **Azure Services**.
-- **Azure Blob Storage** stores all the companyâ€™s documents.
+- **Azure Blob Storage** stores all the company’s documents.
 - **Azure AI Search** creates an index of all the documents stored in the Blob Storage.
 - **AI Enrichment** uses built-in AI capabilities to extract more insights from the documents.
 - **Search Application** is built by the company and uses the Azure AI Search service. Employees use this application to search the knowledge base.
@@ -143,7 +143,7 @@ def main(mytimer: func.TimerRequest) -> None:
 ```
 > 2. **Indexing**: Once the data is ingested, it needs to be indexed. Azure AI Search provides powerful capabilities to define custom indexes.
 ```json
-// Example of creating an index in Azure AI Search
+// Example of creating an index in Azure AI Search 
 {
   "name": "my-index",
   "fields": [
@@ -162,8 +162,8 @@ from azure.search.documents import SearchClient
 client = SearchClient("<endpoint>", "<index name>", DefaultAzureCredential())
 results = client.search(search_text="example query")
 ```
-> 4. **User Interface**: Finally, you need a user interface for users to interact with. This could be a web application, a mobile app, or even a chatbot. The UI sends queries to Azure AI Search and displays the results. <br/>
-> This is a simplified example, and a real-world implementation would likely involve additional considerations such as security, scalability, and performance optimization.
+> 4. **User Interface**: Finally, you need a user interface for users to interact with. This could be a web application, a mobile app, or even a chatbot. The UI sends queries to Azure AI Search and displays the results. <br/> 
+> This is a simplified example, and a real-world implementation would likely involve additional considerations such as security, scalability, and performance optimization. 
 
 ```mermaid
 graph LR
@@ -182,37 +182,37 @@ graph LR
    - Facilitate drug discovery and research.
 
 > [!IMPORTANT]
-> Hereâ€™s a general example of a high-level architecture for a solution in the Healthcare and Life Sciences domain using Azure resources, specifically Azure AI Search.
+> Here’s a general example of a high-level architecture for a solution in the Healthcare and Life Sciences domain using Azure resources, specifically Azure AI Search.
 
 > 1. Data Sources:
 >    - Medical Literature
 >    - Clinical Trials Data
 >    - Patient Records
 >    - Research Data
->
+> 
 > 2. Azure Data Lake Storage:
 >    - Store all the raw data in Azure Data Lake Storage which is a secure, scalable and cost-effective storage.
->
+> 
 > 3. Azure Databricks:
 >    - Use Azure Databricks for data preparation and transformation. It can handle large amounts of data and perform operations like cleaning, normalization, and aggregation.
->
+> 
 > 4. Azure AI Search:
 >    - Index the transformed data from Azure Databricks into Azure AI Search. Azure AI Search provides capabilities for advanced content understanding through AI that can help in semantic search.
->
+> 
 > 5. Azure Cognitive Services:
 >    - Use Azure Cognitive Services for additional AI capabilities like entity recognition, sentiment analysis, etc. This can enhance the search experience by providing more context.
->
+> 
 > 6. Azure Web Apps or Azure API Management:
 >    - Expose the search capabilities through a Web App or API for clinicians, researchers, and other users to use.
->
+> 
 > 7. Azure Active Directory:
 >    - Use Azure Active Directory for identity management and securing access to the data and services.
->
+> 
 > 8. Azure Monitor and Azure Log Analytics:
 >    - Use these services for monitoring the health of the system, diagnosing issues and understanding usage patterns.
 >
 > This architecture allows you to build a robust medical knowledge base and enables semantic search for medical literature, clinical trials, and patient records. It also facilitates drug discovery and research by providing easy access to relevant information. Please note that this is a high-level architecture and the actual implementation may require additional components or steps based on specific requirements. Always follow data privacy and compliance requirements when dealing with sensitive data like patient records. <br/>
-> Remember, Azure AI Search was formerly known as â€œCognitive Searchâ€, but the functionality remains the same, providing powerful search capabilities over your data using AI.
+> Remember, Azure AI Search was formerly known as “Cognitive Search”, but the functionality remains the same, providing powerful search capabilities over your data using AI.
 
 ```mermaid
 graph TB
@@ -261,28 +261,28 @@ graph TB
    - Enhance video and audio content discovery by indexing metadata and transcripts.
    - Implement search for news articles, blogs, podcasts, and multimedia content.
    - Enable personalized recommendations for movies, music, and TV shows.
-
+     
 > [!IMPORTANT]
 > A high-level example of a solution architecture using Azure AI Search (formerly known as Cognitive Search) for the Media and Entertainment industry. This solution can enhance content discovery, implement search for various types of content, and enable personalized recommendations.
 
 > Solution Architecture for Media and Entertainment using Azure AI Search
->
+> 
 > 1. Content Ingestion
 > - **Azure Blob Storage**: Store raw multimedia content such as videos, audio files, news articles, blogs, and podcasts.
->
+> 
 > 2. Content Processing
 > - **Azure AI Video Indexer**: Evaluate its supported video and audio insights for metadata and transcripts.
 > - **Azure Cognitive Services**: Extract key phrases, entities, and sentiment from news articles and blogs.
->
+> 
 > 3. Indexing
 > - **Azure AI Search**: Index the metadata and transcripts for efficient search.
->
+> 
 > 4. Search and Discovery
 > - **Azure AI Search**: Implement full-text search over the indexed content. It supports faceted navigation, filters, and sorting to enhance content discovery.
->
+> 
 > 5. Personalized Recommendations
 > - **Recommendation application**: Evaluate an appropriate supported recommendation solution. Azure Personalizer retired on October 1, 2026.
->
+> 
 > 6. User Interface
 > - **Web App / Mobile App**: A user-friendly interface where users can search for and discover content, and receive personalized recommendations.
 >
@@ -331,7 +331,7 @@ graph LR
    - Implement geospatial search for travel planning.
 
 > [!IMPORTANT]
-> An example of an architecture using Azure resources, specifically with Azure AI Search (formerly known as â€œCognitive Searchâ€) for the Travel and Hospitality industry. This architecture powers hotel booking platforms with efficient search capabilities, enables location-based search for restaurants, attractions, and events, and implements geospatial search for travel planning.
+> An example of an architecture using Azure resources, specifically with Azure AI Search (formerly known as “Cognitive Search”) for the Travel and Hospitality industry. This architecture powers hotel booking platforms with efficient search capabilities, enables location-based search for restaurants, attractions, and events, and implements geospatial search for travel planning.
 
 > Azure Architecture for Travel and Hospitality <br/>
 >
@@ -341,14 +341,14 @@ graph LR
 > 3. **Azure Cosmos DB**: This is the globally distributed, multi-model database service used for managing data at scale.
 > 4. **Azure Functions**: This is used for running event-driven serverless compute that can scale on demand.
 > 5. **Azure Blob Storage**: This is used for storing unstructured data like images, videos, etc.
->
+> 
 > Workflow:
 > 1. Data from various sources like hotel details, restaurant details, event details, etc., are stored in Azure Blob Storage.
 > 2. Azure Functions are triggered whenever there is new data in Blob Storage. These functions process the data and store it in Cosmos DB.
 > 3. Azure AI Search indexes the data from Cosmos DB. It uses cognitive skills for extracting more information from the data.
 > 4. Users interact with a front-end application. Whenever they perform a search, the application queries Azure AI Search and presents the results to the user.
 > 5. If the user performs a location-based search, the application uses Azure Maps to provide geospatial search capabilities.
->
+> 
 > This architecture provides a robust and scalable solution for travel and hospitality platforms.
 
 ```mermaid
@@ -387,9 +387,9 @@ graph LR
    - Create powerful search interfaces for financial data, stock market information, and investment research.
    - Enable users to find relevant financial documents, reports, and news articles.
    - Implement secure search for sensitive data.
-
+     
 > [!IMPORTANT]
-> An example of an architecture using Azure resources, specifically with Azure AI Search (formerly known as â€œCognitive Searchâ€) for the Financial Services industry. This architecture creates powerful search interfaces for financial data, stock market information, and investment research, enables users to find relevant financial documents, reports, and news articles, and implements secure search for sensitive data.
+> An example of an architecture using Azure resources, specifically with Azure AI Search (formerly known as “Cognitive Search”) for the Financial Services industry. This architecture creates powerful search interfaces for financial data, stock market information, and investment research, enables users to find relevant financial documents, reports, and news articles, and implements secure search for sensitive data.
 
 > Azure Architecture for Financial Services
 >
@@ -400,9 +400,9 @@ graph LR
 > 3. **Azure Functions**: This is used for running event-driven serverless compute that can scale on demand.
 > 4. **Azure Blob Storage**: This is used for storing unstructured data like financial documents, reports, etc.
 > 5. **Azure Key Vault**: This is used for safeguarding cryptographic keys and other secrets used by cloud apps and services.
->
+> 
 > Workflow:
->
+> 
 > 1. Data from various sources like financial data, stock market information, investment research, etc., are stored in Azure Blob Storage.
 > 2. Azure Functions are triggered whenever there is new data in Blob Storage. These functions process the data and store it in Cosmos DB.
 > 3. Azure AI Search indexes the data from Cosmos DB. It uses cognitive skills for extracting more information from the data.

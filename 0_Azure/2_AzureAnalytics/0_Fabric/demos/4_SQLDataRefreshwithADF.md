@@ -1,4 +1,4 @@
-﻿# Setting Up SQLDB Data Refresh and Publishing Pipelines with Azure Data Factory in Microsoft Fabric
+# Setting Up SQLDB Data Refresh and Publishing Pipelines with Azure Data Factory in Microsoft Fabric
 
 Costa Rica
 
@@ -10,7 +10,7 @@ Last updated: 2026-01-29
 
 > Here is a small guide on how to set up a refresh with Azure Data Factory (ADF) in Microsoft Fabric, publish the data pipeline, and update the gateway.
 
-## Wiki
+## Wiki 
 
 - [How to ingest data into Fabric using the Azure Data Factory Copy activity](https://learn.microsoft.com/en-us/fabric/data-factory/how-to-ingest-data-into-fabric-from-azure-data-factory)
 - [On-premises data gateway FAQ](https://learn.microsoft.com/en-us/data-integration/gateway/service-gateway-onprem-faq)
@@ -24,14 +24,14 @@ Last updated: 2026-01-29
 1. **Access Data Factory within Fabric**:
     - Log in to the Microsoft Fabric portal.
     - Navigate to the Data Factory service within Fabric.
-
+      
       <img width="200" alt="image" src="https://github.com/user-attachments/assets/3b57f63c-bb09-4f11-9012-06f59dfa4893">
 
 2. **Create a New Data Pipeline**:
-    - Click on the â€œCreate pipelineâ€ button.
-
+    - Click on the “Create pipeline” button.
+    
       <img width="400" alt="image" src="https://github.com/user-attachments/assets/52cfe364-9022-47b0-a76d-33f78d85144e">
-
+    
     - Add activities to your pipeline, such as **Copy Data** or **Data Flow** activities, to define the data transformation and movement.
 
 ## Steps for Public Network

@@ -1,4 +1,4 @@
-﻿# Azure Priva - Overview
+# Azure Priva - Overview 
 
 Costa Rica
 
@@ -10,7 +10,7 @@ Last updated: 2026-01-29
 
 > Microsoft Priva is a comprehensive suite of `privacy management` solutions designed to help organizations protect and govern personal data, automate privacy processes, and streamline compliance across various environments. By leveraging advanced tools and features, Priva enables businesses to identify and mitigate privacy risks, manage subject rights requests efficiently, and maintain robust compliance records.
 
-## Overview
+## Overview 
 
 | **Feature**               | **Description**                                                                 | **Benefits**                                                                                     |
 |---------------------------|---------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|

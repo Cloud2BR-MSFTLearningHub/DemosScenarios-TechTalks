@@ -1,4 +1,4 @@
-﻿# Fabric: Lakehouse Schema and Deployment Pipelines
+# Fabric: Lakehouse Schema and Deployment Pipelines 
 
 Costa Rica
 
@@ -34,7 +34,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Deployment Pipelines
+## Deployment Pipelines 
 
 > [!Note]
 > `Ownership and Deployment`: In Microsoft Fabric, only the owner of an artifact can deploy it. Non-owner admins do not have the permissions to deploy artifacts. You can create a service principal to act like an owner, allowing it to deploy artifacts on behalf of the actual owner. This ensures that deployment tasks can be automated and managed efficiently without compromising security. <br/> <br/>
@@ -51,7 +51,7 @@ Process Overview:
 > `Specifics for Lakehouse:` For lakehouses, the deployment process typically `includes the structure and metadata but not the actual data tables`. This is why you might see the structure and semantic models deployed, but the tables themselves need to be manually refreshed or reloaded in the target environment.<br/> <br/>
 > `Deployment Rules:` You can set deployment rules to manage different stages and change content settings during deployment. For example, you can specify default lakehouses for notebooks to avoid manual changes post-deployment.
 
-### Demo
+### Demo 
 
 1. **Create a Workspace**:
    - Navigate to the Microsoft Fabric portal.
@@ -60,11 +60,11 @@ Process Overview:
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/58069226-12c5-43ca-9c0f-4f95d6d2a556" />
 
    - Name your workspace (e.g., `Analytics Dev`).
-
+  
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/97bf47a4-00d8-4acc-af85-2fc52793a8f5" />
-
+  
    - Ensure that your workspace is allocated to the appropriate Fabric Capacity:
-
+   
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/0cf11e09-dbc1-470a-9a77-6dbc279a5242" />
 
    - You can repeat this same process to create the production environment. You may host your workspace in the same capacity or in a different Fabric Capacity. Name your workspace (e.g., `Analytics Prod`).
@@ -105,7 +105,7 @@ Process Overview:
 
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/25bda38f-41fa-45f9-aa01-e647d9f4bd84" />
 
-    - At this point, you should see something similar like following:Â 
+    - At this point, you should see something similar like following: 
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/e1f88782-ddc6-4fb8-947a-af23b92a8415" />
 
@@ -134,7 +134,7 @@ Process Overview:
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/52681609-c66d-445c-a387-ff1989f0bf53" />
 
     - You can customize your stages. For this case, we will only have a development workspace and a production workspace:
-
+      
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/1836520a-7b70-4a12-a8af-5a78e29c95ab" />
 
     - Add your `Analytics Dev` workspace as the source, click on `Assign a workspace`:

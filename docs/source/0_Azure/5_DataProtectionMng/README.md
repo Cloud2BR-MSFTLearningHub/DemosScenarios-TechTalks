@@ -1,4 +1,4 @@
-﻿# Data Protection and Management
+# Data Protection and Management
 
 Costa Rica
 
@@ -9,7 +9,7 @@ Last updated: 2026-01-29
 
 ----------
 
-> Understanding the distinctions between data governance, management, and security is essential for effective data handling and protection. The table below highlights these differences, including relevant Microsoft products and usage examples.
+> Understanding the distinctions between data governance, management, and security is essential for effective data handling and protection. The table below highlights these differences, including relevant Microsoft products and usage examples. 
 
 | **Category**       | **Definition**                                                                 | **Focus**                                      | **Activities**                                                                 | **Microsoft Products**                          | **Examples of Use**                                                                 |
 |--------------------|--------------------------------------------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------|------------------------------------------------|-------------------------------------------------------------------------------------|

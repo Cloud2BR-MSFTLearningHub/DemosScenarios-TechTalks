@@ -1,4 +1,4 @@
-﻿# Fabric known errors - Overview
+# Fabric known errors - Overview 
 
 Costa Rica
 
@@ -13,7 +13,7 @@ Last updated: 2026-01-29
 
 <details>
 <summary><b>List of References </b> (Click to expand)</summary>
-
+  
 - [What is the Microsoft Fabric Capacity Metrics app?](https://learn.microsoft.com/en-us/fabric/enterprise/metrics-app)
 - [Manage workspaces - Admin portal](https://learn.microsoft.com/en-us/fabric/admin/portal-workspaces)
 - [Manage your Fabric capacity](https://learn.microsoft.com/en-us/fabric/admin/capacity-settings?tabs=power-bi-premium)
@@ -25,7 +25,7 @@ Last updated: 2026-01-29
 
 <details>
 <summary><b>List of Errors </b> (Click to expand)</summary>
-
+  
 - [Don't have access](#dont-have-access)
 - [Cannot load model](#cannot-load-model)
 - [Could not connect to the data source](#could-not-connect-to-the-data-source)
@@ -34,7 +34,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Don't have access
+## Don't have access 
 
 ```
 You don't have access to this content
@@ -62,7 +62,7 @@ Please check the technical details for more information. If you contact support,
 > [!TIP]
 > Please ensure your Fabric capacity is on.
 
-## Could not connect to the data source
+## Could not connect to the data source 
 
 ```
 There was an error communicating with Analysis Services. Please verify that the data source is available and your credentials are correct.
@@ -84,20 +84,20 @@ If you contact support, please provide these details.
 Let's say you want only `viewer` permissions:
 
 1. Need to give access to the lakehouse/sql analytics endpoint:
-
+  
     <img width="436" alt="image" src="https://github.com/user-attachments/assets/814f831f-19b8-4939-a3e2-618385c4827b">
-
+  
     > `Read All SQL Endpoint Data` permission allows users to access and read data from SQL endpoints within the Fabric environment. This permission is typically required for users who need to: <br/>
     > - Query Data: Execute SQL `queries against the data stored in the Fabric environment`. <br/>
     > - Access Reports: `View and interact with reports and dashboards that rely on SQL data sources`. <br/>
     > - Data Analysis: `Perform data analysis and generate insights` using SQL-based data.
-
+  
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/b87137f1-b464-43df-a04d-593a41b3131a">
 
 2. Make sure the person already have access to the semantic model:
 
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/f5344f85-53f3-48dc-b0b1-6b3c5995bbd6">
-
+  
 > - Granting `Read, ReadData` access to the `semantic model, sql analytics endpoint` <br/>
 > - Grating `App audience` will enable the assigned identity to view it.
 
@@ -132,7 +132,7 @@ To use Power BI Premium Per User features, upgrade your license.
 > If all previous tips do not work, please consider the following steps
 
 1. `Create a New Capacity in Microsoft Fabric`:
-   - Go to the [Fabric](https://app.fabric.microsoft.com/) and select the gear icon (âš™) to open the Admin portal.
+   - Go to the [Fabric](https://app.fabric.microsoft.com/) and select the gear icon (⚙) to open the Admin portal.
 
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/b0e026e4-89f2-4c5d-b1d4-37887e0a2bc3" />
 

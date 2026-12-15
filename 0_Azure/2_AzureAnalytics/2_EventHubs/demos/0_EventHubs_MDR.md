@@ -1,8 +1,8 @@
-﻿# Event Hubs & Managed Detection and Response (MDR)
+# Event Hubs & Managed Detection and Response (MDR)
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -24,7 +24,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## MDR
+## MDR 
 
 > `Managed Detection and Response (MDR)` is a cybersecurity service that combines advanced technology with human expertise to `detect, monitor, and respond to cyber threats in real-time`.
 
@@ -58,7 +58,7 @@ Key benefits:
 | Focus on Core Business          | Allows internal teams to focus on strategic projects.                          |
 | Compliance and Reporting        | Provides detailed reporting and compliance support.                            |
 
-## Licensing Options
+## Licensing Options 
 
 | **Service**                | **Option**            | **Description**                                                                 |
 |----------------------------|-----------------------|---------------------------------------------------------------------------------|
@@ -77,7 +77,7 @@ Key benefits:
 | Capture           | Additional storage cost| Costs for storing data in Azure Blob Storage or Azure Data Lake             |
 | Data Transfer     | Standard rates apply   | Costs for data moving in and out of Event Hubs                              |
 
-## Costs
+## Costs 
 
 | **Category**     | **Description**                                                                 | **Example Cost**                       |
 |------------------|---------------------------------------------------------------------------------|----------------------------------------|
@@ -129,14 +129,14 @@ Key benefits:
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/49f6bddf-3ac1-44fc-88c0-5e847ca05531">
 
-## Setting up Azure Event Hubs
+## Setting up Azure Event Hubs 
 
 > Is a big data streaming platform and event ingestion service. It can receive and process millions of events per second.
 > - Real-time data ingestion and processing. <br/>
 > - Streaming analytics.  <br/>
 > - Telemetry data collection from IoT devices.
 
-> Involves creating an Event Hubs namespace and an event hub within that namespace.
+> Involves creating an Event Hubs namespace and an event hub within that namespace. 
 
 - Step 1: Create an Event Hubs Namespace
     1. **Sign in to Azure Portal**: Go to the Azure portal.

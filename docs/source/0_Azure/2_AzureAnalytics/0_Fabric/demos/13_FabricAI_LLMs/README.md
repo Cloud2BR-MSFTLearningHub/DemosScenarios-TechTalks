@@ -1,4 +1,4 @@
-﻿# Fabric: Highlights into AI/LLMs
+# Fabric: Highlights into AI/LLMs
 
 Costa Rica
 
@@ -8,7 +8,7 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-> Microsoft Fabric is a comprehensive data and analytics platform designed to unify various data operations and enhance AI capabilities.
+> Microsoft Fabric is a comprehensive data and analytics platform designed to unify various data operations and enhance AI capabilities. 
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -26,7 +26,7 @@ Last updated: 2026-01-29
 - [LangChain-AzureOpenAI Parameter API Reference](https://python.langchain.com/api_reference/openai/chat_models/langchain_openai.chat_models.azure.AzureChatOpenAI.html#)
 </details>
 
-## Overview
+## Overview 
 
 > Microsoft Fabric is a comprehensive data analytics platform that brings together various data services to provide an end-to-end solution for data engineering, data science, data warehousing, real-time analytics, and business intelligence. It's designed to simplify the process of working with data and to enable organizations to gain insights more efficiently. <br/>
 > Capabilities Enabled by LLMs: <br/>
@@ -44,17 +44,17 @@ Last updated: 2026-01-29
 ## Related to AI and LLMs
 
 - `SynapseML`: SynapseML is an integral component of Microsoft Fabric, designed to significantly enhance its AI and machine learning capabilities. This powerful library supports distributed computing with Apache Spark, enabling efficient handling of large datasets and the execution of complex machine learning tasks. SynapseML offers a comprehensive suite of tools for building, training, and deploying machine learning models. These tools facilitate various stages of the machine learning pipeline, from data preprocessing and feature engineering to model evaluation and deployment. By leveraging SynapseML, users can seamlessly integrate advanced machine learning workflows into their data processing and analytics operations, ensuring scalability and performance across diverse computing environments.
-- `LangChain Integration`: Microsoft Fabric integrates with LangChain, an open-source library designed for building sophisticated applications using large language models (LLMs). This integration enhances Fabricâ€™s capabilities in advanced natural language processing, enabling tasks such as document summarization, organization, and information extraction. By leveraging LangChain, users can efficiently manage and process large volumes of text data, automating complex workflows and improving the accuracy and efficiency of document handling. This integration supports the development of robust applications that can seamlessly handle diverse and extensive text-based data, making it a valuable tool for data processing and analytics.
+- `LangChain Integration`: Microsoft Fabric integrates with LangChain, an open-source library designed for building sophisticated applications using large language models (LLMs). This integration enhances Fabric’s capabilities in advanced natural language processing, enabling tasks such as document summarization, organization, and information extraction. By leveraging LangChain, users can efficiently manage and process large volumes of text data, automating complex workflows and improving the accuracy and efficiency of document handling. This integration supports the development of robust applications that can seamlessly handle diverse and extensive text-based data, making it a valuable tool for data processing and analytics.
 
 - `Integration with Azure OpenAI`: Microsoft Fabric works with Azure OpenAI services, letting users use large language models (LLMs) on a big scale. This integration supports a differents natural language processing (NLP) tasks, including text generation, summarization, and question answering. With Azure OpenAI, Fabric can do these tasks accurately and efficiently. This connection also makes it easy to use LLMs in several situations, like automating customer support, creating content, and analyzing data. Azure OpenAI can work with other Azure services, like Azure AI Search, to better find and use information from large amounts of data.
-
+    
     | `Tool`     | `Description`|
     |--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
     | `LangChain`| LangChain is a framework for developing applications powered by language models. It can be used with Azure OpenAI to build applications that require natural language understanding and generation. <br>`Use Case`: Creating complex applications that involve multiple steps or stages of processing, such as preprocessing text data, applying a language model, and postprocessing the results. |
     | `SynapseML`| SynapseML is an open-source library that simplifies the creation of massively scalable machine learning pipelines. It integrates with Azure OpenAI to provide distributed computing capabilities, allowing you to apply large language models at scale. <br>`Use Case`: Applying powerful language models to massive amounts of data, enabling scenarios like batch processing of text data or large-scale text analytics. |
 
 - `Azure Machine Learning Integration`: Microsoft Fabric streamlines the entire machine learning operations (MLOps) and large language model operations (LLMOps) lifecycle, from data preparation to model deployment and monitoring. By integrating seamlessly with Azure Machine Learning, Fabric allows users to build, train, and deploy ML models directly from its platform. This integration supports comprehensive MLOps practices, ensuring efficient model management and deployment. With AzureML, users can automate the entire machine learning lifecycle, including data preparation, feature engineering, model training, evaluation, and deployment. The integration also facilitates the use of advanced tools and frameworks, such as SynapseML, which enhances distributed computing capabilities and supports large-scale data processing. By leveraging AzureML, Fabric ensures that AI models are not only developed efficiently but also maintained and monitored effectively, reducing the complexity of ML operations and improving overall model performance. This comprehensive approach enhances the efficiency and reliability of AI model management, automating routine tasks, ensuring consistent performance, and providing robust monitoring and maintenance capabilities to keep models up-to-date and functioning optimally.
-
+  
     | `Tool`     | `Description`|
     |--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
     | `LangChain`| LangChain can be used in the broader context of machine learning to chain together various components of an ML pipeline, such as preprocessing data, applying a language model, and postprocessing the results. <br>`Use Case`: Chaining together various components of an ML pipeline, such as preprocessing data, applying a language model, and postprocessing the results. |
@@ -62,11 +62,11 @@ Last updated: 2026-01-29
 
 
 - `Document Processing and Q&A`: Microsoft Fabric leverages large language models (LLMs) to perform advanced document processing tasks. These tasks include extracting valuable information from unstructured documents, such as PDFs, and automating processes like document summarization and question answering. This capability is particularly beneficial for handling large volumes of text data efficiently. By utilizing LLMs, Fabric can streamline the extraction of insights from extensive and complex documents, making it easier to manage and analyze unstructured data. This automation not only saves time but also enhances the accuracy and consistency of information retrieval, supporting various applications in data processing and analytics.
+  
+- `OneLake Datastore`: Fabric's OneLake datastore provides a unified data storage solution that supports various data formats and sources. This feature simplifies data access and management, enabling efficient data preparation and model training. 
 
-- `OneLake Datastore`: Fabric's OneLake datastore provides a unified data storage solution that supports various data formats and sources. This feature simplifies data access and management, enabling efficient data preparation and model training.
-
-  > Relation with AI and LLMs:
-
+  > Relation with AI and LLMs: 
+  
     | Feature | Description |
     |---------|-------------|
     | `Unified Data Storage` | OneLake acts as a centralized repository for all data types, including structured, semi-structured, and unstructured data. This centralization is crucial for AI and LLMs as it ensures that all necessary data is readily accessible for training and inference. |
@@ -76,7 +76,7 @@ Last updated: 2026-01-29
     | `Advanced Data Indexing and Retrieval` | With features like the OneLake files indexer, users can directly index and retrieve data from OneLake, enhancing the efficiency of data processing tasks. This is particularly useful for applications involving retrieval-augmented generation (RAG), where quick and accurate data retrieval is essential. |
 
   > Benefits with Delta Lake:
-
+  
     | `Feature` | `Description` |
     |-------------|-----------------|
     | `Merger of Parquet with transaction logs` | Combining Parquet file format with transaction logs to ensure data consistency and reliability. |
@@ -88,17 +88,17 @@ Last updated: 2026-01-29
     | `Less duplication of effort` | Reducing redundant work by streamlining processes and improving efficiency. |
     | `Decrease development speeds` | Accelerating the development process by using efficient tools and methodologies. |
     | `Unlimited Scale` | The capability to scale resources without limitations to handle large volumes of data or users. |
-    | `Auto scale is in Databricksâ€™ DNA` | Databricks inherently supports automatic scaling of resources based on demand. |
+    | `Auto scale is in Databricks’ DNA` | Databricks inherently supports automatic scaling of resources based on demand. |
     | `Many levers to exactly fit your size` | Providing various options to customize resource allocation according to specific needs. |
     | `Acquire resources just when you need them` | Dynamically obtaining necessary resources at the moment they are required. |
-    | `Release resources when you donâ€™t` | Promptly releasing unused resources after they are no longer needed. |
+    | `Release resources when you don’t` | Promptly releasing unused resources after they are no longer needed. |
     | `Spark is extremely powerful from a transformation perspective` | Spark provides robust capabilities for transforming large datasets efficiently. |
     | `Native ODBC/JDBC connectors available` | Native Open Database Connectivity (ODBC) and Java Database Connectivity (JDBC) connectors are available for seamless integration with various databases. |
-
+  
 - `Embedding Generation and Storage`:  Microsoft Fabric can generate embeddings for text data using Azure OpenAI services. These embeddings are vector representations of text that capture semantic meaning, making them highly useful for various AI applications. By leveraging Azure OpenAI, Fabric can efficiently create embeddings that facilitate advanced tasks such as document retrieval, semantic search, and information extraction.
 
   > Relation with AI and LLMs:
-
+    
     | Feature | Description |
     |---------|-------------|
     | `Efficient Document Retrieval` | Embeddings allow for the efficient retrieval of documents based on their semantic content rather than just keyword matching. This is particularly useful in applications like search engines and knowledge management systems, where finding relevant information quickly is crucial. |
@@ -107,11 +107,11 @@ Last updated: 2026-01-29
     | `Support for Retrieval-Augmented Generation (RAG)` | Embeddings play a crucial role in RAG systems, where they are used to retrieve relevant documents or text chunks that can be used to augment the responses generated by LLMs. This improves the quality and relevance of the generated content by providing the LLMs with contextually relevant information. |
     | `Scalability and Performance` | By using distributed computing frameworks like Apache Spark, Fabric can generate and store embeddings at scale, handling large volumes of text data efficiently. This scalability ensures that even extensive datasets can be processed and searched quickly, supporting enterprise-level applications. |
 
-## Demo
+## Demo 
 
 ### Set Up Your Environment
 1. **Register the Resource Provider**: Ensure that the `microsoft.fabric` resource provider is registered in your subscription.
-
+   
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/de708b6b-90e9-42b0-957a-7c045d15f699">
 
 2. **Create a Microsoft Fabric Resource**:
@@ -139,7 +139,7 @@ Last updated: 2026-01-29
 2. **Select Your Workspace**: From the Microsoft Fabric home page, select the workspace where you want to configure SynapseML.
 3. **Create a New Cluster**:
    - Within the **Data Science** component, you should find options to create a new cluster.
-
+        
        <img width="182" alt="image" src="https://github.com/user-attachments/assets/1763b8a0-e3ff-4ae7-adc9-413f0eb454f3">
 
    - Follow the prompts to configure and create your cluster, specifying the details such as cluster name, region, node size, and node count.
@@ -209,10 +209,10 @@ os.environ["AZURE_OPENAI_API_KEY"] = "your-api-key"
 
      ```python
     from langchain_openai import AzureChatOpenAI
-
+    
     # Set the API base URL
     api_base = os.environ["AZURE_OPENAI_ENDPOINT"]
-
+    
     # Create an instance of the Azure OpenAI Class
     llm = AzureChatOpenAI(
         openai_api_key=os.environ["AZURE_OPENAI_API_KEY"],
@@ -235,15 +235,15 @@ os.environ["AZURE_OPENAI_API_KEY"] = "your-api-key"
         ),
         ("human", "Hi, how are you?"),
     ]
-
+    
     # Generate a response from the Azure OpenAI service using the invoke method
     ai_msg = llm.invoke(messages)
-
+    
     # Print the response
     print(ai_msg)
      ```
 
-Make sure to replace `"your_openai_api_key"`, `"https://your_openai_api_base/"`, `"your_deployment_name"`, and `"your_model_name"` with your actual API key, base URL, deployment name, and model name from your Azure OpenAI instance. This example demonstrates how to configure and use an existing Azure OpenAI instance in Microsoft Fabric.
+Make sure to replace `"your_openai_api_key"`, `"https://your_openai_api_base/"`, `"your_deployment_name"`, and `"your_model_name"` with your actual API key, base URL, deployment name, and model name from your Azure OpenAI instance. This example demonstrates how to configure and use an existing Azure OpenAI instance in Microsoft Fabric. 
 
 ### Basic Usage of LangChain Transformer
 
@@ -283,9 +283,9 @@ Make sure to replace `"your_openai_api_key"`, `"https://your_openai_api_base/"`,
      ```python
     # Set up the LangChain transformer to execute the processing chain.
     from synapse.ml.cognitive.langchain import LangchainTransformer
-
+    
     openai_api_key= os.environ["AZURE_OPENAI_API_KEY"]
-
+    
     transformer = (
         LangchainTransformer()
         .setInputCol("technology")
@@ -305,10 +305,10 @@ Make sure to replace `"your_openai_api_key"`, `"https://your_openai_api_base/"`,
     from pyspark.sql import SparkSession
     from pyspark.sql.functions import udf
     from pyspark.sql.types import StringType
-
+    
     # Initialize Spark session
     spark = SparkSession.builder.appName("example").getOrCreate()
-
+    
     # Construct a DataFrame with technology names
     df = spark.createDataFrame(
         [
@@ -316,17 +316,17 @@ Make sure to replace `"your_openai_api_key"`, `"https://your_openai_api_base/"`,
         ],
         ["label", "technology"]
     )
-
+    
     # Define a simple UDF to transform the technology column
     def transform_technology(tech):
         return tech.upper()
-
+    
     # Register the UDF
     transform_udf = udf(transform_technology, StringType())
-
+    
     # Apply the UDF to the DataFrame
     transformed_df = df.withColumn("transformed_technology", transform_udf(df["technology"]))
-
+    
     # Show the transformed DataFrame
     transformed_df.show()
      ```
@@ -372,7 +372,7 @@ Make sure to replace `"your_openai_api_key"`, `"https://your_openai_api_base/"`,
      )
 
      paper_summarizer_template = """
-     You are a paper summarizer, given the paper content, it is your job to summarize the paper into a short summary,
+     You are a paper summarizer, given the paper content, it is your job to summarize the paper into a short summary, 
      and extract authors and paper title from the paper content.
      """
      ```
@@ -388,13 +388,13 @@ Make sure to replace `"your_openai_api_key"`, `"https://your_openai_api_base/"`,
     from mlflow.models import infer_signature
     from sklearn.datasets import make_regression
     from sklearn.ensemble import RandomForestRegressor
-
+    
     # Generate synthetic regression data
     X, y = make_regression(n_features=4, n_informative=2, random_state=0, shuffle=False)
-
+    
     # Model parameters
     params = {"n_estimators": 3, "random_state": 42}
-
+    
     # Model tags for MLflow
     model_tags = {
         "project_name": "grocery-forecasting",
@@ -402,23 +402,23 @@ Make sure to replace `"your_openai_api_key"`, `"https://your_openai_api_base/"`,
         "team": "stores-ml",
         "project_quarter": "Q3-2023"
     }
-
+    
     # Log MLflow entities
     with mlflow.start_run() as run:
         # Train the model
         model = RandomForestRegressor(**params).fit(X, y)
-
+    
         # Infer the model signature
         signature = infer_signature(X, model.predict(X))
-
+    
         # Log parameters and the model
         mlflow.log_params(params)
         mlflow.sklearn.log_model(model, artifact_path="sklearn-model", signature=signature)
-
+    
         # Register the model with tags
         model_uri = f"runs:/{run.info.run_id}/sklearn-model"
         model_version = mlflow.register_model(model_uri, "RandomForestRegressionModel", tags=model_tags)
-
+    
         # Output model registration details
         print(f"Model Name: {model_version.name}")
         print(f"Model Version: {model_version.version}")
@@ -431,7 +431,7 @@ Make sure to replace `"your_openai_api_key"`, `"https://your_openai_api_base/"`,
      ```python
     from pprint import pprint
     from mlflow.tracking import MlflowClient
-
+    
     client = MlflowClient()
     for rm in client.search_registered_models():
         pprint(dict(rm), indent=4)

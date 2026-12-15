@@ -1,4 +1,4 @@
-﻿# Power BI REST API - Overview
+# Power BI REST API - Overview
 
 Costa Rica
 
@@ -37,7 +37,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+## Overview 
 
 
 > [!IMPORTANT]
@@ -49,7 +49,7 @@ Last updated: 2026-01-29
 |------------------|----------------|-----------------|
 | General API Requests | 120 requests per minute per user | Applies to most general API requests|
 | POST Rows Requests (Tables with < 250,000 rows) | 120 requests per minute per dataset | For tables with fewer than 250,000 rows |
-| POST Rows Requests (Tables with â‰¥ 250,000 rows) | 120 requests per hour per dataset | For tables with 250,000 or more rows|
+| POST Rows Requests (Tables with ≥ 250,000 rows) | 120 requests per hour per dataset | For tables with 250,000 or more rows|
 | Admin - GetDatasourcesAsAdmin | 50 requests per hour | Specific to the GetDatasourcesAsAdmin endpoint |
 | Specific Endpoints (e.g., Get Report Users) | 200 requests per hour | Applies to certain endpoints like retrieving report users. |
 
@@ -70,7 +70,7 @@ Last updated: 2026-01-29
 
 > Example of this works:
 
-```mermaid
+```mermaid 
 graph TD
     A[Client Application] -->|Batch Request| B[Power BI REST API]
     B -->|Response| A

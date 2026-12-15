@@ -1,4 +1,4 @@
-﻿# Demo: connect a Microsoft Fabric data agent to Copilot Studio
+# Demo: connect a Microsoft Fabric data agent to Copilot Studio
 
 Costa Rica
 
@@ -17,7 +17,7 @@ Last updated: 2026-01-29
 - [Microsoft Copilot Studio - MCP](https://github.com/microsoft/mcsmcp) - GitHub repo
 - [Consume a Fabric Data Agent in Microsoft Copilot Studio (preview)](https://learn.microsoft.com/en-us/fabric/data-science/data-agent-microsoft-copilot-studio) - Agent
 - [Connect to an existing Model Context Protocol (MCP) server](https://learn.microsoft.com/en-us/microsoft-copilot-studio/mcp-add-existing-server-to-agent) - MCP
-- [Connecting an Agent in Copilot Studio to an MCP Server](https://techcommunity.microsoft.com/blog/microsoft365copilotblog/connecting-an-agent-in-copilot-studio-to-an-mcp-server/4448362) - blog
+- [Connecting an Agent in Copilot Studio to an MCP Server](https://techcommunity.microsoft.com/blog/microsoft365copilotblog/connecting-an-agent-in-copilot-studio-to-an-mcp-server/4448362) - blog 
 - [Connect AI Agents to Fabric API for GraphQL with a local Model Context Protocol (MCP) server](https://learn.microsoft.com/en-us/fabric/data-engineering/api-graphql-local-model-context-protocol)
 - [Fabric data agent concepts (preview)](https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent)
 - [How to create a Fabric data agent (preview)](https://learn.microsoft.com/en-us/fabric/data-science/how-to-create-data-agent)
@@ -70,7 +70,7 @@ Key Features:
 - Generative AI: Leverage advanced AI to interact with your data, enhancing data-driven decision-making.
 - Ease of Use: Once set up, users can simply ask questions and get accurate answers without needing deep technical knowledge.
 
-E.g:
+E.g: 
 
 <img width="1886" height="831" alt="image" src="https://github.com/user-attachments/assets/79f455c8-da0e-4187-b370-f98aff2985ed" />
 
@@ -81,7 +81,7 @@ E.g:
 
 1. Please ensure you read all the [prerequisites](https://learn.microsoft.com/en-us/fabric/data-science/how-to-create-data-agent#prerequisites)
 2. **Tenant switch enabled**: These features must be activated as mentioned here [prerequisites](https://learn.microsoft.com/en-us/fabric/data-science/how-to-create-data-agent#prerequisites)
-
+ 
     <https://github.com/user-attachments/assets/f0df6fb9-e139-4c97-9b68-a6ea05eb6584>
 
 3. **Paid F2 or higher Fabric capacity**, or an eligible Power BI Premium per capacity (P1 or higher) with Fabric enabled. Check the current prerequisites above.
@@ -103,11 +103,11 @@ E.g:
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/42ff0a1c-3e61-4e24-8bb5-e56db6fe9b7e" />
 
 2. Choose the name for the Data agent instance:
-
+   
      <https://github.com/user-attachments/assets/752734e4-f7f6-44a3-8ccb-069ac005a410>
 
 3. Add data:
-
+   
      <https://github.com/user-attachments/assets/9800e74e-cbca-45ff-a712-bb2e8a095bb5>
 
 4. Relate tables, and start asking!
@@ -140,7 +140,7 @@ This is the [connected-agent integration](https://learn.microsoft.com/en-us/fabr
 
 1. Create a Data Agent in Microsoft Fabric and connect it to your semantic model.
 2. Publish the agent and verify that it is running successfully.
-3. In the Copilot Studio agent, select `Agents â†’ Add`, choose Microsoft Fabric, configure the connection, and select the published data agent.
+3. In the Copilot Studio agent, select `Agents → Add`, choose Microsoft Fabric, configure the connection, and select the published data agent.
 4. Test the integration by running sample queries such as: `What was the revenue last quarter?`
 
 <img width="1898" height="993" alt="image" src="https://github.com/user-attachments/assets/94620e12-61df-4233-93db-b04af1bdd294" />

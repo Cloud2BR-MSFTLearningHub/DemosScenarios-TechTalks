@@ -1,8 +1,8 @@
-﻿# Scaling Beyond Azure AI Search Index Limits - Overview
+# Scaling Beyond Azure AI Search Index Limits - Overview
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -12,9 +12,9 @@ Last updated: 2026-01-29
 > [!TIP]
 > Imagine a huge library filled with millions of books (your raw data in storage).
 > - Without a catalog, a human would have to `walk through every hall and open every book to find what they need, it's slow and exhausting.`
-> - The catalog card is the index: `it summarizes the bookâ€™s title, author, subject, and keywords.`
+> - The catalog card is the index: `it summarizes the book’s title, author, subject, and keywords.`
 > - With that index, `you can jump straight to the right shelf and book in seconds.`
-> - Azure AI Search works like that catalog system: `it builds indexes for your files, so queries donâ€™t have to scan every document.`
+> - Azure AI Search works like that catalog system: `it builds indexes for your files, so queries don’t have to scan every document.`
 
 <details>
 <summary><b> List of References </b> (Click to expand)</summary>
@@ -79,54 +79,54 @@ Last updated: 2026-01-29
 
 > Azure AI Search is a cloud search service that `lets you add powerful search capabilities to applications. Instead of just storing data`, it provides:
 > - Indexing: You define indexes `(like a database schema) that organize documents for fast retrieval.`
-> - Search queries: `Fullâ€‘text search, filters, facets, and ranking` across structured and unstructured data.
+> - Search queries: `Full‑text search, filters, facets, and ranking` across structured and unstructured data.
 > - AI enrichment: You can `attach skills (like OCR, entity recognition, or language detection) to enrich raw content during indexing.`
-> - Scalability by tiers: Different pricing tiers (Free, Basic, Standard S1â€“S3, S3 HD) `set hard limits on how many indexes, documents, and storage you can use.` For example:
+> - Scalability by tiers: Different pricing tiers (Free, Basic, Standard S1–S3, S3 HD) `set hard limits on how many indexes, documents, and storage you can use.` For example: 
 
 ## How LLMs fit in?
 
-> Large Language Models (LLMs) e.g GPTâ€‘4 are like expert librarians:
+> Large Language Models (LLMs) e.g GPT‑4 are like expert librarians:
 > - They can answer complex questions, summarize, or reason about content.
 > - But `even the best librarian is slow if they have to open every book one by one.`
 > - With AI Search indexes, the librarian `gets a catalog shortcut`, they know exactly which books to pull before answering.
 
-## Why quotas differ?
+## Why quotas differ? 
 
 - Search index limits vary by tier and configuration. Check the current [service limits](https://learn.microsoft.com/en-us/azure/search/search-limits-quotas-capacity); S3 HD limits are per partition as well as per service.
 - Model quotas govern deployment throughput or capacity. An increase can be requested, but approval and physical capacity are not guaranteed.
-
-    | **Service** | **Limit Type** | **Why Itâ€™s Fixed or Flexible** |
+    
+    | **Service** | **Limit Type** | **Why It’s Fixed or Flexible** |
     |-------------|----------------|--------------------------------|
     | **Azure AI Search** | **Index limits** | Limits depend on the tier and configuration; check current service limits. More indexes do not guarantee performance. |
     | **Azure OpenAI (LLMs)** | **Quota limits** | Quota depends on model, deployment type, region, and subscription. An increase does not guarantee available deployment capacity. |
 
-    > E.g:
-
+    > E.g: 
+    
     <img width="1903" height="468" alt="image" src="https://github.com/user-attachments/assets/39908577-2f8d-4b14-a2f5-68c5e29af527" />
 
 ## Scaling approaches
 
 > [!NOTE]
 > When to use it?
-> - Multiâ€‘Tenant Indexes (Most Used) â†’ Use when you have many small tenants and want scalability with logical isolation.
-> - Domainâ€‘Based Indexing (Common) â†’ Use when documents share structure (contracts, invoices, catalogs).
-> - Metadata Enrichment (Widely Complementary) â†’ Always use when retrieval accuracy matters.
-> - Partitions / Replicas Tuning (Standard Practice) â†’ Use when queries are slow or incomplete due to load.
-> - Multiâ€‘Agent Orchestration (Emerging) â†’ Use when queries span multiple domains or need reasoning.
-> - Hybrid Model (Growing) â†’ Use when some tenants require strict isolation and others donâ€™t.
-> - Multiple S3 HD Services (Less Common) â†’ Use only when compliance mandates hard isolation or you exceed index limits.
+> - Multi‑Tenant Indexes (Most Used) → Use when you have many small tenants and want scalability with logical isolation.
+> - Domain‑Based Indexing (Common) → Use when documents share structure (contracts, invoices, catalogs).
+> - Metadata Enrichment (Widely Complementary) → Always use when retrieval accuracy matters. 
+> - Partitions / Replicas Tuning (Standard Practice) → Use when queries are slow or incomplete due to load.
+> - Multi‑Agent Orchestration (Emerging) → Use when queries span multiple domains or need reasoning.
+> - Hybrid Model (Growing) → Use when some tenants require strict isolation and others don’t. 
+> - Multiple S3 HD Services (Less Common) → Use only when compliance mandates hard isolation or you exceed index limits. 
 
 | Approach | Typical Service / Index Count | Agent Strategy | Isolation Level | Technical Notes |
 |----------|-------------------------------|----------------|-----------------|-----------------|
-| **Multiâ€‘Tenant Indexes** | 1â€“4 shared indexes by domain (e.g., invoices, contracts, catalogs) in a single S2/S3 service | Router agent + 3â€“4 SME agents (per domain) | Logical isolation via `tenantId` filters | Most common SaaS design. Schema must include `tenantId`, `docType`, metadata. Requires strict RBAC and query filter enforcement. Scales easily without hitting index limits. |
-| **Domainâ€‘Based Indexing** | 3â€“6 indexes across domains in one S3 service | 1 agent per domain; optional router agent | Logical isolation via filters | Organizes data by type, simplifies schema. Often combined with multiâ€‘tenant design. Supports federated queries across domains. |
-| **Metadata Enrichment** | Same service/index count; focus on enrichment pipeline | Enrichment agent + SMEs | Logical isolation via metadata filters | Adds OCR, entity extraction, embeddings, canonical IDs. Fixes â€œmissing infoâ€ issues. Enables hybrid keyword + vector search. Almost always paired with other approaches. |
-| **Partitions / Replicas Tuning** | Same service; scale partitions (storage) and replicas (QPS). Typical: 2â€“4 replicas, 2 partitions | No change | Same as base design | Improves performance and query completeness. Doesnâ€™t increase index count. Used routinely once query load grows. |
-| **Multiâ€‘Agent Orchestration** | Depends on index design; typically 1 router agent + 3â€“6 SME agents | Router agent + SMEs (invoices, contracts, compliance, catalogs) | Depends on independently enforced authorization | A router may select an agent, but model or agent behavior alone is not a security boundary. Enforce tenant authorization in trusted application and retrieval layers. |
-| **Hybrid Model** | Example: 1 S3 HD service for ~50 large tenants (dedicated indexes) + 1 S3 service with 3 shared indexes for ~1,450 smaller tenants | Router agent + SME agents | Mixed: strong isolation for top tenants, logical for long tail | Balances compliance with scalability. Requires routing logic to decide â€œdedicated vs shared.â€ Increasingly popular in B2B SaaS. |
+| **Multi‑Tenant Indexes** | 1–4 shared indexes by domain (e.g., invoices, contracts, catalogs) in a single S2/S3 service | Router agent + 3–4 SME agents (per domain) | Logical isolation via `tenantId` filters | Most common SaaS design. Schema must include `tenantId`, `docType`, metadata. Requires strict RBAC and query filter enforcement. Scales easily without hitting index limits. |
+| **Domain‑Based Indexing** | 3–6 indexes across domains in one S3 service | 1 agent per domain; optional router agent | Logical isolation via filters | Organizes data by type, simplifies schema. Often combined with multi‑tenant design. Supports federated queries across domains. |
+| **Metadata Enrichment** | Same service/index count; focus on enrichment pipeline | Enrichment agent + SMEs | Logical isolation via metadata filters | Adds OCR, entity extraction, embeddings, canonical IDs. Fixes “missing info” issues. Enables hybrid keyword + vector search. Almost always paired with other approaches. |
+| **Partitions / Replicas Tuning** | Same service; scale partitions (storage) and replicas (QPS). Typical: 2–4 replicas, 2 partitions | No change | Same as base design | Improves performance and query completeness. Doesn’t increase index count. Used routinely once query load grows. |
+| **Multi‑Agent Orchestration** | Depends on index design; typically 1 router agent + 3–6 SME agents | Router agent + SMEs (invoices, contracts, compliance, catalogs) | Depends on independently enforced authorization | A router may select an agent, but model or agent behavior alone is not a security boundary. Enforce tenant authorization in trusted application and retrieval layers. |
+| **Hybrid Model** | Example: 1 S3 HD service for ~50 large tenants (dedicated indexes) + 1 S3 service with 3 shared indexes for ~1,450 smaller tenants | Router agent + SME agents | Mixed: strong isolation for top tenants, logical for long tail | Balances compliance with scalability. Requires routing logic to decide “dedicated vs shared.” Increasingly popular in B2B SaaS. |
 | **Multiple S3 HD Services** | Depends on partition, service, and workload limits | Optional router | Depends on the service and access design | Consider for capacity or isolation needs. Check current limits, indexing and private-network support; multiple services increase operational overhead. |
 
-## Examples
+## Examples 
 
 | Scenario | Root Cause | Fix |
 |----------|------------|-----|
@@ -147,19 +147,19 @@ Last updated: 2026-01-29
 
 > Root Cause:
 > - Chunking ignores plan boundaries.
-> - Retrieval doesnâ€™t know which plan the member is enrolled in.
+> - Retrieval doesn’t know which plan the member is enrolled in.  
 
-> **Solution Strategy**:
-> 1. **Chunking by Plan Boundaries**
->    - Split documents at the plan level, not just fixed length.
->    - Each chunk = one plan variation.
-> 2. **Metadata Enrichment**
->    - Tag each chunk with `planType` (PPO, HDHP, POS).
->    - Add `planId` or enrollment ID if available.
-> 3. **Hybrid Retrieval (BM25 + Semantic)**
->    - Apply an authorized OData filter on `planType` or enrollment ID; BM25 scores text matches.
->    - Semantic search reranks within the correct plan subset.
-> 4. **Agent Enforcement (Optional)**: SME agent for â€œplan retrievalâ€ ensures queries only hit the enrolled plan.
+> **Solution Strategy**: 
+> 1. **Chunking by Plan Boundaries**  
+>    - Split documents at the plan level, not just fixed length.  
+>    - Each chunk = one plan variation.  
+> 2. **Metadata Enrichment**  
+>    - Tag each chunk with `planType` (PPO, HDHP, POS).  
+>    - Add `planId` or enrollment ID if available.  
+> 3. **Hybrid Retrieval (BM25 + Semantic)**  
+>    - Apply an authorized OData filter on `planType` or enrollment ID; BM25 scores text matches.  
+>    - Semantic search reranks within the correct plan subset.  
+> 4. **Agent Enforcement (Optional)**: SME agent for “plan retrieval” ensures queries only hit the enrolled plan.  
 
 </details>
 
@@ -173,24 +173,24 @@ flowchart LR
 <summary><b> Different Documents for Different Plans That Share Standardized Language </b> (Click to expand)</summary>
 
 > **Goal**: Retrieve relevant authorized plan documents even when language is similar. Validate results and access controls.
-
+  
 > **Problem**:
-> - Each plan has its own document.
-> - Carriers reuse standardized language across all plan versions.
-> - Embeddings retrieve the wrong planâ€™s document because text is semantically similar, even though numeric values differ.
+> - Each plan has its own document.  
+> - Carriers reuse standardized language across all plan versions.  
+> - Embeddings retrieve the wrong plan’s document because text is semantically similar, even though numeric values differ.
 
 > **Root Cause**:
-> - Semantic similarity dominates; numeric differences (deductibles, copays) arenâ€™t emphasized.
-> - Retrieval doesnâ€™t anchor on plan identifiers or numeric values.
+> - Semantic similarity dominates; numeric differences (deductibles, copays) aren’t emphasized.  
+> - Retrieval doesn’t anchor on plan identifiers or numeric values.  
 
 > **Solution Strategy**:
-> 1. **Metadata Enrichment**
->    - Add `planId`, `effectiveDate`, `coverageLevel` to each document.
->    - Index numeric values (deductibles, copays) as structured fields.
-> 2. **Hybrid Retrieval (BM25 + Semantic)**
->    - Use structured filters for plan identifiers and numeric values; BM25 scores text matches.
->    - Semantic search reranks for contextual similarity.
-> 3. **Agent Enforcement (Optional)**: SME agent for â€œplan comparisonâ€ ensures queries include numeric filters.
+> 1. **Metadata Enrichment**  
+>    - Add `planId`, `effectiveDate`, `coverageLevel` to each document.  
+>    - Index numeric values (deductibles, copays) as structured fields.  
+> 2. **Hybrid Retrieval (BM25 + Semantic)**  
+>    - Use structured filters for plan identifiers and numeric values; BM25 scores text matches.  
+>    - Semantic search reranks for contextual similarity.  
+> 3. **Agent Enforcement (Optional)**: SME agent for “plan comparison” ensures queries include numeric filters.  
 
 </details>
 
@@ -199,7 +199,7 @@ flowchart LR
     A[Add planId + numeric metadata] --> B[Index numeric values as structured fields] --> C[Apply authorized structured filters] --> D[Semantic rerank for context] --> E[Optional SME agent]
 ```
 
-## How to integrate vector embedding
+## How to integrate vector embedding 
 
 <img width="1084" height="651" alt="image" src="https://github.com/user-attachments/assets/9d3f4479-3bc3-4f02-a7c2-1aba628d475c" />
 
@@ -212,17 +212,17 @@ From [Integrated vector embedding in Azure AI Search](https://learn.microsoft.co
 > [!TIP]
 > - **Chunk size**: Recommended ~512 tokens (~2,000 characters).
 > - **Overlap**: ~25% (~128 tokens) to preserve context.
-> - **Choice depends on document type**: Narrative vs structured vs conversational.
+> - **Choice depends on document type**: Narrative vs structured vs conversational.  
 
->  Why It Matters?
-- Prevents exceeding embedding/LLM limits.
-- Improves **retrieval precision** (finding the right chunk).
-- Enhances **answer grounding** with citations.
-- Enables **agentic retrieval** pipelines to work effectively with multi-query decomposition.
+>  Why It Matters? 
+- Prevents exceeding embedding/LLM limits.  
+- Improves **retrieval precision** (finding the right chunk).  
+- Enhances **answer grounding** with citations.  
+- Enables **agentic retrieval** pipelines to work effectively with multi-query decomposition.  
 
 | **Technique** | **How it Works** | **Pros** | **Cons** | **Best Use Cases** |
 |---------------|------------------|----------|----------|--------------------|
-| **Fixed-size chunks** | Splits text into blocks of a set length (e.g., 512 tokens or 2,000 characters). Often includes overlap (10â€“25%). | Simple, predictable, easy to implement. | May break sentences or context mid-way. | Large narrative documents, technical manuals. |
+| **Fixed-size chunks** | Splits text into blocks of a set length (e.g., 512 tokens or 2,000 characters). Often includes overlap (10–25%). | Simple, predictable, easy to implement. | May break sentences or context mid-way. | Large narrative documents, technical manuals. |
 | **Variable-sized chunks** | Breaks text based on natural boundaries like sentences, paragraphs, or headings. | Preserves readability and logical flow. | Chunk sizes can vary widely, affecting retrieval consistency. | Articles, structured documents, Markdown/HTML files. |
 | **Semantic chunks** | Uses NLP or AI to split text into meaningful units that preserve semantic relationships. | High-quality context preservation, better search relevance. | More complex, requires AI processing. | Conversational text, FAQs, knowledge bases. |
 | **Custom combinations** | Mixes fixed and variable approaches, e.g., adding titles or metadata to chunks. | Flexible, balances context and efficiency. | Requires tuning and experimentation. | Enterprise apps needing both precision and recall. |
@@ -234,7 +234,7 @@ From [Integrated vector embedding in Azure AI Search](https://learn.microsoft.co
 
 > When the conversion preserves the original meaning and structure, Markdown is usually the preferred format.
 > - Markdown is generally the better choice for LLM processing as long as the conversion quality is good. Markdown keeps the structure clean and lightweight, which helps models interpret headings, lists, tables, and emphasis without the noise of HTML tags. It also reduces the risk of formatting artifacts that can confuse the model.
-> - HTML can still work, but it often introduces extra markup, inline styles, or boilerplate that doesnâ€™t add semantic value. That extra clutter can make the input harder for an LLM to parse and may even distort the documentâ€™s logical structure.
+> - HTML can still work, but it often introduces extra markup, inline styles, or boilerplate that doesn’t add semantic value. That extra clutter can make the input harder for an LLM to parse and may even distort the document’s logical structure.
 
 E.g [Chunk and vectorize by document layout or structure](https://learn.microsoft.com/en-us/azure/search/search-how-to-semantic-chunking)
 

@@ -1,8 +1,8 @@
-﻿# Azure SQL Database Service Tiers (Compute + Storage)
+# Azure SQL Database Service Tiers (Compute + Storage)
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -13,7 +13,7 @@ Last updated: 2026-01-29
 
 <details>
 <summary><b>Table of Wiki </b> (Click to expand)</summary>
-
+  
 - [How to manage a Hyperscale database - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/manage-hyperscale-database?view=azuresql)
 - [Create a Hyperscale database - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/hyperscale-database-create-quickstart?view=azuresql)
 - [Single database vCore resource limits - Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/resource-limits-vcore-single-databases?view=azuresql)
@@ -25,11 +25,11 @@ Last updated: 2026-01-29
 
 </details>
 
-## Content
+## Content 
 
 <details>
 <summary><b>Table of Content </b> (Click to expand)</summary>
-
+  
 - [Wiki](#wiki)
 - [Content](#content)
 - [Overview](#overview)
@@ -58,8 +58,8 @@ Last updated: 2026-01-29
 | **SQL Database S0/S1/B Pool PITR Backup Storage** | For backup storage using RA-GRS (Read-Access Geo-Redundant Storage) for databases in the S0, S1, and Basic tiers. | Backup settings can be configured through the Azure portal, including retention policies and redundancy options. | Charges are based on the amount of backup storage used. |
 
 > [!NOTE]
-> After deploying, viewing and managing: <br/>
-> - Navigate to your SQL Database in the Azure portal. <br/>
+> After deploying, viewing and managing: <br/> 
+> - Navigate to your SQL Database in the Azure portal. <br/> 
 > - Under `Settings`, select `Compute + storage` to view and manage your Hyperscale configuration.
 
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/5d63cb2f-b9fc-4af9-8877-48a584454198">

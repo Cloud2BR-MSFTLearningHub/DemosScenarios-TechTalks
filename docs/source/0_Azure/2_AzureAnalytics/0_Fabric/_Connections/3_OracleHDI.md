@@ -1,4 +1,4 @@
-﻿# Connecting Microsoft Fabric to Oracle HDI
+# Connecting Microsoft Fabric to Oracle HDI 
 
 Costa Rica
 
@@ -27,7 +27,7 @@ Last updated: 2026-01-29
 >     - **Oracle Client**: Ensure the Oracle Client is installed on the machine running the on-premises data gateway.
 >     - **Microsoft Fabric**: Set up Microsoft Fabric and ensure you have the necessary permissions to create and manage data pipelines.
 
-## How to
+## How to 
 
 > **Set Up Data Gateway**: If your Oracle database is on-premises, configure the on-premises data gateway to facilitate the connection.
 
@@ -35,19 +35,19 @@ Last updated: 2026-01-29
     - **Open Data Factory**: Navigate to Microsoft Fabric's Data Factory.
 
       <img width="219" alt="image" src="https://github.com/user-attachments/assets/be07d64c-5adc-4a60-970b-76dee9020ddf">
-
+      
    - **Create a Pipeline**: In Data Factory, create a new pipeline to manage the data flow from Oracle HDI to your desired destination.
 
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/ac73aab8-dd74-45d3-b33b-a337e6321a30">
 
-   - **Add Copy Activity**: Add a copy activity to the pipeline.
+   - **Add Copy Activity**: Add a copy activity to the pipeline. 
        - In the **Source** tab of the Copy Data activity, select the Oracle linked service you created.
        - Specify the table or query to extract data from Oracle HDI.
 
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/9e9607ba-c4a0-4c23-a91e-cc5d4d690b87">
 
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/b055d13a-535c-42b1-9f35-474c0e5c825a">
-
+        
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/5a2365f1-88d4-4a9b-9564-043dd1f1db5d">
 
       - **Configure Connection**:
@@ -56,16 +56,16 @@ Last updated: 2026-01-29
          - **Authentication**: Choose the appropriate authentication method (e.g., Basic).
          - **Username and Password**: Enter your Oracle database credentials.
          - **Test Connection**: Click on **Test Connection** to ensure the details are correct.
-
+           
  2. **Configure Data Compression**
      - In the **Destination** tab, choose the destination data store (e.g., Azure Blob Storage, SQL Database).
      - **Select Compression Type**: In the copy activity settings, choose the desired compression type (LZ4 or GZIP) for the data transfer.
      - **Destination Configuration**: Configure the destination settings to store the compressed data in your preferred format. Specify the file format and path where the compressed data will be stored.
-
+  
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/9fc9137a-4d7d-47ad-9a89-a1a16123c8b8">
-
+      
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/5d415334-03d2-410b-9bf6-a48c6421faba">
-
+      
      - Ensure the destination supports the chosen compression format.
 
 ## Possible Issues and Solutions
@@ -82,7 +82,7 @@ Last updated: 2026-01-29
  4. **Compression Issues**
      - **Issue**: Data not being compressed as expected.
      - **Solution**: Verify the compression settings in the copy activity. Ensure that the destination supports the specified compression format (LZ4 or GZIP).
-
+       
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

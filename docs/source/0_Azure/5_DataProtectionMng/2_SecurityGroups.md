@@ -1,4 +1,4 @@
-﻿# Azure Security Groups - Overview
+# Azure Security Groups - Overview 
 
 Costa Rica
 
@@ -9,7 +9,7 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki
+## Wiki 
 
 <details>
 <summary><b>Table of Wiki </b> (Click to expand)</summary>

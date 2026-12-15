@@ -1,4 +1,4 @@
-﻿# Building a Custom AI Copilot with Azure AI Studio
+# Building a Custom AI Copilot with Azure AI Studio
 
 > **Historical walkthrough:** This page shows the classic portal and Prompt flow. Microsoft says Prompt flow in Foundry and Azure Machine Learning will retire on April 20, 2027 and is not recommended for new development. Follow the [migration guidance](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/prompt-flow-migration-overview) and current [Foundry documentation](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry). Screenshots, model availability, and deployment steps below may no longer apply.
 
@@ -40,7 +40,7 @@ Last updated: 2026-01-29
 
 </details>
 
-
+  
 Find below some of the trending AI models in Azure AI Studio. You can use `model benchmarks` for guidance, to `assess model performance with evaluated metrics`.
 
 | **Model Name**       | **Provider** | **Strengths**                                                                 |
@@ -99,7 +99,7 @@ Find below some of the trending AI models in Azure AI Studio. You can use `model
 ## Create a New Project in Azure AI Studio
 
 - **Navigate to AI Studio**: Go to the Azure AI Hub created, anc launch the Azure AI Studio from the Azure portal.
-
+    
     <img width="300" alt="image" src="https://github.com/user-attachments/assets/f491d6d5-a332-4518-ba14-7f931f4c9be9">
 
 - **Create Project**: Click on `Create new project` and provide the necessary details like project name and description.
@@ -110,7 +110,7 @@ Find below some of the trending AI models in Azure AI Studio. You can use `model
 
 - **Model Catalog**: Browse the model catalog in Azure AI Studio.
 - **Select Model**: Choose a model that fits your use case, for example gpt-4o-mini.
-
+  
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/d7e96dd0-7e18-4bb4-9226-63a345632b1b">
 
 ## Add Your Data
@@ -154,9 +154,9 @@ Find below some of the trending AI models in Azure AI Studio. You can use `model
            - Example: "Hello! How can I assist you today?"
         2. **Expected Responses**: Specify the expected user responses and how the copilot should handle them.
            - Example: If the user asks for product information, the copilot should provide details from the product catalog.
-
+    
         <img width="650" alt="image" src="https://github.com/user-attachments/assets/5674399a-387c-4460-9204-3638fd81259b">
-
+  
       - Branching Logic
         1. **Create Branches**: Set up branches for different user inputs and scenarios.
            - Example: If the user asks about order status, branch to the order status flow.
@@ -175,7 +175,7 @@ Find below some of the trending AI models in Azure AI Studio. You can use `model
     1. **Identify Data Sources**: Determine which data sources will enhance your copilot's responses.
       - Example: Product catalogs, customer databases, FAQs.
     2. **Integrate Data**: Use APIs or data connectors to integrate these data sources into your copilot.
-- Enhance search:
+- Enhance search: 
     - Azure AI Search: To index and search your data.
         1. **Set Up AI Search**: Create an Azure AI Search resource.
         2. **Index Data**: Index your data sources to make them searchable.
@@ -197,7 +197,7 @@ Find below some of the trending AI models in Azure AI Studio. You can use `model
     - Automated Testing: To continuously evaluate performance.
         1. **Set Up Tests**: Create automated tests to continuously evaluate the copilot's performance.
         2. **Run Tests Regularly**: Schedule regular test runs to ensure ongoing performance.
-- Adjustments: Make necessary adjustments based on test results to improve accuracy and relevance.
+- Adjustments: Make necessary adjustments based on test results to improve accuracy and relevance. 
     1. **Analyze Results**: Analyze test results to identify areas for improvement.
     2. **Make Adjustments**: Adjust the prompt flows, data integration, and search algorithms as needed.
 

@@ -1,4 +1,4 @@
-﻿# Azure Event Hubs
+# Azure Event Hubs 
 
 Costa Rica
 
@@ -15,7 +15,7 @@ Last updated: 2026-01-29
 - [Quickstart: Create an event hub using Azure portal](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-create)
 - [Overview of features - Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-features)
 - [Azure Event Hubs: Data streaming platform with Kafka support](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about)
-- [Event Hubsâ€”Real-Time Data Ingestion](https://azure.microsoft.com/en-in/products/event-hubs/)
+- [Event Hubs—Real-Time Data Ingestion](https://azure.microsoft.com/en-in/products/event-hubs/)
 - [Monitor Azure Event Hubs - Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/monitor-event-hubs)
 - [Troubleshoot connectivity issues - Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/troubleshooting-guide)
 - [Monitoring data reference for Azure Event Hubs - Azure Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/monitor-event-hubs-reference)
@@ -23,7 +23,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+## Overview 
 
 > Azure Event Hubs is a fully managed, `real-time data ingestion service` that can `stream millions of events per second from any source to any destination`. It is designed to handle large-scale event processing and is ideal for big data and analytics scenarios.
 
@@ -115,7 +115,7 @@ From [Microsoft - Schema Registry in Event Hubs](https://learn.microsoft.com/en-
 
 > Azure Monitor is a comprehensive solution for collecting, analyzing, and acting on telemetry from your cloud and on-premises environments. It provides a unified view of your Event Hubs' performance and health.
 
-1. Setup Azure Monitor: Monitoring and troubleshooting your Azure Event Hub is crucial for maintaining its performance and reliability. Hereâ€™s a quick guide on how to do it:
+1. Setup Azure Monitor: Monitoring and troubleshooting your Azure Event Hub is crucial for maintaining its performance and reliability. Here’s a quick guide on how to do it:
     - **Metrics**: Azure Monitor collects metrics such as incoming requests, outgoing requests, throttled requests, and more. You can view these metrics in the Azure portal, set up alerts, and create dashboards.
     - **Logs**: Azure Monitor logs provide detailed information about operations and errors. You can use Log Analytics to query and analyze these logs.
 2. Diagnostic Settings: Configure diagnostic settings to send logs and metrics to various destinations such as Log Analytics, Azure Storage, or Event Hubs.

@@ -1,4 +1,4 @@
-﻿# Retrieving Access Token from Team's bot
+# Retrieving Access Token from Team's bot
 
 Costa Rica
 
@@ -8,7 +8,7 @@ Last updated: 2026-01-29
 
 ---------------
 
-## Wiki
+## Wiki 
 
 - [Add authentication to a bot](https://learn.microsoft.com/en-us/azure/bot-service/bot-builder-authentication?view=azure-bot-service-4.0&tabs=userassigned%2Caadv2%2Ccsharp)
 - [Teams Auth Bot](https://github.com/OfficeDev/Microsoft-Teams-Samples/tree/main/samples/bot-teams-authentication/python)
@@ -16,17 +16,17 @@ Last updated: 2026-01-29
 
 ## Ideas on How to Implement it:
 
-Hereâ€™s are some ideas on how you can retrieve an access token for Microsoft Graph calls within a Teams chat using Bot Framework:
+Here’s are some ideas on how you can retrieve an access token for Microsoft Graph calls within a Teams chat using Bot Framework:
 
-### BotFrameworkAdapterâ€™s GetUserTokenAsync (Python example):
+### BotFrameworkAdapter’s GetUserTokenAsync (Python example):
 
 | Pros | Cons |
-| ---- | ---- |
+| ---- | ---- | 
 | - **Flexibility**: Using the `BotFrameworkAdapter`, you have more control over the authentication flow and token retrieval process. <br/> - **Customization**: You can customize error handling, logging, and other aspects of token retrieval. <br/> - **Generalization**: This approach isn't tied exclusively to Teams; it can be used for other scenarios as well. |     - **Additional Complexity**: Implementing token retrieval and handling requires more code and understanding of OAuth flows. <br/> - **Manual Token Management**: You'll need to manage tokens explicitly, which can be more work. |
 
 
 In Python, utilize the BotFrameworkAdapter class to obtain the token after the following steps:
-1. Setting up OAuth 2.0 authentication with Azure AD v1 or v2.
+1. Setting up OAuth 2.0 authentication with Azure AD v1 or v2. 
 2. Apply the code to fetch the user's token, see an example below:
 
 ```python
@@ -76,7 +76,7 @@ The Teams Authentication Library, also known as TeamsFx, is a powerful tool for 
 | **Cross-Platform Support**: Can be used in both client and server environments, including browser and Node.js. | **Complex Configuration**: Setting up the app manifest and configuring authentication providers can be complex. |
 | **Simplified Code**: Reduces the complexity of writing authentication code, often down to single-line statements. | **Potential Security Risks**: Misconfiguration can lead to security vulnerabilities. |
 
-Hereâ€™s an example of how to use TeamsFx for Single Sign-On (SSO) in a Teams bot application:
+Here’s an example of how to use TeamsFx for Single Sign-On (SSO) in a Teams bot application:
 
 1. Install the TeamsFx SDK:
 
@@ -84,7 +84,7 @@ Hereâ€™s an example of how to use TeamsFx for Single Sign-On (SSO) in a Tea
 pip install msal requests
 ```
 
-2. Set Up Your Bot: In your botâ€™s code, you need to configure the MSAL (Microsoft Authentication Library) to handle authentication.
+2. Set Up Your Bot: In your bot’s code, you need to configure the MSAL (Microsoft Authentication Library) to handle authentication.
 
 ```python
 from msal import ConfidentialClientApplication
@@ -159,10 +159,10 @@ print(f"Hello {user_profile['displayName']}!")
 TeamsInfo class retrieves meeting information based on the meeting ID
 
 | Pros | Cons |
-| ---- | ---- |
+| ---- | ---- | 
 | - **Simplicity**: The `TeamsInfo` class offers a straightforward method to retrieve meeting details directly using the meeting ID. <br/> - **Built-in Functionality**: Specifically designed for Teams scenarios, it integrates seamlessly with Teams features. <br/> - **Access to Join URLs**: Easily access join URLs, participants, and other meeting-related information. | - **Limited Customization**: The `TeamsInfo` class abstracts some implementation details, potentially limiting customization options. <br/> - **Dependency on Teams SDK**: Your bot must be built using the Teams SDK to utilize this approach. |
 
-Here is an example:
+Here is an example: 
 
 ``` python
 from botbuilder.core import BotFrameworkAdapter, TurnContext

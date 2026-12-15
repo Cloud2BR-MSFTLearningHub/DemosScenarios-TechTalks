@@ -1,8 +1,8 @@
-﻿# Azure Data Factory (ADF) - Best Practices Overview
+# Azure Data Factory (ADF) - Best Practices Overview 
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -58,7 +58,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Architecture examples
+## Architecture examples 
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/42bbf7f5-eb6d-455b-886d-d8f665f0dfa0">
 
@@ -108,9 +108,9 @@ graph TD
    - If needed, add parameters:
 
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/25dd5c13-f1ed-4af1-954f-377044672741" />
-
+      
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/9844e3f7-f2a9-4440-8328-0a8415ccfaea" />
-
+ 
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/ac56189f-124b-4bd8-a304-b5add3c19ef0" />
 
    - **Activities Inside ForEach**:
@@ -279,7 +279,7 @@ graph TD
 - Click on the activity to see the `Details`, and click on the `Pipeline Run ID`:
 
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/72aa9b30-ec4c-4c6d-9f19-86f5c476cb65" />
-
+    
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/bd52e6c5-c530-4df9-bbaf-8640ebbde336" />
 
 ### Security Measures
@@ -323,7 +323,7 @@ graph TD
 3. **Reference Secrets in Data Factory in Microsoft Fabric**:
    - In Data Factory within Microsoft Fabric, create a linked service and configure it to use the secret from Key Vault.
    - Example: Use `@Microsoft.KeyVault(SecretUri=https://<YourKeyVaultName>.vault.azure.net/secrets/DBConnectionString/)` in the linked service configuration.
-
+  
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/92787052-7512-4e1a-b5d9-50d05ec8219c" />
 
 
@@ -361,7 +361,7 @@ graph TD
    - Example: Use Logic Apps to send email notifications when secrets are updated.
 
 
-### Source Control
+### Source Control 
 
 > Benefits of Git Integration: <br/>
 > - **Version Control**: Track and audit changes, and revert to previous versions if needed.  <br/>

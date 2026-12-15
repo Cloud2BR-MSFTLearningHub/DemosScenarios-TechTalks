@@ -1,4 +1,4 @@
-﻿# Azure AI Foundry
+# Azure AI Foundry
 
 Costa Rica
 
@@ -15,13 +15,13 @@ Last updated: 2026-01-29
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
-
+   
 - [What is Azure AI Foundry?](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry#which-type-of-project-do-i-need) - Which type of project do I need? Hub or Project
 - [Building Human-in-the-loop AI Workflows with Microsoft Agent Framework](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-human-in-the-loop-ai-workflows-with-microsoft-agent-framework/4460342)
 - [Contoso Fraud Detection & Escalation Workflow](https://github.com/microsoft/OpenAIWorkshop/tree/main/agentic_ai/workflow/fraud_detection) - repo
 - [LLM as Judge](https://github.com/microsoft/llm-as-judge)
 - [Introducing Meta Llama 3 Models on Azure AI Model Catalog](https://techcommunity.microsoft.com/t5/ai-machine-learning-blog/introducing-meta-llama-3-models-on-azure-ai-model-catalog/ba-p/4117144)
-- [Metaâ€™s next generation model, Llama 3.1 405B is now available on Azure AI](https://techcommunity.microsoft.com/t5/ai-ai-platform-blog/meta-s-next-generation-model-llama-3-1-405b-is-now-available-on/ba-p/4198379)
+- [Meta’s next generation model, Llama 3.1 405B is now available on Azure AI](https://techcommunity.microsoft.com/t5/ai-ai-platform-blog/meta-s-next-generation-model-llama-3-1-405b-is-now-available-on/ba-p/4198379)
 - [Model benchmarks in Azure AI Studio](https://learn.microsoft.com/en-us/azure/ai-studio/how-to/model-benchmarks)
 - [What are Azure AI services?](https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services)
 - [Azure AI Studio architecture](https://learn.microsoft.com/en-us/azure/ai-studio/concepts/architecture)
@@ -65,7 +65,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+## Overview 
 
 - Provides a trusted and inclusive platform that empowers developers of all abilities and preferences to innovate with AI and shape the future.
 - Seamlessly explore, build, test, and deploy using cutting-edge AI tools and ML models, grounded in responsible AI practices.
@@ -74,8 +74,8 @@ Last updated: 2026-01-29
 - Built-in security and compliance investing USD20 billion in cybersecurity.
 - 8,500 security and threat intelligence experts compliance certification portfolios.
 
-   <img width="709" alt="image" src="../../img/migrated-assets/ai-foundry-overview.png">
-
+   <img width="709" alt="image" src="../../img/migrated-assets/ai-foundry-overview.png"> 
+  
   [image from](https://www.slideshare.net/slideshow/azure-ai-platform-automated-ml-workshop/133115961)
 
   | **Feature** | **Azure AI Foundry** | **Azure OpenAI** |
@@ -86,7 +86,7 @@ Last updated: 2026-01-29
   | **Tools** | Supports LLMOps for generative AI solutions, including evaluation, connection management, and flow logic | Allows users to manage deployments and models directly through the Azure OpenAI Studio |
   | **Use Cases** | Suitable for a wide range of AI applications, including text, image, and document processing | Primarily for text generation, summarization, translation, and question answering |
 
-### Model Catalog
+### Model Catalog 
 
 > The Model Catalog in Azure AI Foundry is a `central hub where you can discover, evaluate, and deploy a wide range of AI models`. It includes models from various providers such as Azure OpenAI Service, Mistral, Meta, Cohere, NVIDIA, and Hugging Face, as well as models trained by Microsoft.
 
@@ -96,7 +96,7 @@ Last updated: 2026-01-29
 </p>
 
 Deployment options depend on the model, region, provider, and project type. Review the current model details and pricing before deploying.
-
+  
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/1f6d2b05-be72-46ed-bb2a-4141c4eadf6b">
 
 | **Type of Model**            | **Description**                                                                 | **Examples**                          |
@@ -138,7 +138,7 @@ Deployment options depend on the model, region, provider, and project type. Revi
 | **Azure Face API**          | Detects and recognizes human faces in images.                               | Facial recognition, emotion detection, identity verification.                              |
 | **Azure Immersive Reader**  | Improves reading comprehension with tools that read text aloud, translate, and highlight. | Education, accessibility, language learning.                                               |
 
-## Architecture
+## Architecture 
 
 ### AI Hub
 
@@ -163,7 +163,7 @@ Deployment options depend on the model, region, provider, and project type. Revi
 4. **Set Up Security**: Configure virtual networks, managed identities, and customer-managed keys as needed.
 5. **Add Connections**: Connect to other Azure services like Azure OpenAI, Azure AI services, and Azure AI Search.
 6. **Review and Create**: Review your settings and click `Create` to deploy the hub.
-
+     
 ### Projects
 
 > Projects are child resources of the AI Hub. They act as workspaces where you can develop and deploy AI systems. Projects inherit the security settings and shared resource access from the hub, allowing for consistent and secure development environments. Key aspects include:
@@ -186,11 +186,11 @@ Deployment options depend on the model, region, provider, and project type. Revi
    - Set up any necessary connections to datasets or models.
 4. **Set Permissions**: Assign roles to team members (e.g., Contributor, Reader).
 5. **Review and Create**: Review your settings and click `Create` to set up the project.
-
+   
 ### AI Studio SDK
 
 Choose the supported SDK and authentication method for your project and API. Start with the [Microsoft Foundry documentation](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry) and its current quickstarts; SDK packages and APIs differ by experience.
-
+     
 ### RBAC and Permissions
 
 > Role-Based Access Control (RBAC) in Azure AI Studio is used to manage access to resources. There are built-in roles like Owner, Contributor, and Azure AI Developer, each with specific permissions. The hub and projects have different levels of access, ensuring that users can only perform actions they are authorized for. Key points include:
@@ -211,7 +211,7 @@ Choose the supported SDK and authentication method for your project and API. Sta
    - Choose a role (e.g., Owner, Contributor, Azure AI Developer).
    - Assign the role to a user or group.
 4. **Review and Save**: Review the role assignment and click `Save`.
-
+   
 ### Networking
 
 > Networking in Azure AI Studio involves setting up secure connections between the hub, projects, and other Azure services. This includes configuring virtual networks, managed identities, and policies to ensure secure and efficient communication between resources. This includes:
@@ -232,9 +232,9 @@ Choose the supported SDK and authentication method for your project and API. Sta
 3. **Configure Managed Identities**: Enable managed identities for secure access to resources.
 4. **Set Up Policies**: Implement policies to control and monitor network traffic.
 
-## Project playground
+## Project playground 
 
-> The `Project Playground` in Azure AI Studio is a feature that `allows developers and data scientists to experiment with and fine-tune AI models in a controlled environment`. The playground helps users understand how models behave and allows for iterative testing and development before integrating these models into production applications. It provides a unified interface for interacting with various AI capabilities, such as:
+> The `Project Playground` in Azure AI Studio is a feature that `allows developers and data scientists to experiment with and fine-tune AI models in a controlled environment`. The playground helps users understand how models behave and allows for iterative testing and development before integrating these models into production applications. It provides a unified interface for interacting with various AI capabilities, such as: 
 
 | Feature     | Key Features                                                                 |
 |-------------|------------------------------------------------------------------------------|
@@ -276,7 +276,7 @@ Choose the supported SDK and authentication method for your project and API. Sta
 5. **Review and Adjust**: Review the generated completions and adjust the prompts or settings as needed.
 
 
-## Tools
+## Tools 
 
 | Tool          | Description                                                                 | Key Features                                                                                       |
 |---------------|-----------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
@@ -301,7 +301,7 @@ Choose the supported SDK and authentication method for your project and API. Sta
 3. **Create a New Flow**: Click on `New Flow` and choose a template or start from scratch.
 4. **Design Your Flow**: Use the visual editor to add and configure nodes, including prompts and actions.
 5. **Test and Iterate**: Run your flow, test different prompt variants, and iterate based on results.
-
+   
 ### Tracing
 
 1. **Create a Project**: Go to Azure AI Studio, select `New Project`, enter a name, and choose a hub.
@@ -327,7 +327,7 @@ Choose the supported SDK and authentication method for your project and API. Sta
 5. **Run Fine-Tuning**: Execute the fine-tuning process and monitor the progress.
 6. **Evaluate and Deploy**: Evaluate the fine-tuned model and deploy it if it meets your performance criteria.
 
-## Components
+## Components 
 
 | Component       | Description                                                                 | Key Features                                                                                       |
 |-----------------|-----------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
@@ -336,7 +336,7 @@ Choose the supported SDK and authentication method for your project and API. Sta
 | **Content Filter** | Ensures that the content generated by AI models is safe and appropriate.  | - **Default Content Filter**: Automatically detect and block harmful content. <br> - **Custom Content Filters**: Create and configure custom content filters. <br> - **Language Support**: Supports multiple languages, including English, German, Japanese, Spanish, French, Italian, Portuguese, and Chinese. |
 | **Deployments** | Makes AI models, workflows, and applications available for production use.  | - **Model Deployment**: Deploy large language models (LLMs) and other AI models as APIs. <br> - **Serverless Deployment**: Deploy models as serverless APIs, billed per usage. <br> - **Managed Infrastructure**: Host models on managed infrastructure with virtual machines and capacity management. <br> - **Integration**: Integrate deployed models with other applications and services. |
 
-### Data
+### Data 
 
 > The `Data` component in Azure AI Studio is essential for managing and utilizing datasets for AI model training and evaluation. It provides tools for data ingestion, preprocessing, and storage, ensuring that your data is ready for AI workflows.
 
@@ -345,7 +345,7 @@ Choose the supported SDK and authentication method for your project and API. Sta
 3. **Preprocess Data**: Use the built-in tools or custom scripts to clean and transform your data as needed.
 4. **Store Data**: Save your processed data within the project, ensuring it is versioned and access-controlled.
 
-### Indexes
+### Indexes 
 
 > `Indexes` in Azure AI Studio are used to organize and retrieve data efficiently. They are particularly useful for search and retrieval tasks, enabling quick access to relevant information within large datasets.
 
@@ -367,7 +367,7 @@ Choose the supported SDK and authentication method for your project and API. Sta
 6. **Save and Apply**: Save your content filter settings and apply them to your model deployments.
 
 
-### Deployments
+### Deployments 
 
 > `Deployments` in Azure AI Studio involve making AI models, workflows, and applications available for use in production environments. This includes hosting models on servers or in the cloud and creating APIs or other interfaces for users to interact with the models.
 

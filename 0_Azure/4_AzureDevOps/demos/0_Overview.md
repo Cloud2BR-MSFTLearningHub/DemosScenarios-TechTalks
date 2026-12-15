@@ -1,4 +1,4 @@
-﻿# Azure DevOps - Overview
+# Azure DevOps - Overview 
 
 Costa Rica
 
@@ -23,7 +23,7 @@ Last updated: 2026-01-29
 - [Manage priorities and gain visibility across teams](https://learn.microsoft.com/en-us/azure/devops/boards/plans/visibility-across-teams?view=azure-devops)
 - [About configuring and customizing Azure Boards](https://learn.microsoft.com/en-us/azure/devops/boards/configure-customize?view=azure-devops&tabs=agile-process)
 - [Azure DevOps Migration overview](https://learn.microsoft.com/en-us/azure/devops/migrate/migration-overview?view=azure-devops)
-
+  
 </details>
 
 <details>
@@ -151,7 +151,7 @@ Last updated: 2026-01-29
 7. **Automate Workflows with Azure Pipelines**: Automate repetitive tasks and ensure consistency across repositories.
     1. Set up Azure Pipelines to automate tasks such as labeling, assigning work items, and updating project boards.
     2. Use workflows to trigger actions based on events (e.g., work item creation, pull request merge).
-8. **Regular Reviews and Updates**: Ensure the board remains up-to-date and accurately reflects the projectâ€™s status.
+8. **Regular Reviews and Updates**: Ensure the board remains up-to-date and accurately reflects the project’s status.
     1. Schedule regular reviews of the project board with the team.
     2. Update the status of work items, close completed tasks, and adjust priorities as needed.
     3. Use the board to facilitate team meetings and discussions.
@@ -180,7 +180,7 @@ Last updated: 2026-01-29
 6. **Automate Workflows with GitHub Actions**: Automate repetitive tasks and ensure consistency across repositories.
     1. Set up GitHub Actions to automate tasks such as labeling, assigning issues, and updating project boards.
     2. Use workflows to trigger actions based on events (e.g., issue creation, pull request merge).
-7. **Regular Reviews and Updates**: Ensure the board remains up-to-date and accurately reflects the projectâ€™s status.
+7. **Regular Reviews and Updates**: Ensure the board remains up-to-date and accurately reflects the project’s status.
     1. Schedule regular reviews of the project board with the team.
     2. Update the status of issues, close completed tasks, and adjust priorities as needed.
     3. Use the board to facilitate team meetings and discussions.

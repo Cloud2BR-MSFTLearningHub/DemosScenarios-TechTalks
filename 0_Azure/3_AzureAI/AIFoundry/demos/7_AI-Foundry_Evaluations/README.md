@@ -1,4 +1,4 @@
-﻿# AI Foundry LLM Evaluations <br/> How it works - Overview
+# AI Foundry LLM Evaluations <br/> How it works - Overview
 
 Costa Rica
 
@@ -13,7 +13,7 @@ Last updated: 2026-01-29
 <summary><b>List of References</b> (Click to expand)</summary>
 
 - [Observability in generative AI](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/observability?view=foundry-classic)
-- [Whatâ€™s New in Azure AI Foundry Finetuning: July 2025](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/what%E2%80%99s-new-in-azure-ai-foundry-finetuning-july-2025/4438850)
+- [What’s New in Azure AI Foundry Finetuning: July 2025](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/what%E2%80%99s-new-in-azure-ai-foundry-finetuning-july-2025/4438850)
 
 </details>
 
@@ -25,7 +25,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+## Overview 
 
 > This walkthrough illustrates historical fine-tuning and evaluation features. Availability, model support, steps, and preview status vary; use the [current Foundry evaluation guidance](https://learn.microsoft.com/en-us/azure/foundry/how-to/evaluate-generative-ai-app) for your project. The example thresholds and results below are illustrative, not production acceptance criteria.
 
@@ -33,17 +33,17 @@ Last updated: 2026-01-29
 
 1. **RFT Observability ("Auto-Evals")**: Offers real-time visibility into Reinforcement Fine-Tuning (RFT) jobs.
     *   **How it works**: Automatically launches a linked evaluation job when an RFT job starts. This job tracks intermediate results (prompts, responses, and grader scores) at each checkpoint.
-    *   **Benefits**:  [Whatâ€™s New in Azure AI Foundry Finetuning: July 2025](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/what%E2%80%99s-new-in-azure-ai-foundry-finetuning-july-2025/4438850)
+    *   **Benefits**:  [What’s New in Azure AI Foundry Finetuning: July 2025](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/what%E2%80%99s-new-in-azure-ai-foundry-finetuning-july-2025/4438850)
         *   Enables live monitoring and debugging.
         *   Reduces wasted compute and budget due to misconfigured graders or reward hacking.
-        *   Accessible via the â€œEvaluationâ€ section on the Fine-tuning page when using RFT.
+        *   Accessible via the “Evaluation” section on the Fine-tuning page when using RFT.
 2. **Quick Evaluations (Quick Evals)**: Rapidly assess model outputs from Stored Completions.
       *   One-click evaluation without setting up a full evaluation job.
       *   Compare outputs across multiple models instantly.
-      *   Ideal for fast iteration and spotting issues quickly.
+      *   Ideal for fast iteration and spotting issues quickly. 
 3. **Python Grader**: Custom evaluation logic using Python code.
       *   Users write Python functions to score model outputs based on structure, content, or tool usage.
-      *   Returns a numeric score (typically 0â€“1).
+      *   Returns a numeric score (typically 0–1).
       *   Can be combined with other graders for holistic evaluation.
 
 
@@ -73,13 +73,13 @@ From [Observability in generative AI](https://learn.microsoft.com/en-us/azure/ai
 
 ## How it works?
 
-> Hereâ€™s a handy reference with all the details about the parameters for textual similarity: [Textual similarity evaluators](https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/textual-similarity-evaluators?view=foundry-classic). The approach is to experiment with different scenarios to identify the one with best results for the intended use case.
+> Here’s a handy reference with all the details about the parameters for textual similarity: [Textual similarity evaluators](https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/textual-similarity-evaluators?view=foundry-classic). The approach is to experiment with different scenarios to identify the one with best results for the intended use case.
 
-E.g:
+E.g: 
 
 <img width="1581" height="828" alt="image" src="https://github.com/user-attachments/assets/2fa49964-fe97-40ed-ad2e-31ad4b7ba275" />
 
-> System Prompt used:
+> System Prompt used: 
 
 ~~~text
 You are a search-query string checker. For each user query, output exactly one label from this list: misspelling, brand name, heritage month, holiday, industry, customer service information, product use, event.
@@ -89,7 +89,7 @@ heritage month: terms tied to cultural observances (e.g., Pride Month).
 holiday: religious or cultural holidays.
 industry: sectors of business or commerce (e.g., plumbing, technology).
 customer service information: phrases seeking store policies, coupons, hours, contacts, or similar help.
-product use: phrases describing what an item is for (e.g., â€œguitar pickâ€).
+product use: phrases describing what an item is for (e.g., “guitar pick”).
 event: occasions or gatherings such as weddings or concerts.
 If none apply, choose the closest match. Do not provide explanations, return only the label.
 ~~~
@@ -103,8 +103,8 @@ If none apply, choose the closest match. Do not provide explanations, return onl
 <img width="1587" height="837" alt="image" src="https://github.com/user-attachments/assets/ba86935a-b4a8-459f-bd91-c7170b39ebb4" />
 
 > Example of values used:
-> - F1 = 0.8
-> - Precision = 0.85
+> - F1 = 0.8 
+> - Precision = 0.85 
 > - Recall = 0.85
 
 <img width="1583" height="826" alt="image" src="https://github.com/user-attachments/assets/d649259c-23d9-4452-a719-5431724f757c" />
@@ -117,7 +117,7 @@ If none apply, choose the closest match. Do not provide explanations, return onl
 
 <img width="1561" height="831" alt="image" src="https://github.com/user-attachments/assets/b4bae8d7-9010-4b3b-8326-f8b81746111b" />
 
-> E.g Achieved a pass rate of 11/12 responses. Similar to ML, LLMs overall performance depends on both the model architecture and the configuration parameters selected:
+> E.g Achieved a pass rate of 11/12 responses. Similar to ML, LLMs overall performance depends on both the model architecture and the configuration parameters selected: 
 
 <img width="1030" height="827" alt="image" src="https://github.com/user-attachments/assets/6d4060f8-d330-41da-b66f-5474432febbb" />
 

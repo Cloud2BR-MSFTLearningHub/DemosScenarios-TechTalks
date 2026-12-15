@@ -1,4 +1,4 @@
-﻿# Fabric Overview
+# Fabric Overview 
 
 Costa Rica
 
@@ -22,7 +22,7 @@ Last updated: 2026-01-29
 - [What is data warehousing in Microsoft Fabric?](https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehousing)
 - [Query the SQL analytics endpoint or Warehouse in Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/data-warehouse/query-warehouse)
 - [What is the SQL analytics endpoint for a lakehouse?](https://learn.microsoft.com/en-us/fabric/data-engineering/lakehouse-sql-analytics-endpoint)
-
+  
 </details>
 
 <details>
@@ -48,7 +48,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+## Overview 
 
 - [Free Trial Capacity](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/2_AzureAnalytics/0_Fabric/demos/7_FreeTrialCapacity.md)
 - [Fabric capabilities based on SKU size](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/2_AzureAnalytics/0_Fabric/demos/9_Fabric_bySKU)
@@ -58,7 +58,7 @@ Last updated: 2026-01-29
 - [Fabric Tenant Migration - Overview](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/2_AzureAnalytics/0_Fabric/demos/24_FabricTenantMigration.md)
 - [Fabric Princing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/?msockid=38ec3806873362243e122ce086486339)
 - [Azure Support Plans - Overview](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/7_AzureSupport/README.md)
-
+  
 ### Key Components
 
 - **Data Engineering, Data Factory, Data Science, Real-Time Analytics, Data Warehouse, and Databases**: These are the key services offered by Microsoft Fabric.
@@ -113,8 +113,8 @@ Last updated: 2026-01-29
 > `Lakehouse `is a `specific type of data architecture within Microsoft Fabric `that combines the features of data lakes and data warehouses. `It allows for the storage and processing of both structured and unstructured data`, providing the flexibility of a data lake with the performance and management features of a data warehouse. <br/> <br/>
 > `Data Warehouse` is a centralized repository for `storing large volumes of structured data`. It is optimized for querying and analysis, providing high-performance SQL-based analytics.
 
-| Lakehouse | Data Warehouse |
-| --- | --- |
+| Lakehouse | Data Warehouse | 
+| --- | --- | 
 | <img width="550" alt="image" src="https://github.com/user-attachments/assets/4753bff5-524f-4f94-a6cd-7a1594bc9042"> | <img width="550" alt="image" src="https://github.com/user-attachments/assets/2be585bd-fab6-4fdd-8d99-3ad8521158c4"> |
 
 | **Aspect**               | **OneLake**                                                                 | **Lakehouse**                                                                 | **Data Warehouse**                                                         |
@@ -141,14 +141,14 @@ Last updated: 2026-01-29
 graph TD
     subgraph Parquet Format
         A[Parquet Format] -->|Storage| B[Columnar Storage]
-        A -->|Schema Enforcement| I[âŒ]
+        A -->|Schema Enforcement| I[❌]
         A -->|Compression| D[Efficient Compression]
         A -->|Read/Write| E[Fast Read/Write]
-        A -->|Immutability| F[âœ”ï¸]
-        A -->|ACID Transactions| G[âŒ]
-        A -->|Data Versioning| H[âŒ]
-        A -->|Efficient Updates| J[âŒ]
-        A -->|Query Optimization| K[âœ”ï¸]
+        A -->|Immutability| F[✔️]
+        A -->|ACID Transactions| G[❌]
+        A -->|Data Versioning| H[❌]
+        A -->|Efficient Updates| J[❌]
+        A -->|Query Optimization| K[✔️]
     end
 ```
 
@@ -162,43 +162,43 @@ graph TD
 graph TD
     subgraph Delta Format
         L[Delta Format] -->|Storage| B[Columnar Storage]
-        L -->|Schema Enforcement| C[âœ”ï¸]
+        L -->|Schema Enforcement| C[✔️]
         L -->|Compression| D[Efficient Compression]
         L -->|Read/Write| E[Fast Read/Write]
-        L -->|Immutability| Q[âŒ]
+        L -->|Immutability| Q[❌]
         L -->|ACID| N[ACID Transactions]
         L -->|Data Versioning| O[Time Travel]
         L -->|Data Management| P[Data Lineage]
-        L -->|Efficient Updates| U[âœ”ï¸]
-        L -->|Query Optimization| V[âœ”ï¸]
+        L -->|Efficient Updates| U[✔️]
+        L -->|Query Optimization| V[✔️]
     end
 ```
 
 | Feature                | Parquet                                      | Delta                                      | Available in Parquet? | Available in Delta? |
 |------------------------|----------------------------------------------|--------------------------------------------|-----------------------|---------------------|
-| **Storage Type**       | Columnar storage format, ideal for analytical queries. | Columnar storage format built on Parquet, optimized for data lakes. | âœ”ï¸                    | âœ”ï¸                  |
-| **Schema Information** | Schema included in metadata, simplifying data processing. | Schema included in metadata, ensuring consistency. | âœ”ï¸                    | âœ”ï¸                  |
-| **Compression**        | Supports various compression algorithms (e.g., Snappy, Gzip) for efficient storage. | High compression, leveraging Parquet's capabilities. | âœ”ï¸                    | âœ”ï¸                  |
-| **Row Groups**         | Data organized into row groups with min/max statistics for efficient querying. | Similar row group structure with min/max statistics, enhancing performance. | âœ”ï¸                    | âœ”ï¸                  |
-| **Immutability**       | Immutable files, ensuring data integrity but limiting updates. | Supports updates and deletes, providing flexibility for data modifications. | âœ”ï¸                    |  âŒ                    |
-| **ACID (Atomicity, Consistency, Isolation, Durability) Transactions**  | Not supported, making it less suitable for complex data operations. | Supports ACID transactions, ensuring reliable and consistent data operations. | âŒ                    | âœ”ï¸                  |
-| **Data Versioning**    | Not available, limiting the ability to track changes over time. | Provides data versioning, allowing for auditing and rollback scenarios. | âŒ                    | âœ”ï¸                  |
-| **Schema Enforcement** | No built-in schema enforcement, requiring external validation. | Enforces schema consistency, maintaining data quality. | âŒ                    | âœ”ï¸                  |
-| **Efficient Updates**  | Does not support efficient updates, making it less suitable for frequently changing data. | Allows for efficient updates and deletes, ideal for dynamic datasets. | âŒ                    | âœ”ï¸                  |
-| **Query Optimization** | Basic query optimization, relying on columnar storage benefits. | Advanced query optimization with features like data skipping and [Z-order](#z-order-and-v-order) indexing. | âœ”ï¸                    | âœ”ï¸                  |
-| **Use Case**           | Ideal for data warehousing, batch processing, and scenarios where data is primarily read and not frequently updated. | Best suited for data lakes, real-time analytics, and environments requiring strict data integrity and frequent updates. | âœ”ï¸                    | âœ”ï¸                  |
-| **Additional Context** | Parquet is excellent for read-heavy workloads and large-scale data analytics. It's widely supported and highly efficient for scenarios where data doesn't change frequently. | Delta builds on Parquet by adding features like ACID transactions, data versioning, and efficient updates/deletes. It's designed for environments where data integrity, frequent updates, and complex data operations are crucial. | âœ”ï¸                    | âœ”ï¸                  |
+| **Storage Type**       | Columnar storage format, ideal for analytical queries. | Columnar storage format built on Parquet, optimized for data lakes. | ✔️                    | ✔️                  |
+| **Schema Information** | Schema included in metadata, simplifying data processing. | Schema included in metadata, ensuring consistency. | ✔️                    | ✔️                  |
+| **Compression**        | Supports various compression algorithms (e.g., Snappy, Gzip) for efficient storage. | High compression, leveraging Parquet's capabilities. | ✔️                    | ✔️                  |
+| **Row Groups**         | Data organized into row groups with min/max statistics for efficient querying. | Similar row group structure with min/max statistics, enhancing performance. | ✔️                    | ✔️                  |
+| **Immutability**       | Immutable files, ensuring data integrity but limiting updates. | Supports updates and deletes, providing flexibility for data modifications. | ✔️                    |  ❌                    |
+| **ACID (Atomicity, Consistency, Isolation, Durability) Transactions**  | Not supported, making it less suitable for complex data operations. | Supports ACID transactions, ensuring reliable and consistent data operations. | ❌                    | ✔️                  |
+| **Data Versioning**    | Not available, limiting the ability to track changes over time. | Provides data versioning, allowing for auditing and rollback scenarios. | ❌                    | ✔️                  |
+| **Schema Enforcement** | No built-in schema enforcement, requiring external validation. | Enforces schema consistency, maintaining data quality. | ❌                    | ✔️                  |
+| **Efficient Updates**  | Does not support efficient updates, making it less suitable for frequently changing data. | Allows for efficient updates and deletes, ideal for dynamic datasets. | ❌                    | ✔️                  |
+| **Query Optimization** | Basic query optimization, relying on columnar storage benefits. | Advanced query optimization with features like data skipping and [Z-order](#z-order-and-v-order) indexing. | ✔️                    | ✔️                  |
+| **Use Case**           | Ideal for data warehousing, batch processing, and scenarios where data is primarily read and not frequently updated. | Best suited for data lakes, real-time analytics, and environments requiring strict data integrity and frequent updates. | ✔️                    | ✔️                  |
+| **Additional Context** | Parquet is excellent for read-heavy workloads and large-scale data analytics. It's widely supported and highly efficient for scenarios where data doesn't change frequently. | Delta builds on Parquet by adding features like ACID transactions, data versioning, and efficient updates/deletes. It's designed for environments where data integrity, frequent updates, and complex data operations are crucial. | ✔️                    | ✔️                  |
 
 ## Z-Order and V-Order
 
-
+  
 | **Aspect**               | **Z-Order**                                                                 | **V-Order**                                                                 |
 |--------------------------|------------------------------------------------------------------------------|----------------------------------------------------------------------------|
 | **Purpose**              | Improves query performance by co-locating related information in the same set of files. | Enhances read performance by organizing data in a way that leverages Microsoft Verti-Scan technology. |
 | **Key Features**         | - Data Co-Location: Organizes data based on one or more columns, storing rows with similar values together. <br/> - Query Efficiency: Reduces the amount of data read during queries, improving performance. <br/> - Compatibility: Works with Delta Lake to enhance data-skipping algorithms. | - Special Sorting: Applies special sorting techniques to Parquet files. <br/> - Row Group Distribution: Optimizes row group distribution for better read performance. <br/> - Dictionary Encoding and Compression: Uses efficient dictionary encoding and compression. <br/> - Performance Boost: Provides fast reads under various compute engines. <br/> - Cost Efficiency: Reduces network, disk, and CPU resources during reads. |
 | **Timing**               | Applied during read time (or table optimization).                            | Applied during write time.                                                 |
 | **Use Cases**            | - When you need to improve query performance by reducing the amount of data read. <br/> - For queries that frequently filter on specific columns. | - When you need to enhance read performance and reduce storage costs. <br/> - For scenarios requiring efficient data access across various compute engines. |
-| **Compatibility**        | Requires specific tools like Delta Lake.                                     | Universally compatible with all Parquet engines.
+| **Compatibility**        | Requires specific tools like Delta Lake.                                     | Universally compatible with all Parquet engines. 
 
 
 ## Dataflow Gen2 & Data Pipelines
@@ -298,7 +298,7 @@ Click [here](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalk
    - Follow the prompts to set up your lakehouse.
 
         <img width="200" alt="image" src="https://github.com/user-attachments/assets/0a807bd9-7e40-4f6d-8d2c-d4a29ed4f4c4">
-
+        
         | **Aspect**               | **Lakehouse in Microsoft Fabric**                                      | **Lakehouse with Schema in Microsoft Fabric**                          |
         |--------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|
         | **Purpose**              | Centralized storage for structured and unstructured data.              | Enhanced organization and management of tables using schemas.          |
@@ -309,8 +309,8 @@ Click [here](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalk
         | **SQL Analytics Endpoint** | Supports querying tables directly.                                    | Supports querying tables within schemas, using namespace notation.     |
         | **Schema Management**    | Not applicable.                                                        | Allows creation, modification, and management of schemas.              |
         | **Use Cases**            | Suitable for general data storage and analytics.                       | Ideal for scenarios requiring organized data structures and advanced access control. |
-
-        | Lakehouse simple | Lakehouse with schema |
+  
+        | Lakehouse simple | Lakehouse with schema | 
         | --- | ---- |
         | <img width="550" alt="image" src="https://github.com/user-attachments/assets/63e2919d-99cb-4f30-9e78-a875564a2928"> | <img width="550" alt="image" src="https://github.com/user-attachments/assets/4e2eb1ed-9f43-4ce2-9521-105fe4c1e6f6"> |
 
@@ -319,11 +319,11 @@ Click [here](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalk
 
       1. Go to the  workspace.
       2. **Select the Lakehouse/Data Warehouse** you want to query.
-      3. **Click on the "New SQL query" button** in the ribbon at the top of the pageÃ‘ This will open the SQL query editor where you can write and execute your T-SQL queries. The editor supports features like IntelliSense, code completion, and syntax highlighting to help you write queries efficiently.
+      3. **Click on the "New SQL query" button** in the ribbon at the top of the pageÑ This will open the SQL query editor where you can write and execute your T-SQL queries. The editor supports features like IntelliSense, code completion, and syntax highlighting to help you write queries efficiently.
 
          | Lakehouse - SQL Analytics Endpoint | Data Warehouse - SQL Analytics Endpoint |
          | --- | --- |
-         | <img width="550" alt="image" src="https://github.com/user-attachments/assets/51d6cef9-3813-4e4c-9826-c53201103ec4"> | <img width="550" alt="image" src="https://github.com/user-attachments/assets/f478e4c4-9ba1-4fdd-b7e9-ed4ca115642d"> |
+         | <img width="550" alt="image" src="https://github.com/user-attachments/assets/51d6cef9-3813-4e4c-9826-c53201103ec4"> | <img width="550" alt="image" src="https://github.com/user-attachments/assets/f478e4c4-9ba1-4fdd-b7e9-ed4ca115642d"> | 
 
    - Write a simple query, for example:
      ```sql
@@ -334,15 +334,15 @@ Click [here](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalk
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/f2653ec8-5c5f-4006-8439-8a445ae119ad">
 
     - You can use `Explain query` to add comments to your query:
-
+  
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/9ca5bf6d-8605-424c-9192-bf4cfe06a287">
-
+  
 
 3. **Connect Using External Tools**:
   -  **Access the SQL Analytics Endpoint**:  Copy the SQL analytics endpoint connection string (T-SQL connection string) from the Lakehouse explorer.
      - In the workspace view, select the lakehouse.
      - In the Lakehouse explorer, go to **SQL analytics endpoint**.
-
+  
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/3c071cef-06fd-4660-8de8-f65d05579722">
 
    - **SQL Server Management Studio (SSMS)** or **Azure Data Studio**:
@@ -353,7 +353,7 @@ Click [here](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalk
 
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/c5df46d5-5ff4-42ab-9405-7f986f3e0859">
 
-## Fabric AI Skill
+## Fabric AI Skill 
 
 > Fabric AI Skills let you `build custom chat platforms for asking and answering questions using advanced AI`. By setting up these skills, we can ask questions and get reliable answers based on data. We need to give clear instructions and examples so the AI can work well for our company's specific needs and data.
 

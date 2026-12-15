@@ -1,4 +1,4 @@
-﻿#  Azure OpenAI Model Retirement Dates
+#  Azure OpenAI Model Retirement Dates
 
 Costa Rica
 
@@ -9,7 +9,7 @@ Last updated: 2026-01-29
 
 ----------
 
->  Microsoft is always improving its AI models, regularly introducing newer and more capable versions. This continuous improvement leads to the deprecation and eventual retirement of older models.
+>  Microsoft is always improving its AI models, regularly introducing newer and more capable versions. This continuous improvement leads to the deprecation and eventual retirement of older models. 
 
 
 <details>
@@ -21,7 +21,7 @@ Last updated: 2026-01-29
 - [Available models + Features + limits](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models?tabs=global-standard%2Cstandard-chat-completions#gpt-4-and-gpt-4-turbo-models) - Tables
 - [How model versions work](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/model-versions#how-model-versions-work)
 - [Deprecated models](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/legacy-models) - legacy models
-
+    
 </details>
 
 ## Model Deprecation and Retirement

@@ -1,8 +1,8 @@
-﻿# Azure MySQL: <br/> Backup (BU) & Disaster Recovery (DR) - Overview
+# Azure MySQL: <br/> Backup (BU) & Disaster Recovery (DR) - Overview
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-12-06
@@ -20,7 +20,7 @@ Last updated: 2026-12-06
 
 </details>
 
-## Content
+## Content 
 
 - [Overview](#overview)
 - [Backup BU for MySQL on Azure](#backup-bu-for-mysql-on-azure)
@@ -100,7 +100,7 @@ https://github.com/user-attachments/assets/1c6efd8a-987a-46ac-a81d-6d4ae74b07fd
 > This feature allows you to restore your database to any point within the retention period, providing flexibility in case of accidental data loss or corruption.
 
 > [!NOTE]
-> When you initiate a PITR, you specify the exact point in time to which you want to restore the database. <br/>
+> When you initiate a PITR, you specify the exact point in time to which you want to restore the database. <br/> 
 > - The restore process uses the daily snapshots and transaction log backups to reconstruct the database state at the specified point in time.
 > - The restore operation `creates a new MySQL Flexible Server instance with the restored data`. You need to provide a new server name for the restored instance during the restore process
 
@@ -188,7 +188,7 @@ configuration. Review [current pricing](https://azure.microsoft.com/en-us/pricin
 and the HA documentation for your region.
 
 | Zone-redundant HA architecture | Same-zone HA architecture |
-| ---- | ---- |
+| ---- | ---- | 
 | ![image](https://github.com/user-attachments/assets/9ae8fa67-be98-4b27-a835-288eae4096f4) | ![image](https://github.com/user-attachments/assets/f037651c-b29a-4fad-942a-ecf95f8ec3d5) |
 
 [From Microsoft Official documentation](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-high-availability)

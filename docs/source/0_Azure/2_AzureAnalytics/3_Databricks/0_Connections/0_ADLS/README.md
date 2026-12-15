@@ -1,4 +1,4 @@
-﻿# Connecting to Azure Data Lake Storage
+# Connecting to Azure Data Lake Storage 
 
 Costa Rica
 

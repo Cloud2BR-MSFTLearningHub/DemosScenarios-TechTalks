@@ -1,4 +1,4 @@
-﻿# Azure Purview - Overview
+# Azure Purview - Overview 
 > **Data governance transition:** Microsoft is retiring Purview Unified Catalog and classic Purview data governance capabilities. New Purview data governance accounts can no longer be created; existing capabilities remain in maintenance mode through November 12, 2027. Microsoft is consolidating data governance in Fabric. Evaluate your requirements and [Microsoft's transition guidance](https://aka.ms/DG-Deprecation); do not assume feature-for-feature equivalence. This notice does **not** retire Microsoft Purview data security or compliance capabilities.
 
 
@@ -28,7 +28,7 @@ Last updated: 2026-01-29
 - [Disaster recovery for Microsoft Purview](https://learn.microsoft.com/en-us/purview/disaster-recovery)
 - [Query SQL Database with query editor in the Azure portal](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-portal?view=azuresql)
 
-</details>
+</details> 
 
 
 ## Content
@@ -46,7 +46,7 @@ Last updated: 2026-01-29
 - [How to remove data from Azure Purview](#how-to-remove-data-from-azure-purview)
 - [Restoring deleted information in Azure Purview](#restoring-deleted-information-in-azure-purview)
 
-## Overview
+## Overview 
 
 > Microsoft Purview is a comprehensive set of solutions designed to help organizations govern, protect, and manage their data across their entire data estate.
 
@@ -83,7 +83,7 @@ Last updated: 2026-01-29
 | **Risk and Compliance**| - Audit <br/> - Communication Compliance <br/> - Compliance Manager <br/> - eDiscovery | - Supports forensic investigations and meets regulatory requirements.<br/>- Detects sensitive or inappropriate content in communication channels.<br/>- Translates regulatory requirements into specific improvement actions.<br/>- Manages data for internal or legal investigations. |
 
 
-## Azure Cloud Services related with Microsoft Purview
+## Azure Cloud Services related with Microsoft Purview 
 
 > These services work together with Microsoft Purview to `provide comprehensive data governance, protection, and management across your entire data estate`.
 
@@ -100,7 +100,7 @@ Last updated: 2026-01-29
 | **Azure HDInsight**          | Integrates with Purview for big data analytics and governance.                  |
 | **Azure Databricks**         | Connects with Purview for advanced analytics and data governance.               |
 
-## Demo Ideas
+## Demo Ideas 
 
 | **Context**          | **Demo**                        | **Objective**                                      | **Setup**                                      | **Demo Steps**                                                                                                                                                                                                                     | **Outcome**                                                                                       |
 |----------------------|---------------------------------|---------------------------------------------------|------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
@@ -156,7 +156,7 @@ Last updated: 2026-01-29
    - Ensure you have the necessary permissions to delete assets or data sources.
    - Be aware that deleting assets will also remove any associated metadata and lineage information.
 
-## Restoring deleted information in Azure Purview
+## Restoring deleted information in Azure Purview 
 
 | **Scenario**                | **Description**               |
 |-----------------------------|-------------------------  |

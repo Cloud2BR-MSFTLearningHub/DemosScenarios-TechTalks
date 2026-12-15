@@ -1,4 +1,4 @@
-﻿# Fabric known issues - Overview
+# Fabric known issues - Overview 
 
 Costa Rica
 

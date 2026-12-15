@@ -1,4 +1,4 @@
-﻿# How to build Custom Copilots with Copilot Studio - Overview
+# How to build Custom Copilots with Copilot Studio - Overview
 
 Costa Rica
 
@@ -45,9 +45,9 @@ Last updated: 2026-01-29
 > [!IMPORTANT]
 > Review [Copilot Studio security and governance](https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance) and the applicable product terms before connecting data or publishing an agent. Data handling and access depend on the selected channels, connectors, authentication, and provider settings.
 
-## Overview
+## Overview 
 
-> Copilot Studio on the Microsoft Power Platform introduces a user-friendly way to build and customize AI copilots using low-code/no-code tools, making AI solution development accessible for everyone. It simplifies task automation, enhances customer interactions, and improves workflow efficiency.
+> Copilot Studio on the Microsoft Power Platform introduces a user-friendly way to build and customize AI copilots using low-code/no-code tools, making AI solution development accessible for everyone. It simplifies task automation, enhances customer interactions, and improves workflow efficiency. 
 
 | Feature                        | Description                                                                 | Example Use Case                                                                 |
 |--------------------------------|-----------------------------------------------------------------------------|---------------------------------------------------------------------------------|
@@ -110,7 +110,7 @@ Last updated: 2026-01-29
 4. **Configure Actions**: Define the actions that your copilot will take within the integrated environment.
 5. **Test and Implement**: Test the integrations to ensure they work seamlessly, then implement them.
 
-## Demo
+## Demo 
 
 ### Configure your your environment and Create a Copilot
 
@@ -135,7 +135,7 @@ Last updated: 2026-01-29
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/3de35622-6af0-4dc8-b383-2c39e347bee7">
 
   > You will see a screen like this while you wait to Copilot to create your bot:
-
+  
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/028904ba-88c5-418b-9203-bc879b640b97">
 
   > You can see it by the `Copilots` section:
@@ -240,7 +240,7 @@ Last updated: 2026-01-29
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/4d79dba2-4a12-4edb-971f-ef613fb2e3d1">
 
 - Add some description around the topics:
-
+    
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/3eec2fde-9857-47d3-b402-2d4aff37dfa0">
 
   ```text
@@ -266,7 +266,7 @@ Last updated: 2026-01-29
 - Add Power Automate cloud flow:
 
   > Click on `+`, `Call an action `, and `Create a flow`:
-
+  
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/bbc59a26-de56-4b45-b770-cf95696a9e3b">
 
   > An Power Automate window will open:
@@ -274,9 +274,9 @@ Last updated: 2026-01-29
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/4c8c6107-9d3b-4702-a4a6-d7cb282135cd">
 
   > Click on `When Copilot Studio calls a flow`, to `Add an input`:
-
+  
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/2e5b7c11-9b83-48d2-a2b7-f17734d08b22">
-
+  
   > For this example, click on `Text` and add `ReceiptNumber`:
 
     <img width="379" alt="image" src="https://github.com/user-attachments/assets/72504c97-8a86-4472-9f2a-8aed95b9379a">
@@ -286,7 +286,7 @@ Last updated: 2026-01-29
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/0d0f5639-ecae-409e-b02b-4c53ad8b118d">
 
   > `Add an action`:
-
+  
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/1d679711-2fef-484b-be42-2207b0d74f40">
 
   > Search for `Azure AI Search`, in this example we'll indexing a document:
@@ -296,7 +296,7 @@ Last updated: 2026-01-29
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/af6b08b7-c248-490f-a77e-6d834ae7209a">
 
   > Fill the information and click on `Create new`:
-
+    
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/15c129a3-538c-492d-a31e-d9c72559931c">
 
   > Add the `Parameters`:
@@ -329,7 +329,7 @@ Last updated: 2026-01-29
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/655cd3e7-753c-4894-b2d3-e66a843aaa76">
 
   > You'll see `action` created, click on `Enter or select a value`, select the `variable` created:
-
+    
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/b52028a9-6be5-477e-8722-554dd579d76d">
 
 

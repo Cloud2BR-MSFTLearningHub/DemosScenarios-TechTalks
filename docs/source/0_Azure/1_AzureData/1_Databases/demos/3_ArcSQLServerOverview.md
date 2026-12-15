@@ -1,15 +1,15 @@
-﻿# Arc SQL Server - Overview
+# Arc SQL Server - Overview 
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
 
 ----------
 
-## Wiki
+## Wiki 
 
 <details>
 <summary><b>Table of Wiki </b> (Click to expand)</summary>
@@ -28,7 +28,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+## Overview 
 
 > Once Azure Arc is connected, you can manage your SQL Server instances from the Azure portal, allowing you to view detailed inventory, run cross-SQL Server queries, and optimize configurations based on best practices
 
@@ -58,7 +58,7 @@ Last updated: 2026-01-29
 | **Azure VMware Solution** | SQL Server instances running on Azure VMware Solution can also be managed through Azure Arc. This provides a consistent management experience for SQL Servers running in a VMware environment. |
 | **Azure Stack HCI**     | SQL Server instances running on Azure Stack HCI (Hyper-Converged Infrastructure) can be connected to Azure Arc. This enables hybrid cloud scenarios where you can manage on-premises resources alongside Azure resources. |
 
-## Benefits
+## Benefits 
 
 | **Benefit**                     | **Description**                                                                                                                                       |
 |---------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|

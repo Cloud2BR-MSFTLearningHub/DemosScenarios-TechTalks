@@ -1,8 +1,8 @@
-﻿# Azure Synapse: Upgrading Apache Spark Pool Version - Overview
+# Azure Synapse: Upgrading Apache Spark Pool Version - Overview
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -33,7 +33,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+## Overview 
 
 > `What is a Spark Pool?`: A Spark Pool in Azure Synapse is a collection of resources that allows you to run Apache Spark jobs. Apache Spark is an open-source, distributed computing system used for big data processing and analytics. <br/>
 > `Why Upgrade?`:  Upgrading the Spark version in your Spark Pool ensures you benefit from the latest features, performance improvements, and security patches. It helps maintain compatibility with new libraries and tools, and can improve the efficiency and reliability of your data processing tasks. <br/> <br/>
@@ -69,10 +69,10 @@ Last updated: 2026-01-29
    - In the subscription blade, select `Resource providers`.
    - In the search bar, type `Synapse` and select the `Microsoft.Synapse` resource provider.
    - Click on the `Register` button to register the resource provider with your subscription.
-
+  
        | Before Register | After Register |
-       | --- | --- |
-       | <img width="550" alt="image" src="https://github.com/user-attachments/assets/558e1828-e940-4c39-912a-d554fa4e574f"> | <img width="550" alt="image" src="https://github.com/user-attachments/assets/6a61ffb0-097b-4806-9129-a19ace1297e4"> |
+       | --- | --- | 
+       | <img width="550" alt="image" src="https://github.com/user-attachments/assets/558e1828-e940-4c39-912a-d554fa4e574f"> | <img width="550" alt="image" src="https://github.com/user-attachments/assets/6a61ffb0-097b-4806-9129-a19ace1297e4"> | 
 
 ### Create an Azure Synapse Workspace
 
@@ -131,13 +131,13 @@ Last updated: 2026-01-29
       Update-AzSynapseSparkPool -ResourceGroupName <ResourceGroupName> -WorkspaceName <WorkspaceName> -Name <SparkPoolName> -SparkVersion <version_number>
       ```
 
-      For example:
-
+      For example: 
+      
       > Update-AzSynapseSparkPool -ResourceGroupName RGAzureSynapseApacheSparkPool -WorkspaceName brownsynapsetestsparkpool -Name MySparkPool -SparkVersion 3.4
 
      | Before the upgrade | After the upgrade |
-     | --- | --- |
-     | <img width="550" alt="image" src="https://github.com/user-attachments/assets/557f224e-89c4-4c69-8599-965b86062aeb"> | <img width="550" alt="image" src="https://github.com/user-attachments/assets/3bd9d942-a289-46d7-b1d4-6b81da906d61"> |
+     | --- | --- | 
+     | <img width="550" alt="image" src="https://github.com/user-attachments/assets/557f224e-89c4-4c69-8599-965b86062aeb"> | <img width="550" alt="image" src="https://github.com/user-attachments/assets/3bd9d942-a289-46d7-b1d4-6b81da906d61"> | 
 
 ## Upgrade - Azure CLI
 

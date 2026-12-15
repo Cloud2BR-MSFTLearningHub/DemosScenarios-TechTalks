@@ -1,4 +1,4 @@
-﻿# Fabric: Overview of Configuration Settings
+# Fabric: Overview of Configuration Settings
 
 Costa Rica
 
@@ -9,7 +9,7 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki
+## Wiki 
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>
@@ -18,7 +18,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Fabric Admin Portal
+## Fabric Admin Portal 
 
 1. [Tenant settings (New)](#tenant-settings)
 2. Usage metrics
@@ -40,13 +40,13 @@ Last updated: 2026-01-29
 17. Featured content
 18. Help + support
 
-## Tenant settings
+## Tenant settings 
 
-### Microsoft Fabric
+### Microsoft Fabric 
 
 | **Configuration Setting** | **Description and Context** |
 |---------------------------|-----------------------------|
-| **Users can create Fabric items** | Turn on this setting to allow users to use production-ready features to create Fabric items, such as reports, dashboards, and datasets. Turning off this setting doesn't impact usersâ€™ ability to create Power BI items. This setting can be managed at both the tenant and the capacity levels. <br/> **Technical Context**: Fabric items are integral to the Microsoft Fabric ecosystem, enabling comprehensive data insights and business intelligence. |
+| **Users can create Fabric items** | Turn on this setting to allow users to use production-ready features to create Fabric items, such as reports, dashboards, and datasets. Turning off this setting doesn't impact users’ ability to create Power BI items. This setting can be managed at both the tenant and the capacity levels. <br/> **Technical Context**: Fabric items are integral to the Microsoft Fabric ecosystem, enabling comprehensive data insights and business intelligence. |
 | **Users can create and use ADLS Mount items (preview)** | Turn on this setting to allow users to create and utilize Azure Data Lake Storage (ADLS) mount points to connect and manage large-scale data storage. Users can also connect and test existing ADF pipelines in Microsoft Fabric. This setting can be managed at both the tenant and capacity levels. <br/> **Technical Context**: ADLS mount points facilitate seamless integration with Azure's scalable storage solutions, supporting big data analytics and machine learning workflows. |
 | **Users can create Healthcare Cohort items (preview)** | Turn on this setting to allow users to explore and create healthcare cohorts using natural language from the multi-modal healthcare data estate provided by the Healthcare solutions item. The data may contain Protected Health Information (PHI). Collaborators with workspace access can view, build on, and modify the healthcare cohort items within that workspace. This setting can be managed at both the tenant and capacity levels. <br/> **Technical Context**: Healthcare cohorts enable advanced analytics on patient groups, leveraging natural language processing (NLP) to interact with complex healthcare data. |
 | **Retail dataflows (in preview)** | Turn on this setting to allow users to create dataflows specifically for retail data, automating data transformation and preparation processes. This setting helps manage and analyze retail data and can be managed at both the tenant and capacity levels. <br/> **Technical Context**: Retail dataflows streamline the ETL (Extract, Transform, Load) process for retail data, ensuring data consistency and accuracy across various retail operations. |
@@ -96,7 +96,7 @@ Last updated: 2026-01-29
 | **AppSource Custom Visuals SSO** | This feature enables single sign-on (SSO) capabilities for AppSource custom visuals. When enabled, users can authenticate once and access multiple applications without needing separate logins for each one. <br/> **Technical Context**: Enabling SSO for custom visuals enhances user convenience and security by reducing the number of login credentials users need to manage. It also helps ensure that access to visuals is consistent with the organization's authentication policies. |
 | **Allow access to the browser's local storage** | This feature allows certain custom visuals to store information on the user's browser's local storage. <br/> **Technical Context**: Allowing access to the browser's local storage can improve the performance and functionality of custom visuals by enabling them to store and retrieve data locally. However, it also raises security and privacy concerns, as sensitive data could be stored on the user's device. Organizations should evaluate the risks and benefits before enabling this feature. |
 
-### Copilot and Azure OpenAI Serviceâ€‹
+### Copilot and Azure OpenAI Service​
 
 | **Setting** | **Description and Context** |
 |-------------|------------------------------|

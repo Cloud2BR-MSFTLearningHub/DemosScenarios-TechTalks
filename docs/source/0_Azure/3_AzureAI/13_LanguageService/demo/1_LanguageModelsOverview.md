@@ -1,8 +1,8 @@
-﻿# Language Models Overview
+# Language Models Overview
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -11,14 +11,14 @@ Last updated: 2026-01-29
 
 > Language models are essential tools in natural language processing (NLP). They help in understanding, generating, and manipulating human language.
 
-## Wiki
+## Wiki 
 
 - [A Comprehensive Overview of Large Language Models](https://arxiv.org/abs/2307.06435)
 - [Transformers and Large Language Models](https://web.stanford.edu/~jurafsky/slpdraft/10.pdf)
 - [Introduction to Language Models](https://link.springer.com/content/pdf/10.1007/978-1-4842-8844-3_1.pdf)
 - [Formal Models of Language](https://www.cl.cam.ac.uk/teaching/1718/ForModLang/slides/lecture1.pdf)
-
-## Types
+  
+## Types 
 
 | **Type of Language Model** | **Description**                                                                 | **Examples**                          | **Use Cases**                                      |
 |----------------------------|---------------------------------------------------------------------------------|---------------------------------------|----------------------------------------------------|
@@ -39,7 +39,7 @@ Last updated: 2026-01-29
 > Key Features of LLMs:
 - **Scale**: LLMs have billions of parameters, enabling them to capture complex language patterns. <br/>
 - **Versatility**: They can perform a wide range of tasks, including text generation, translation, summarization, and more. <br/>
-- **Contextual Understanding**: LLMs can understand and generate text that is contextually relevant and coherent.
+- **Contextual Understanding**: LLMs can understand and generate text that is contextually relevant and coherent. 
 
 ## Small Language Models (SLM)
 
@@ -50,7 +50,7 @@ Last updated: 2026-01-29
 2. **Performance**: Despite their smaller size, SLMs can achieve performance comparable to larger models on various benchmarks. For example, Microsoft's Phi-2 model, with only 2.7 billion parameters, matches or outperforms models up to 25 times larger on certain tasks.
 3. **Applications**: SLMs are used in applications where efficiency and speed are crucial, such as real-time language translation, voice assistants, and on-device text processing.
 4. **Training**: These models are trained on vast datasets but optimized to require less data and time for training compared to larger models.
-5. **Accessibility**: SLMs make advanced AI capabilities more accessible and affordable, enabling broader adoption in various industries and everyday applications.
+5. **Accessibility**: SLMs make advanced AI capabilities more accessible and affordable, enabling broader adoption in various industries and everyday applications. 
 
 <!-- START BADGE -->
 <div align="center">

@@ -1,4 +1,4 @@
-﻿# Azure Logic Apps <br/> Consumption vs Standard plans - Pricing Overview
+# Azure Logic Apps <br/> Consumption vs Standard plans - Pricing Overview
 
 Costa Rica
 
@@ -43,14 +43,14 @@ Last updated: 2026-01-29
 >   - If you:
 >      - Extend retention (e.g., 180 days or 1 year).
 >      - Export run history to Azure Storage or Log Analytics.
->      - Store diagnostic logs in Application Insights â†’ Then storage charges apply.
-> - Recommendations:
+>      - Store diagnostic logs in Application Insights → Then storage charges apply.
+> - Recommendations: 
 >    - Enable log retention policies and purge old runs to minimize cost
 >    - Use Azure Monitor and Application Insights for telemetry instead of storing full run history indefinitely.
 
-| Consumption | Standard |
+| Consumption | Standard | 
 | --- | --- |
-| <img width="1438" height="898" alt="image" src="https://github.com/user-attachments/assets/b4e4a381-1e15-4322-83e9-6289b0937b74" /> | <img width="1415" height="860" alt="image" src="https://github.com/user-attachments/assets/8f495fed-966c-43f4-9748-d6bf8e95f43f" /> |
+| <img width="1438" height="898" alt="image" src="https://github.com/user-attachments/assets/b4e4a381-1e15-4322-83e9-6289b0937b74" /> | <img width="1415" height="860" alt="image" src="https://github.com/user-attachments/assets/8f495fed-966c-43f4-9748-d6bf8e95f43f" /> | 
 
 ## Consumption vs Standard
 
@@ -90,15 +90,15 @@ https://github.com/user-attachments/assets/74d91084-d4ba-4de8-91a8-b168de4dec6a
 
 E.g Consumption: `Per-action and connector call rates can differ slightly by region.`
 
-| North Central US | Australia Southeast |
-| --- | --- |
-| <img width="790" height="913" alt="image" src="https://github.com/user-attachments/assets/c31c1c5d-9187-44c3-b0c2-f26c972929a8" /> | <img width="787" height="921" alt="image" src="https://github.com/user-attachments/assets/659bf154-d581-4923-8ee3-61863e5939f1" /> |
+| North Central US | Australia Southeast | 
+| --- | --- | 
+| <img width="790" height="913" alt="image" src="https://github.com/user-attachments/assets/c31c1c5d-9187-44c3-b0c2-f26c972929a8" /> | <img width="787" height="921" alt="image" src="https://github.com/user-attachments/assets/659bf154-d581-4923-8ee3-61863e5939f1" /> | 
 
 E.g Standard: `App Service Premium or Workflow Service Plan pricing varies by region.`
 
-| North Central US | Australia Southeast |
-| --- | --- |
-| <img width="817" height="899" alt="image" src="https://github.com/user-attachments/assets/8c2550af-844a-4fbd-a9e4-981faa593c99" /> | <img width="793" height="882" alt="image" src="https://github.com/user-attachments/assets/6cebebab-e128-4bbd-b478-f06e517f0e0c" /> |
+| North Central US | Australia Southeast | 
+| --- | --- | 
+| <img width="817" height="899" alt="image" src="https://github.com/user-attachments/assets/8c2550af-844a-4fbd-a9e4-981faa593c99" /> | <img width="793" height="882" alt="image" src="https://github.com/user-attachments/assets/6cebebab-e128-4bbd-b478-f06e517f0e0c" /> | 
 
 ## How to calculate it?
 
@@ -106,7 +106,7 @@ E.g Standard: `App Service Premium or Workflow Service Plan pricing varies by re
 
 1. Identify Key Inputs
 
-*   **Avg Messages per Month**
+*   **Avg Messages per Month** 
 *   **Estimated actions per message** (e.g. 50)
 *   **Estimated standard connector calls per message** (e.g. 30)
 *   Pricing:
@@ -116,25 +116,25 @@ E.g Standard: `App Service Premium or Workflow Service Plan pricing varies by re
 2. Calculate Actions per Month
 
 ~~~
-    Actions per Month = Avg Messages per Month Ã— Estimated actions per message
+    Actions per Month = Avg Messages per Month × Estimated actions per message
 ~~~
 
 3. Calculate Connector Calls per Month
 
 ~~~
-    Connector Calls per Month = Avg Messages per Month Ã— Estimated standard calls per message
+    Connector Calls per Month = Avg Messages per Month × Estimated standard calls per message
 ~~~
 
 4. Calculate Cost of Actions
 
 ~~~
-    Cost of actions = Actions per Month Ã— $0.000025
+    Cost of actions = Actions per Month × $0.000025
 ~~~
 
 5. Calculate Cost of Connector
 
 ~~~
-    Cost of connector = Connector Calls per Month Ã— $0.000125
+    Cost of connector = Connector Calls per Month × $0.000125
 ~~~
 
 6. Calculate Total Cost

@@ -1,4 +1,4 @@
-﻿# Azure Data Overview
+# Azure Data Overview
 
 Costa Rica
 
@@ -11,7 +11,7 @@ Last updated: 2026-01-29
 > Azure Data Storage provides scalable, secure, and accessible cloud storage, ideal for big data and analytics, with various storage tiers. It supports a wide range of services and tools. Azure also offers relational and non-relational databases, with built-in management for high availability and performance, catering to different application needs.
 
 
-## Content
+## Content 
 
 - [Data Storage](./0_DataStorage/)
 - [Databases](./1_Databases/)
@@ -33,7 +33,7 @@ Image from [here](https://www.edureka.co/blog/azure-storage-tutorial/)
 | Durable long-term retention | Temporary persistence tier |
 
 
-## DataFrames types:
+## DataFrames types: 
 
 Comparative analysis of various types of DataFrames. Each type of DataFrame has its unique features and is suited for different use cases. The table below summarizes the key characteristics and common applications of each type:
 

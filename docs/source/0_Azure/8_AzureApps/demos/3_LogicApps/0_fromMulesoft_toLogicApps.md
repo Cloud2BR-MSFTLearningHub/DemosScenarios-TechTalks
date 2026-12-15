@@ -1,4 +1,4 @@
-﻿# From Mulesoft to Azure Logic Apps - Overview
+# From Mulesoft to Azure Logic Apps - Overview 
 
 Costa Rica
 
@@ -25,33 +25,33 @@ https://github.com/user-attachments/assets/14f21262-a153-4a8b-880e-5a53ced605f6
 
 ## What is Manhattan Active platform?
 
-> [Manhattan Active](https://www.manh.com/en-in/our-solutions/manhattan-active-platform) is a cloud native `SaaS platform`, and it is always hosted by Manhattan Associates, `you do not self-host it on your own infrastructure.` Hereâ€™s the key detail:
+> [Manhattan Active](https://www.manh.com/en-in/our-solutions/manhattan-active-platform) is a cloud native `SaaS platform`, and it is always hosted by Manhattan Associates, `you do not self-host it on your own infrastructure.` Here’s the key detail:
 
 <details>
 <summary><b> To read more about it  </b> (Click to expand)</summary>
 
 Deployment model:
 > - Manhattan Active runs on Google Cloud Platform (GCP) in a multi-tenant architecture.
-> - Itâ€™s delivered as a `managed service by Manhattan Associates, customers do not install or manage servers.`
+> - It’s delivered as a `managed service by Manhattan Associates, customers do not install or manage servers.`
 
 
 What you control:
-> - You `configure integrations, APIs, and extensions through Manhattanâ€™s provided tools.`
+> - You `configure integrations, APIs, and extensions through Manhattan’s provided tools.`
 > - You `cannot move Manhattan Active to Azure or on-prem; instead, you integrate with it via REST APIs and event streams.`
 
 Implication for your project:
 > - Your `integration layer (Azure Logic Apps, APIM, etc.) will connect to Manhattan Active over secure HTTPS endpoints.`
-> - If you need low latency or private networking, you can use `APIM self-hosted gateway near Manhattanâ€™s GCP region or set up private connectivity options Manhattan offers (usually via VPN or private link equivalents).`
+> - If you need low latency or private networking, you can use `APIM self-hosted gateway near Manhattan’s GCP region or set up private connectivity options Manhattan offers (usually via VPN or private link equivalents).`
 
 </details>
 
 <img width="910" height="537" alt="image" src="https://github.com/user-attachments/assets/88056868-4236-491c-bba0-27883b5c4809" />
 
-From [ MANHATTAN ACTIVEÂ® PLATFORM TECHNOLOGY](https://assets-global.website-files.com/609ce44d3dfdab98b5019cf9/61435ff88db5d62c6fd81e6b_MANHATTANACTIVEPLATFORMTECHNOLOGY.pdf)
+From [ MANHATTAN ACTIVE® PLATFORM TECHNOLOGY](https://assets-global.website-files.com/609ce44d3dfdab98b5019cf9/61435ff88db5d62c6fd81e6b_MANHATTANACTIVEPLATFORMTECHNOLOGY.pdf)
 
-## Integration with Manhattan Active platform
+## Integration with Manhattan Active platform 
 
-> Azure Logic Apps doesnâ€™t have a native connector for Manhattan Active, but they `integrate very well because Manhattan Active is API first and exposes thousands of RESTful endpoints`
+> Azure Logic Apps doesn’t have a native connector for Manhattan Active, but they `integrate very well because Manhattan Active is API first and exposes thousands of RESTful endpoints`
 >  for WMS, TMS, and Supply Chain Planning:
 > - Manhattan Active platform provides `REST APIs (JSON over HTTPS) for all its microservices.`
 > - Logic Apps can call these APIs using:
@@ -60,7 +60,7 @@ From [ MANHATTAN ACTIVEÂ® PLATFORM TECHNOLOGY](https://assets-global.website-f
 > - For authentication, `Manhattan typically uses OAuth 2.0 or API keys, which Logic Apps supports out of the box.`
 
 > [!TIP]
-> - Manhattan Activeâ€™s `API-first architecture means any system that can make secure HTTP calls can integrate.`
+> - Manhattan Active’s `API-first architecture means any system that can make secure HTTP calls can integrate.`
 > - Logic Apps `adds workflow orchestration, error handling, retry policies, and built-in connectors for other systems (ERP, CRM, EDI).`
 
 Event-Driven Patterns:
@@ -70,7 +70,7 @@ Event-Driven Patterns:
 >   - Building a webhook endpoint in Logic Apps to receive Manhattan notifications.
 
 | Event Grid | Services Bus |
-| ---- | ----- |
+| ---- | ----- | 
 | <img width="1002" height="186" alt="image" src="https://github.com/user-attachments/assets/6782e350-3d31-4d09-9011-5fdcebcbebe9" /> | <img width="780" height="137" alt="image" src="https://github.com/user-attachments/assets/18e7dd1e-d9e6-4d15-80c8-2465c128a7b5" /> |
 
 
@@ -87,7 +87,7 @@ Common Use Cases:
 
 </details>
 
-What is EDI:
+What is EDI: 
 
 `EDI flows are the backbone for B2B communication in supply chain, ensuring standardized, automated document exchange between systems and trading partners.`
 
@@ -103,17 +103,17 @@ An **EDI flow** is the end-to-end process of:
 
 > Common EDI Document Types:
 
--  **850** â€“ Purchase Order
--  **855** â€“ Purchase Order Acknowledgment
--  **856** â€“ Advance Ship Notice
--  **810** â€“ Invoice
+-  **850** – Purchase Order
+-  **855** – Purchase Order Acknowledgment
+-  **856** – Advance Ship Notice
+-  **810** – Invoice
 
 > Why It Matters for Manhattan Active
 
 - Your carriers, suppliers, and customers often require EDI for **orders, shipments, invoices**.
 - Manhattan Active handles internal processes via APIs, but external partners may still expect EDI.
 - Logic Apps (with **Integration Account**) can:
-  - Convert JSON from Manhattan APIs â†’ X12/EDIFACT for partners.
+  - Convert JSON from Manhattan APIs → X12/EDIFACT for partners.
   - Handle **AS2/SFTP** transport for secure exchange.
   - Manage acknowledgments and batching.
 
@@ -121,7 +121,7 @@ An **EDI flow** is the end-to-end process of:
 
 ## Migration from MuleSoft to Azure Logic Apps
 
-> Thereâ€™s `no â€œone-clickâ€ migration from MuleSoft to Azure Logic Apps because they are fundamentally different platforms,` but you can make the process easier with a structured approach and some automation. Hereâ€™s how:
+> There’s `no “one-click” migration from MuleSoft to Azure Logic Apps because they are fundamentally different platforms,` but you can make the process easier with a structured approach and some automation. Here’s how:
 
 ### Inventory & Assessment
 
@@ -134,7 +134,7 @@ flowchart LR
 - Export MuleSoft assets (flows, APIs, DataWeave scripts).
 - Identify:
   - **API endpoints** (Manhattan Active, ERP, portals).
-  - **Transformations** (JSON â†” XML â†” EDI).
+  - **Transformations** (JSON ↔ XML ↔ EDI).
   - **Protocols** (HTTP, AS2, SFTP).
 - Classify flows into **orchestration**, **API gateway**, and **B2B/EDI**.
 
@@ -148,48 +148,48 @@ flowchart LR
 | EDI connectors            | **Logic Apps + Integration Account**                 |
 
 <details>
-<summary><b>Flows (orchestration) â†’ Azure Logic Apps workflows</b> (Click to expand)</summary>
+<summary><b>Flows (orchestration) → Azure Logic Apps workflows</b> (Click to expand)</summary>
 
-- When you migrate a Mule **flow** to Azure, the natural destination is a **Logic Apps (Standard)** workflow because `it gives you stateful or stateless execution,` robust scopes with retries/compensation, parallel branches, and debatching, `so you preserve the controlâ€‘flow semantics you rely on while gaining cloudâ€‘native scale.`
-- We recommend **Logic Apps Standard (singleâ€‘tenant)** rather than Consumption for Manhattanâ€‘grade integrations **because** Standard runs on dedicated compute, supports **VNET integration and Private Endpoints** for fully private inbound/outbound traffic, and hosts **builtâ€‘in connectors inâ€‘process** for lower latencyâ€”critical when youâ€™re orchestrating many REST calls to Manhattan Active and backâ€‘office systems.
+- When you migrate a Mule **flow** to Azure, the natural destination is a **Logic Apps (Standard)** workflow because `it gives you stateful or stateless execution,` robust scopes with retries/compensation, parallel branches, and debatching, `so you preserve the control‑flow semantics you rely on while gaining cloud‑native scale.`
+- We recommend **Logic Apps Standard (single‑tenant)** rather than Consumption for Manhattan‑grade integrations **because** Standard runs on dedicated compute, supports **VNET integration and Private Endpoints** for fully private inbound/outbound traffic, and hosts **built‑in connectors in‑process** for lower latency—critical when you’re orchestrating many REST calls to Manhattan Active and back‑office systems.
   - [Differences between Standard single-tenant logic apps versus Consumption multitenant logic apps](https://learn.microsoft.com/en-us/azure/logic-apps/single-tenant-overview-compare)
   - [Secure traffic between Standard logic apps and Azure virtual networks using private endpoints](https://learn.microsoft.com/en-us/azure/logic-apps/secure-single-tenant-workflow-virtual-network-private-endpoint)
-- This choice also sets you up for sustained throughput: `you can scale vertically (WS1â€“WS3 SKUs) and horizontally (instances/burst),` tune trigger batch sizes, and exploit highâ€‘throughput patterns when ingesting from **Service Bus** or **Event Hubs**. Some guidance about Logic Apps Standard handling sustained highâ€‘rate event and message processing when sized and tuned correctlyâ€”exactly the profile youâ€™ll see during cutover waves or seasonal peaks.
+- This choice also sets you up for sustained throughput: `you can scale vertically (WS1–WS3 SKUs) and horizontally (instances/burst),` tune trigger batch sizes, and exploit high‑throughput patterns when ingesting from **Service Bus** or **Event Hubs**. Some guidance about Logic Apps Standard handling sustained high‑rate event and message processing when sized and tuned correctly—exactly the profile you’ll see during cutover waves or seasonal peaks.
   - [Scaling Logic App Standard for High Throughput Scenarios](https://techcommunity.microsoft.com/blog/integrationsonazureblog/scaling-logic-app-standard-for-high-throughput-scenarios/3866731)
-  - [Scaling Logic Apps Standard â€“ Sustained Message Processing System](https://techcommunity.microsoft.com/blog/integrationsonazureblog/scaling-logic-apps-standard-%E2%80%93-sustained-message-processing-system/4339043)
-- Manhattan Active is **APIâ€‘first (REST/JSON)** and also supports asynchronous delivery via queues; your orchestration will frequently mix HTTP calls with message/event triggers. Logic Apps fits that pattern natively, `and you can pick the right Azure backbone` (**Service Bus** for durable commands/workflows, **Event Grid** for light event fanâ€‘out, **Event Hubs** for streamingâ€”without bending the workflow model). `We prefer this decoupling` **because** it `keeps business logic readable in the workflow while letting the right messaging service do the heavy lifting.`
+  - [Scaling Logic Apps Standard – Sustained Message Processing System](https://techcommunity.microsoft.com/blog/integrationsonazureblog/scaling-logic-apps-standard-%E2%80%93-sustained-message-processing-system/4339043)
+- Manhattan Active is **API‑first (REST/JSON)** and also supports asynchronous delivery via queues; your orchestration will frequently mix HTTP calls with message/event triggers. Logic Apps fits that pattern natively, `and you can pick the right Azure backbone` (**Service Bus** for durable commands/workflows, **Event Grid** for light event fan‑out, **Event Hubs** for streaming—without bending the workflow model). `We prefer this decoupling` **because** it `keeps business logic readable in the workflow while letting the right messaging service do the heavy lifting.`
   - [Developer Manhattan Active Documentation - Enterprise Integration: Async vs Sync](https://developer.manh.com/docs/concept-guides/enterprise-integration/)
   - [Choose between Azure messaging services - Event Grid, Event Hubs, and Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/compare-messaging-services)
 
 </details>
 
 <details>
-<summary><b>API Gateway â†’ Azure API Management (APIM)</b> (Click to expand)</summary>
+<summary><b>API Gateway → Azure API Management (APIM)</b> (Click to expand)</summary>
 
-- When you migrate Muleâ€™s **API Manager/Flex Gateway**, the natural Azure equivalent is **API Management (APIM)** because `it provides full API lifecycle management, policy enforcement, and a developer portal`, so you maintain governance while modernizing for cloud-native scale.
+- When you migrate Mule’s **API Manager/Flex Gateway**, the natural Azure equivalent is **API Management (APIM)** because `it provides full API lifecycle management, policy enforcement, and a developer portal`, so you maintain governance while modernizing for cloud-native scale.
 - We recommend **APIM with self-hosted gateway** for Manhattan integrations **because** Manhattan Active runs on GCP, and placing the gateway close to Manhattan reduces latency and egress costs while keeping a single control plane in Azure. [Self-hosted gateway overview](https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview)
 - APIM gives you strong **security and policy control**: `validate OAuth2/OIDC/JWT tokens, enforce mTLS, apply rate limits and quotas, and transform requests/responses` at the edge, so all Manhattan-facing calls and partner-facing APIs follow consistent governance.
 - For cost and scale, APIM **v2 tiers** (Basic, Standard, Premium) include predictable request quotas and SLAs; Premium adds VNET and multi-region HA. `We recommend sizing with the Azure calculator` to avoid surprises as traffic grows. [API Management pricing tiers](https://learn.microsoft.com/en-us/azure/api-management/api-management-features)
-- Why this matters for Manhattan: `Manhattan Active exposes thousands of REST APIs` for WMS, TMS, and Planning. APIM acts as a secure faÃ§ade, centralizing auth and throttling, while Logic Apps handle orchestration behind it. [Manhattan Active Developer Docs](https://developer.manh.com/docs/concept-guides/enterprise-integration/)
+- Why this matters for Manhattan: `Manhattan Active exposes thousands of REST APIs` for WMS, TMS, and Planning. APIM acts as a secure façade, centralizing auth and throttling, while Logic Apps handle orchestration behind it. [Manhattan Active Developer Docs](https://developer.manh.com/docs/concept-guides/enterprise-integration/)
 
 </details>
 
 <details>
-<summary><b>DataWeave transformations â†’ Logic Apps inline actions or Azure Functions</b> (Click to expand)</summary>
+<summary><b>DataWeave transformations → Logic Apps inline actions or Azure Functions</b> (Click to expand)</summary>
 
-- Muleâ€™s **DataWeave** maps become **Logic Apps inline actions** (Compose, Liquid templates, XML/JSON transforms) or **Azure Functions** for heavy transformations. `We split this way so orchestration stays clean and complex logic runs in scalable code`.
+- Mule’s **DataWeave** maps become **Logic Apps inline actions** (Compose, Liquid templates, XML/JSON transforms) or **Azure Functions** for heavy transformations. `We split this way so orchestration stays clean and complex logic runs in scalable code`.
 - We recommend **Liquid templates for JSON/XML** and **Functions for CPU-heavy or reusable mappings** **because** Functions can scale elastically and be tested independently, reducing workflow complexity and improving maintainability.
   - [Limits and configuration reference for Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-limits-and-config)
   - [What is Azure Functions?](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview)
 - For validation, enforce **JSON Schema/XSD** inside Logic Apps and contracts at APIM. `Failing early at the gateway saves runtime cost and improves security posture`.
-- Why this matters for Manhattan: `Most flows are JSON-to-JSON between Manhattan and your ERP`, and when crossing to EDI, youâ€™ll hand off to the Integration Account layer, keeping boundaries clean and performance predictable. [Manhattan Active Integration Concepts](https://developer.manh.com/docs/concept-guides/enterprise-integration/)
+- Why this matters for Manhattan: `Most flows are JSON-to-JSON between Manhattan and your ERP`, and when crossing to EDI, you’ll hand off to the Integration Account layer, keeping boundaries clean and performance predictable. [Manhattan Active Integration Concepts](https://developer.manh.com/docs/concept-guides/enterprise-integration/)
 
 </details>
 
 <details>
-<summary><b>EDI connectors â†’ Logic Apps + Integration Account (Premium)</b> (Click to expand)</summary>
+<summary><b>EDI connectors → Logic Apps + Integration Account (Premium)</b> (Click to expand)</summary>
 
-- Muleâ€™s **EDI/Partner Manager** maps to **Logic Apps Standard + Integration Account (Premium)** because `it supports AS2, X12, EDIFACT natively, handles batching and acknowledgments, and scales without artifact limits`.
+- Mule’s **EDI/Partner Manager** maps to **Logic Apps Standard + Integration Account (Premium)** because `it supports AS2, X12, EDIFACT natively, handles batching and acknowledgments, and scales without artifact limits`.
 -  We recommend **Integration Account Premium** **because** it is GA with **unlimited partners, agreements, schemas**, supports **VNET isolation**, and offers **Availability Zones** for enterprise resilience. [B2B enterprise integration workflows with Azure Logic Apps and Enterprise Integration Pack](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-overview)
 - For compliance, enable **B2B tracking to Azure Data Explorer (ADX)**. `This gives lossless, queryable telemetry for MDNs, 997s, and failures`, far better than raw logs, and supports Power BI dashboards for SLA reporting.
 - Why this matters for Manhattan: `Manhattan Active is API-first, but carriers and suppliers still require EDI`. Logic Apps bridges JSON from Manhattan APIs to X12/EDIFACT for partners, handles AS2/SFTP transport, and manages acknowledgments, all without a separate B2B platform. [Manhattan Active Integration Guide](https://developer.manh.com/docs/concept-guides/enterprise-integration/)
@@ -199,7 +199,7 @@ flowchart LR
 
 ### Migration Accelerators
 
-> **Export specs**: MuleSoft APIs are often documented in **RAML/OpenAPI** â†’ import into **APIM**.
+> **Export specs**: MuleSoft APIs are often documented in **RAML/OpenAPI** → import into **APIM**.
 
 <details>
 <summary>(Click to expand)</summary>
@@ -207,9 +207,9 @@ flowchart LR
 - **Why:** Migrating APIs from MuleSoft to Azure requires preserving contracts, documentation, and governance. MuleSoft APIs are often defined in **RAML** or **OpenAPI**, which APIM natively supports for import.
 - **How:**
     - Export your MuleSoft API definition (RAML or OAS).
-    - Convert **RAML â†’ OpenAPI** using tools like MuleSoft CLI.
+    - Convert **RAML → OpenAPI** using tools like MuleSoft CLI.
     - Import the OpenAPI spec into **Azure API Management**:
-        - In APIM, go to **APIs â†’ Add API â†’ OpenAPI**.
+        - In APIM, go to **APIs → Add API → OpenAPI**.
         - Upload the spec or provide a URL.
     - Apply **policies** (rate limiting, JWT validation, mTLS) and configure **products** for subscription management.
 - **Best Practices:**
@@ -228,14 +228,14 @@ flowchart LR
 - **How:**
     - Export schemas from MuleSoft (usually stored in DataWeave or connector configs).
     - Upload schemas into **Integration Account** in Azure:
-        - Navigate to **Integration Account â†’ Schemas â†’ Add**.
+        - Navigate to **Integration Account → Schemas → Add**.
         - Provide schema name, type (X12/EDIFACT), and upload the .xsd or .edi file.
     - Associate schemas with **maps** and **agreements** for partners.
 - **Best Practices:**
     - Store schemas in **source control** (GitHub/Azure DevOps) for versioning.
     - Use **naming conventions** for transaction sets (e.g., X12\_850\_v4010).
     - Validate schema compatibility with Logic Apps built-in EDI actions.
-
+    
 </details>
 
 >  **Automation**: Use **Azure DevOps/GitHub Actions** for CI/CD pipelines to deploy Logic Apps/APIM.
@@ -248,7 +248,7 @@ flowchart LR
 - **How:**
     - Use **Azure DevOps** or **GitHub Actions** pipelines:
         - Define Logic Apps, APIM, Integration Account in **ARM/Bicep/Terraform** templates.
-        - Create pipeline stages: Build â†’ Validate â†’ Deploy â†’ Smoke Test.
+        - Create pipeline stages: Build → Validate → Deploy → Smoke Test.
         - Secure secrets via **Azure Key Vault** integration.
     - For Logic Apps:
         - Export workflows as JSON templates.

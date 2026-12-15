@@ -1,8 +1,8 @@
-﻿# Event Hub Sizing for Microsoft Defender Advanced Hunting Add-on for Splunk - Overview
+# Event Hub Sizing for Microsoft Defender Advanced Hunting Add-on for Splunk - Overview 
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -29,7 +29,7 @@ Last updated: 2026-01-29
 > [!TIP]
 > Sysmon (System Monitor) is a Windows system service and device driver that monitors and logs system activity to the Windows event log. It provides detailed information about process creations, network connections, and changes to file creation time.
 
-## Content
+## Content 
 
 - [Overview](#overview)
 - [Event Hub Sizing](#event-hub-sizing)
@@ -40,7 +40,7 @@ Last updated: 2026-01-29
 - [Example Calculation](#example-calculation)
 - [How to achieve more TUs](#how-to-achieve-more-tus)
 
-## Overview
+## Overview 
 
 | **Feature**                          | **Description**                                                                                       |
 |--------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -67,7 +67,7 @@ Last updated: 2026-01-29
         C2 -->|Processes and stores data| E2[Indexers]
         C3 -->|Allows querying + analysis| E3[Search Heads]
         C4 -->|Ensures DataIntegrity+alerts| E4[Step 6: Verification+]
-    end
+    end 
 ```
 
 1. **Microsoft Defender for Endpoint** streams Advanced Hunting events to `Azure Event Hub`.
@@ -380,17 +380,17 @@ $$
   - Define thresholds for probe responses to determine when an Event Hub is considered unhealthy.
 
 **Steps**:
-1. **Create Four Event Hubs**:
+1. **Create Four Event Hubs**: 
    - Navigate to the Azure portal.
    - Create four Event Hubs, each configured with 25 TUs.
    - Ensure each Event Hub is set up within the same region for optimal performance.
 
-2. **Set Up Load Balancer**:
+2. **Set Up Load Balancer**: 
    - Create an Azure Load Balancer.
    - Configure the load balancer to distribute incoming data evenly across the four Event Hubs.
    - Set up health probes to monitor the status of each Event Hub and ensure data is routed to healthy instances.
 
-3. **Configure Data Sources**:
+3. **Configure Data Sources**: 
    - Update your data sources to send data to the load balancer's IP address or DNS name.
    - Ensure data sources are configured to handle failover scenarios, redirecting data to other Event Hubs if one becomes unavailable.
 
@@ -409,16 +409,16 @@ $$
   - Implement retry logic to handle failover scenarios.
 
 **Steps**:
-1. **Create Multiple Event Hubs**:
+1. **Create Multiple Event Hubs**: 
    - Navigate to the Azure portal.
    - Create multiple Event Hubs, each with a portion of the required TUs.
    - Ensure each Event Hub is set up within the same region for optimal performance.
 
-2. **Partition Data Streams**:
+2. **Partition Data Streams**: 
    - Implement a partitioning strategy based on specific criteria such as device ID, region, or data type.
    - Use Azure Functions or custom code to partition data streams dynamically.
 
-3. **Configure Data Sources**:
+3. **Configure Data Sources**: 
    - Update your data sources to send data to the appropriate Event Hub based on the partitioning strategy.
    - Ensure data sources are configured to handle failover scenarios, redirecting data to other Event Hubs if one becomes unavailable.
 
@@ -437,16 +437,16 @@ $$
   - Implement retry logic to handle failover scenarios.
 
 **Steps**:
-1. **Create an Event Hub Namespace**:
+1. **Create an Event Hub Namespace**: 
    - Navigate to the Azure portal.
    - Create an Event Hub namespace in Azure.
    - Ensure the namespace is set up within the same region for optimal performance.
 
-2. **Create Multiple Event Hubs**:
+2. **Create Multiple Event Hubs**: 
    - Within the namespace, create multiple Event Hubs, each with a portion of the required TUs.
    - Configure each Event Hub with appropriate settings for throughput and retention.
 
-3. **Configure Data Sources**:
+3. **Configure Data Sources**: 
    - Update your data sources to send data to the appropriate Event Hub within the namespace.
    - Ensure data sources are configured to handle failover scenarios, redirecting data to other Event Hubs if one becomes unavailable.
 
@@ -465,20 +465,20 @@ $$
   - Implement logic to route data based on device ID, region, or other criteria.
 
 **Steps**:
-1. **Create Stream Analytics Job**:
+1. **Create Stream Analytics Job**: 
    - Navigate to the Azure portal.
    - Create a Stream Analytics job in Azure.
    - Configure the job with appropriate settings for input and output.
 
-2. **Configure Inputs**:
+2. **Configure Inputs**: 
    - Define inputs to receive data from your data sources.
    - Configure input settings to handle data ingestion and processing.
 
-3. **Configure Outputs**:
+3. **Configure Outputs**: 
    - Define outputs to send data to multiple Event Hubs.
    - Configure output settings to handle data routing and distribution.
 
-4. **Define Query**:
+4. **Define Query**: 
    - Write a query to route data to the appropriate Event Hub based on specific criteria.
    - Test and validate the query to ensure accurate data routing.
 
@@ -497,20 +497,20 @@ $$
   - Implement logic to route data to specific Event Hubs based on criteria.
 
 **Steps**:
-1. **Create Data Factory**:
+1. **Create Data Factory**: 
    - Navigate to the Azure portal.
    - Create an Azure Data Factory instance.
    - Configure the instance with appropriate settings for data orchestration.
 
-2. **Create Pipelines**:
+2. **Create Pipelines**: 
    - Define pipelines to manage data flows between data sources and Event Hubs.
    - Configure pipeline settings to handle data ingestion, transformation, and routing.
 
-3. **Configure Data Sources**:
+3. **Configure Data Sources**: 
    - Update your data sources to send data to the Data Factory.
    - Configure data source settings to handle data ingestion and processing.
 
-4. **Configure Event Hubs**:
+4. **Configure Event Hubs**: 
    - Define Event Hubs as destinations within the Data Factory pipelines.
    - Configure Event Hub settings to handle data routing and distribution.
 
@@ -529,16 +529,16 @@ $$
   - Implement retry logic to handle failover scenarios and ensure data availability.
 
 **Steps**:
-1. **Create an Event Hubs Dedicated Cluster**:
+1. **Create an Event Hubs Dedicated Cluster**: 
    - Navigate to the Azure portal.
    - Create a dedicated cluster with the required capacity units (CUs).
    - Configure the cluster with appropriate settings for throughput and latency.
 
-2. **Create Namespaces and Event Hubs**:
+2. **Create Namespaces and Event Hubs**: 
    - Within the dedicated cluster, create namespaces and Event Hubs.
    - Configure each Event Hub with appropriate settings for throughput and retention.
 
-3. **Distribute Data**:
+3. **Distribute Data**: 
    - Use partitioning or load balancing to distribute the data evenly across the Event Hubs within the cluster.
    - Implement logic to handle failover scenarios and ensure data availability.
 

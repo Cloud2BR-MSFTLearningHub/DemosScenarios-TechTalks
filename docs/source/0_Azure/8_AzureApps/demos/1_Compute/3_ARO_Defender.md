@@ -1,4 +1,4 @@
-﻿# Azure Red Hat OpenShift with Defender - Overview
+# Azure Red Hat OpenShift with Defender - Overview 
 
 Costa Rica
 
@@ -10,7 +10,7 @@ Last updated: 2026-01-29
 ----------
 
 > [!NOTE]
-> If ARO, you can assume Linux by default, but asking is still fair in case theyâ€™ve configured Windows worker nodes via WMCO
+> If ARO, you can assume Linux by default, but asking is still fair in case they’ve configured Windows worker nodes via WMCO
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -36,8 +36,8 @@ Last updated: 2026-01-29
 
 > [!IMPORTANT]
 > - AKS has tighter native integration with Defender.
-> - ARO can feel like a `black box` since you donâ€™t manage the control plane directly.
-> - Once ARO is connected via Azure Arc, Defender treats it like any other Arcâ€‘enabled Kubernetes cluster.
+> - ARO can feel like a `black box` since you don’t manage the control plane directly.
+> - Once ARO is connected via Azure Arc, Defender treats it like any other Arc‑enabled Kubernetes cluster.
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d1700211-8536-4b2d-a373-5c1ba953f882" />
 
@@ -55,16 +55,16 @@ From [What is Microsoft Defender for Cloud?](https://learn.microsoft.com/en-us/a
 > This enables Defender to monitor workloads, detect threats, and provide runtime protection across OpenShift-managed containers.
 
 > [!NOTE]
-> The Microsoft Learn page uses AKS (Azure Kubernetes Service) as the example, but the same Defender for Containers architecture applies to any Arcâ€‘enabled Kubernetes cluster,
-> including ARO. When ARO is connected through Azure Arc, Defender recognizes it as an Arcâ€‘enabled Kubernetes cluster and manages it just like any other Kubernetes environment.
-
+> The Microsoft Learn page uses AKS (Azure Kubernetes Service) as the example, but the same Defender for Containers architecture applies to any Arc‑enabled Kubernetes cluster,
+> including ARO. When ARO is connected through Azure Arc, Defender recognizes it as an Arc‑enabled Kubernetes cluster and manages it just like any other Kubernetes environment.
+ 
 To enable it: `This way, you get both runtime threat detection and image vulnerability scanning for your OpenShift workloads.`
 > - Connect your OpenShift cluster to Azure using Azure Arc. Click here to read more about [Use cluster connect to securely connect to Azure Arc-enabled Kubernetes clusters](https://learn.microsoft.com/en-gb/azure/azure-arc/kubernetes/cluster-connect?tabs=azure-cli#service-account-token-authentication-option)
 > - Enable Defender for Containers in the Azure portal under Microsoft Defender for Cloud. Click here to read more about [Container protection in Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction), and  [Defender for Containers architecture](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-architecture?tabs=defender-for-container-arch-aks)
 
   <img width="1152" height="1009" alt="image" src="https://github.com/user-attachments/assets/d8d24dd6-e744-436d-9bae-1c51d9597d55" />
-
-
+  
+  
   From [Defender for Containers architecture](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-architecture?tabs=defender-for-container-arch-aks)
 
 > - Deploy the Defender agent (via the Azure Arc extension) to your OpenShift nodes.
@@ -75,34 +75,34 @@ To enable it: `This way, you get both runtime threat detection and image vulnera
 
 ## Automating recommendations
 
-> Microsoft Defender for Cloud (and Defender for Containers) is primarily a monitoring, detection, and recommendation engine. `It does not directly â€œreach intoâ€ your ARO (Azure Red Hat OpenShift) or AKS/containers and change configurations by itself. Instead, it surfaces recommendations and alerts, and you can automate actions around them.`
+> Microsoft Defender for Cloud (and Defender for Containers) is primarily a monitoring, detection, and recommendation engine. `It does not directly “reach into” your ARO (Azure Red Hat OpenShift) or AKS/containers and change configurations by itself. Instead, it surfaces recommendations and alerts, and you can automate actions around them.`
 
 > [!TIP]
-> - **Defender does not directly â€œdo actionsâ€ inside ARO/containers.**
-> - It provides **recommendations and alerts**, and you can **wire automation** (Azure Policy, Logic Apps, Kubernetes admission controllers) to enforce or remediate those recommendations.
-> - In practice, Defender acts as the **brains** (detect + recommend), while **Policy/Logic Apps/Function Apps/Kubernetes controllers** act as the **hands** (enforce + remediate).
+> - **Defender does not directly “do actions” inside ARO/containers.**  
+> - It provides **recommendations and alerts**, and you can **wire automation** (Azure Policy, Logic Apps, Kubernetes admission controllers) to enforce or remediate those recommendations.  
+> - In practice, Defender acts as the **brains** (detect + recommend), while **Policy/Logic Apps/Function Apps/Kubernetes controllers** act as the **hands** (enforce + remediate).  
 
 > [!NOTE]
 > The pattern is the same across all Azure resources: Defender monitors + recommends, while Azure Policy and automation tools enforce/remediate.
 > The specific enforcement mechanisms differ depending on the resource type (VMs, databases, containers, etc.).
 
-> What You *Can* Do in ARO or Containers:
+> What You *Can* Do in ARO or Containers: 
 
 1. **Monitoring & Recommendations** Defender for Containers integrates with **ARO** (since ARO is built on OpenShift/Kubernetes). It provides:
     - Vulnerability scanning of container images.
     - Runtime threat detection.
     - Compliance checks (e.g., privileged containers, read-only root filesystem).
     - Recommendations for hardening workloads.
-2. **Automated Actions**: Defender itself doesnâ€™t directly enforce changes inside ARO pods or containers. But you can **automate remediation** using:
-    - **Azure Policy** â†’ enforce container security settings (e.g., read-only root filesystem, disallow privileged escalation).
-    - **Workflow automation (Logic Apps/Function Apps)** â†’ trigger scripts or actions when Defender raises an alert.
-    - **Kubernetes admission controllers / Gatekeeper** â†’ enforce policies at deployment time, often aligned with Defenderâ€™s recommendations.
-3. **Examples of Automation**:
+2. **Automated Actions**: Defender itself doesn’t directly enforce changes inside ARO pods or containers. But you can **automate remediation** using:
+    - **Azure Policy** → enforce container security settings (e.g., read-only root filesystem, disallow privileged escalation).
+    - **Workflow automation (Logic Apps/Function Apps)** → trigger scripts or actions when Defender raises an alert.
+    - **Kubernetes admission controllers / Gatekeeper** → enforce policies at deployment time, often aligned with Defender’s recommendations.
+3. **Examples of Automation**: 
    - **ARO / AKS cluster hardening:** Automatically block deployments that violate Defender recommendations (via Azure Policy + Gatekeeper).
    - **Container image scanning:** If Defender finds a vulnerable image in ACR, trigger a Logic App/Function App to block its deployment or notify DevOps.
    - **Runtime alerts:** If Defender detects suspicious activity in a container, trigger automation to isolate the pod, scale down the deployment, or alert security teams.
 
-> Defender acts as the â€œbrainsâ€, while Policy/Logic Apps/FA act as the â€œhandsâ€ to enforce or remediate.
+> Defender acts as the “brains”, while Policy/Logic Apps/FA act as the “hands” to enforce or remediate.
 
 | **Resource Type** | **Defender Role** | **Typical Recommendations** | **Automation / Enforcement Options** |
 |-------------------|-------------------|-----------------------------|--------------------------------------|

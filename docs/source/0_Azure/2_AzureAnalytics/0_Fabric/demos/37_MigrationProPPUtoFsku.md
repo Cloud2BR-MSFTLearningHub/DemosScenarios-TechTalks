@@ -1,4 +1,4 @@
-﻿# Migration from Power BI Pro/PPU to Fabric (F-SKUs) - Overview
+# Migration from Power BI Pro/PPU to Fabric (F-SKUs) - Overview
 
 Costa Rica
 
@@ -29,17 +29,17 @@ Last updated: 2026-01-29
 >  If your workspaces currently `contain only Power BI items`, migrating from Power BI Pro or Premium Per User (PPU) to Microsoft Fabric (F-SKUs) can be relatively straightforward, but there are a few important considerations please read below.
 
 | Pro Workspace | PPU workspace |
-| --- | --- |
+| --- | --- | 
 | <img width="550" alt="image" src="https://github.com/user-attachments/assets/9419ee70-3fe6-4676-b94b-b2a080bc5aea" /> | <img width="550" alt="image" src="https://github.com/user-attachments/assets/20ebbca1-d1e5-446c-b713-2474dba714e6" /> |
 
 > [!IMPORTANT]
-> ðŸ”º This approach is around `reassign workspaces without tenant migration`, if you decide to migrate the tenant in the future, you can do so with the workspaces already assigned to the new capacity.
+> 🔺 This approach is around `reassign workspaces without tenant migration`, if you decide to migrate the tenant in the future, you can do so with the workspaces already assigned to the new capacity. 
 
 > [!NOTE]
 > Tenant migration is typically done if your current data region is not optimal for compliance, performance, or data residency requirements. `You cannot move your Power BI tenant to another region on your own. You must work with Microsoft Support to initiate and complete the process.` <br/> <br/>
 > Please read [Move between regions](https://learn.microsoft.com/en-us/power-bi/support/service-admin-region-move#can-i-migrate-or-merge-my-power-bi-tenant-into-a-different-tenant-for-example-because-of-a-company-merger) to understand the process. Also, click here to learn how to [Request a tenant region move](https://learn.microsoft.com/en-us/power-bi/support/service-admin-region-move#request-a-region-move). <br/>
-> - Microsoft Support will manage the actual migration process.
-> - However, **you are responsible** for backing up your data beforehand and restoring it afterward.
+> - Microsoft Support will manage the actual migration process.  
+> - However, **you are responsible** for backing up your data beforehand and restoring it afterward.  
 > - If you encounter any issues during backup or restore, Microsoft Support can help troubleshoot.
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/8b647468-75c5-4a5e-9a76-8c6a8cb64c8b" />
@@ -48,11 +48,11 @@ Last updated: 2026-01-29
 
 https://github.com/user-attachments/assets/16fd8e90-22cc-48d3-8dce-e79e4ee9789b
 
-## What Makes It Straightforward?
+## What Makes It Straightforward? 
 
-> - Power BI items are fully supported in Fabric capacities (F-SKUs), so you donâ€™t need to refactor or convert the content itself. <br/>
+> - Power BI items are fully supported in Fabric capacities (F-SKUs), so you don’t need to refactor or convert the content itself. <br/>
 > - You can assign Fabric capacity to existing workspaces, and they will continue to function with enhanced performance and scalability. <br/>
-> - No re-licensing of content is neededâ€”users with Pro or PPU licenses can still access content in Fabric workspaces, depending on the SKU size.
+> - No re-licensing of content is needed—users with Pro or PPU licenses can still access content in Fabric workspaces, depending on the SKU size. 
 
 https://github.com/user-attachments/assets/69891a7f-2777-44f7-853b-0afa74d5614e
 
@@ -61,7 +61,7 @@ https://github.com/user-attachments/assets/69891a7f-2777-44f7-853b-0afa74d5614e
 | **Consideration**              | **Details** |
 |------------------------|-------------|
 | **SKU Size Matters**   | - SKUs below F64 require users to have Power BI Pro or PPU licenses to view content.<br>- SKUs F64 and above support broader Fabric features and allow free users to view Power BI content if configured properly. |
-| **Capacity Assignment**| Youâ€™ll need to assign the Fabric capacity to each workspace manually or via script. |
+| **Capacity Assignment**| You’ll need to assign the Fabric capacity to each workspace manually or via script. |
 
 > Reassign Capacity (Manual Approach):
 
@@ -77,7 +77,7 @@ https://github.com/user-attachments/assets/69891a7f-2777-44f7-853b-0afa74d5614e
 1. Use the bulk assignment feature in the Admin Portal to reassign multiple workspaces at once.
 
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/4c517df9-c79a-41bd-a21d-f0fb1b425aad">
-
+    
 2. Verify that all workspaces are correctly reassigned.
 
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/1a6cbfdf-cde3-4eb4-a7d8-f66a28094059">

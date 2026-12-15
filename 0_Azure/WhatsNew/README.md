@@ -1,4 +1,4 @@
-﻿# What's New on Azure? - Overviews
+# What's New on Azure? - Overviews 
 
 Costa Rica
 
@@ -10,10 +10,10 @@ Last updated: 2026-01-29
 
 > This collection of files provides overviews of the latest developments and announcements in Azure. Each file delves into the specific announcements made during different events or waves
 
-## Content
+## Content 
 
 - [Microsoft Ignite 2024: Overview of AI Innovations](./0_IgniteNews_2024.md)
-- [â€‹What's new in Azure AI Vision?â€‹ - March 2025 Overview](./1_AIvisionMarch2025.md)
+- [​What's new in Azure AI Vision?​ - March 2025 Overview](./1_AIvisionMarch2025.md)
 - [Microsoft Fabric Community Conference (Las Vegas 2025) - Overview](./2_FabricConfVegas2025.md)
 
 <!-- START BADGE -->

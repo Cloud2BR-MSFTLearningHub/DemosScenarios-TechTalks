@@ -1,4 +1,4 @@
-﻿# Integration and Compatibility
+# Integration and Compatibility
 
 Costa Rica
 
@@ -69,7 +69,7 @@ graph TD
 | **Microsoft Fabric**           | Integrates with Azure Databricks to provide a unified analytics platform. This allows for seamless data processing, AI model building, and insights discovery using OneLake as the unified data lake. [Click here to understand more about how to connect](/0_Azure/1_AzureData/2_Databricks/0_Connections/8_Fabric) |
 
 
-## Open Source Tools
+## Open Source Tools 
 
 > Support for open-source tools and frameworks such as Delta Lake, MLflow, and Apache Spark.
 

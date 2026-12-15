@@ -1,4 +1,4 @@
-﻿# Fabric: Data Information Estimations - Overview
+# Fabric: Data Information Estimations - Overview  
 
 Costa Rica
 
@@ -9,7 +9,7 @@ Last updated: 2026-01-29
 ------------------------------------------
 
 
-## Wiki
+## Wiki 
 
 <details>
 <summary><b>Table of References </b> (Click to expand)</summary>
@@ -48,7 +48,7 @@ $$
 \text{Logical Size} = 150 \text{ TB}
 $$
 $$
-\text{Conversion to GiB} = 150 \times 1024 = 153,600 \text{ GiB}
+\text{Conversion to GiB} = 150 \times 1024 = 153,600 \text{ GiB} 
 $$
 $$
 \text{Compressed Size} = \frac{153,600}{6} = 25,600 \text{ GiB}
@@ -58,8 +58,8 @@ $$
 
 > Batch processing refers to the execution of batch jobs where data is collected, stored, and processed in batches at scheduled intervals. This approach is efficient for handling large volumes of data and repetitive tasks. A batch cycle represents a complete run of the batch processing workflow. The number of daily batch cycles depends on how frequently the batch jobs are executed.
 
-$$
-\text{Number of Daily Batch Cycles} = \frac{\text{Total Minutes in a Day}}{\text{Frequency (minutes)}}
+$$ 
+\text{Number of Daily Batch Cycles} = \frac{\text{Total Minutes in a Day}}{\text{Frequency (minutes)}} 
 $$
 
 
@@ -74,7 +74,7 @@ $$
 
 ## Number of Distinct Source Entities/Tables/Data Sets
 
-Data Warehouse componenets:
+Data Warehouse componenets: 
 
 | **Category**       | **Description**                                                                                                                                       | **Formula**                                      | **Example**                                      |
 |--------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|--------------------------------------------------|

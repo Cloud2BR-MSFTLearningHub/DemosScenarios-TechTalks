@@ -1,8 +1,8 @@
-﻿# Fabric & Snowflake - Overview
+# Fabric & Snowflake - Overview
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -15,7 +15,7 @@ Last updated: 2026-01-29
 - [Overview of healthcare data solutions in Microsoft Fabric](https://learn.microsoft.com/en-us/industry/healthcare/healthcare-data-solutions/overview)
 - [Introducing healthcare data solutions in Microsoft Fabric](https://www.microsoft.com/en-us/microsoft-fabric/blog/2024/03/11/introducing-healthcare-data-solutions-in-microsoft-fabric-a-game-changer-for-healthcare-data-analysis/)
 - [Snowflake and Microsoft announce expansion of their partnership](https://www.microsoft.com/en-us/microsoft-fabric/blog/2024/05/22/snowflake-and-microsoft-announce-expansion-of-their-partnership/)
-
+  
 </details>
 
 <details>
@@ -37,9 +37,9 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+## Overview 
 
-> - `Snowflake` is a `cloud-based data warehousing platform` known for its scalability, performance. <br/>
+> - `Snowflake` is a `cloud-based data warehousing platform` known for its scalability, performance. <br/> 
 > - `Microsoft Fabric` is an `integrated data platform that combines data warehousing, data lake, and real-time analytics capabilities`.
 
 Here are some key features:

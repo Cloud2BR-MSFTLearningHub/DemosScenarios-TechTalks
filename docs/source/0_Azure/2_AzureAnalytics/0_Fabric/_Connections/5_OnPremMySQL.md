@@ -1,4 +1,4 @@
-﻿# Connecting Microsoft Fabric to On-Premises MySQL
+# Connecting Microsoft Fabric to On-Premises MySQL
 
 Costa Rica
 
@@ -10,14 +10,14 @@ Last updated: 2026-01-29
 
 > Securely connect your remote-hosted MySQL database to Microsoft Fabric, leveraging encryption to protect your data.
 
-## Wiki
+## Wiki 
 
 - [MySQL database connector overview](https://learn.microsoft.com/en-us/fabric/data-factory/connector-mysql-database-overview)
 - [Set up your MySQL database connection](https://learn.microsoft.com/en-us/fabric/data-factory/connector-mysql-database)
 - [Security in Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/security/security-overview)
 - [Microsoft Fabric end-to-end security scenario](https://learn.microsoft.com/en-us/fabric/security/security-scenario)
 
-## How to setup
+## How to setup 
 
 - Step 1: Prepare Your MySQL Database: Make sure that any prerequisites for the MySQL database are installed or set up before connecting
   1. **Ensure MySQL is Accessible**: Verify that your MySQL database is accessible from the internet. You might need to configure your firewall settings to allow connections from Microsoft Fabric's IP ranges.
@@ -31,7 +31,7 @@ Last updated: 2026-01-29
      - Register the gateway with your Microsoft Fabric environment.
 - Step 3: Configure the MySQL Connector in Microsoft Fabric
   1. **Open Microsoft Fabric**: Navigate to the Microsoft Fabric portal and go to the Data Factory section.
-
+     
      <img width="219" alt="image" src="https://github.com/user-attachments/assets/be07d64c-5adc-4a60-970b-76dee9020ddf">
 
   2. **Create a New Dataflow**: In Data Factory, create a new dataflow and select the option to add a new data source. This allows you to ingest, prepare, and transform data

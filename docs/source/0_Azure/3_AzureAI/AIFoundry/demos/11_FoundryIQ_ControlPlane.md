@@ -1,4 +1,4 @@
-﻿# MSFT Foundry IQ \& Control Plane - Overview
+# MSFT Foundry IQ \& Control Plane - Overview 
 
 Costa Rica
 
@@ -30,7 +30,7 @@ Last updated: 2026-01-29
 
 > Microsoft now calls this experience **Foundry governance**. Coverage and enforcement vary by workload and configuration; integrations such as Purview and Defender are not universally required or automatically enabled. See the [current governance overview](https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview).
 
-> The Control Plane is the central management layer that governs how your AI agents operate across an enterprise. It does not execute model inference (thatâ€™s the data plane); instead, it provides visibility, governance, and orchestration for everything running in the data plane.
+> The Control Plane is the central management layer that governs how your AI agents operate across an enterprise. It does not execute model inference (that’s the data plane); instead, it provides visibility, governance, and orchestration for everything running in the data plane.
 > `Think of it as mission control for your AI ecosystem, where you set policies, monitor performance, and enforce compliance across thousands of agents.` Click here to read more about [Azure control plane and data plane](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/control-plane-and-data-plane), and [Microsoft Foundry architecture
 ](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/architecture?view=foundry-classic)
 
@@ -51,7 +51,7 @@ Based on [What is the Microsoft Foundry Control Plane?](https://learn.microsoft.
 > Control Plane ~ Management Layer: `E.g: Air Traffic Control, sets flight paths, monitors planes, enforces rules.`
 > - Purpose: Governs, orchestrates, and monitors operations across your AI ecosystem.
 > - Activities: Policy enforcement, lifecycle management, observability, security, compliance. <br/>
->
+>   
 > Data Plane ~ Execution Layer:  `E.g: The Airplanes, they fly and carry passengers (data/tasks).`
 > - Purpose: Runs the actual workloads (model inference, data processing, agent actions).
 > - Activities: Executes prompts, retrieves data, performs reasoning tasks.
@@ -70,7 +70,7 @@ Based on [What is the Microsoft Foundry Control Plane?](https://learn.microsoft.
 | -------------------------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
 | **Unified Data Access**                | Connects supported knowledge sources, including selected indexed and remote sources.   | An agent retrieves relevant content from configured sources.       |
 | **Automated Indexing & Vectorization** | Can process supported indexed sources after configuration.     | Configure indexing and embeddings for supported document sources.             |
-| **Advanced Query Planning**            | Breaks down complex queries into multi-step retrieval tasks.           | A compliance agent queries â€œlatest GDPR policy impact on EU marketingâ€ across multiple sources. |
+| **Advanced Query Planning**            | Breaks down complex queries into multi-step retrieval tasks.           | A compliance agent queries “latest GDPR policy impact on EU marketing” across multiple sources. |
 | **Secure Retrieval**                   | Supports permission-aware retrieval and sensitivity labels for applicable sources and configurations. | Configure and test authorization before exposing sensitive content.                     |
 | **Multimodal RAG**                     | Supports text, tables, and structured data for richer grounding.       | AI assistant combines text from policy docs and tables from Excel for a complete answer.        |
 

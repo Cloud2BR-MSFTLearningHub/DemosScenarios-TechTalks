@@ -1,4 +1,4 @@
-﻿# Passing Parameters to a Notebook from a Pipeline - Quick Guide
+# Passing Parameters to a Notebook from a Pipeline - Quick Guide
 
 Costa Rica
 
@@ -87,7 +87,7 @@ Last updated: 2026-01-29
       2. **Select an Existing Pipeline**: If you already have a pipeline, select it from the list of available pipelines.
 
             <img width="550" alt="image" src="https://github.com/user-attachments/assets/10037c04-2608-418c-9d26-cf1dafa5835c" />
-
+      
             <img width="550" alt="image" src="https://github.com/user-attachments/assets/f99bdef2-25ac-474b-b164-90366696694a" />
 
 4. Configure the Notebook Activity

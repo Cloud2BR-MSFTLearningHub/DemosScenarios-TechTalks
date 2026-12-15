@@ -1,4 +1,4 @@
-﻿# Free Trial Capacity
+# Free Trial Capacity 
 
 Costa Rica
 
@@ -19,7 +19,7 @@ Last updated: 2026-01-29
 - [Roles in workspaces in Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/get-started/roles-workspaces)
 - [Plan your capacity size](https://learn.microsoft.com/en-us/fabric/enterprise/plan-capacity)
 - [What's new and planned in Microsoft Fabric?](https://learn.microsoft.com/en-us/fabric/release-plan/overview)
-- [Fabric Capacities â€“ Everything you need to know about whatâ€™s new and whatâ€™s coming](https://blog.fabric.microsoft.com/en-us/blog/fabric-capacities-everything-you-need-to-know-about-whats-new-and-whats-coming)
+- [Fabric Capacities – Everything you need to know about what’s new and what’s coming](https://blog.fabric.microsoft.com/en-us/blog/fabric-capacities-everything-you-need-to-know-about-whats-new-and-whats-coming)
 - [Securing Microsoft Fabric: User Authentication & Authorization Guidelines](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/securing-microsoft-fabric-user-authentication-amp-authorization/ba-p/4210273)
 - [Building Common Data Architectures with OneLake in Microsoft Fabric](https://blog.fabric.microsoft.com/en-us/blog/building-common-data-architectures-with-onelake-in-microsoft-fabric/)
 - [Workspace roles in Lakehouse](https://learn.microsoft.com/en-us/fabric/data-engineering/workspace-roles-lakehouse)
@@ -37,7 +37,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+## Overview 
 
 > When you sign up for a `Microsoft Fabric trial`, you get access to the Fabric product workloads and resources for `60 days`.
 
@@ -67,22 +67,22 @@ https://github.com/user-attachments/assets/ff37f30a-7217-4b7e-9f35-d7ada27a5bd9
 | Contributor | Create/modify content, limited sharing capabilities                         |
 | Viewer      | View/read content, no modification capabilities                             |
 
-## How to extend trial period
+## How to extend trial period 
 
 > [!NOTE]
-> - If you are an existing customer, please create a support request to ask for an extension so your assigned team can collaborate with the support team to extend your trial period. Provide your trial capacity ID and explain the reason for the extension. You can find your trial capacity ID in the Account Manager under Trial status. <br/>
-> - If you a `new customer`, Contact the [Microsoft Sales Team](https://azure.microsoft.com/en-us/contact/#contact-sales) so they can engage with you and provide the best service. <br/>
+> - If you are an existing customer, please create a support request to ask for an extension so your assigned team can collaborate with the support team to extend your trial period. Provide your trial capacity ID and explain the reason for the extension. You can find your trial capacity ID in the Account Manager under Trial status. <br/> 
+> - If you a `new customer`, Contact the [Microsoft Sales Team](https://azure.microsoft.com/en-us/contact/#contact-sales) so they can engage with you and provide the best service. <br/> 
 
 - Under `settings`, go to `Admin portal`:
-
+  
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/3feb7a7b-8402-4810-a5f3-31488e0427a2">
 
-- Click on `Capacity settings`, select the âš™ï¸, and copy the `Capacity ID`:
+- Click on `Capacity settings`, select the ⚙️, and copy the `Capacity ID`:
 
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/a2defd0e-9068-4b08-8117-d59cb1563a90">
 
 
-- Select âš™ï¸, and click on `Get Microsoft help`:
+- Select ⚙️, and click on `Get Microsoft help`:
 
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/77aef4a9-04ba-4194-91b8-b75c4bd2aedf">
 
@@ -105,7 +105,7 @@ https://github.com/user-attachments/assets/ff37f30a-7217-4b7e-9f35-d7ada27a5bd9
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/69d02457-b9f6-4c4b-ac1c-b23c29566381">
 
 > [!NOTE]
-> If their trial period is extended without any action or request from the user, it is due to the Microsoft account team responsible for your company, as they are managing the request with the support team. <br/>
+> If their trial period is extended without any action or request from the user, it is due to the Microsoft account team responsible for your company, as they are managing the request with the support team. <br/> 
 
 ## How to reassign a license to a workspace
 
@@ -123,7 +123,7 @@ https://github.com/user-attachments/assets/ff37f30a-7217-4b7e-9f35-d7ada27a5bd9
 
 > Now imagine you have multiple workspaces that you need to reassign to the same license type:
 
-- Select âš™ï¸, click on `Admin portal`:
+- Select ⚙️, click on `Admin portal`:
 
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/d3f999aa-1da4-4682-baea-bcfa51b5a5eb">
 
