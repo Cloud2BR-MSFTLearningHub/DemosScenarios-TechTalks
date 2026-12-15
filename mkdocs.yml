@@ -63,6 +63,7 @@ nav:
       - Analytics and Fabric: analytics-and-fabric.md
       - AI and machine learning: azure-ai-and-machine-learning.md
       - Operations, protection, and apps: azure-operations-and-apps.md
+      - Microsoft Cloud PKI overview: source/0_Azure/5_DataProtectionMng/demos/6_MicrosoftCloudPKI.md
   - Microsoft cloud business apps:
       - Microsoft 365 and Dynamics 365: microsoft-365-and-dynamics.md
       - Microsoft 365 Developer Program: source/1_M365/DeveloperProgram/README.md
