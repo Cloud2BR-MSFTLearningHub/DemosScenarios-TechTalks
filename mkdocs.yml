@@ -65,6 +65,8 @@ nav:
       - Operations, protection, and apps: azure-operations-and-apps.md
   - Microsoft cloud business apps:
       - Microsoft 365 and Dynamics 365: microsoft-365-and-dynamics.md
+      - Microsoft 365 Developer Program: source/1_M365/DeveloperProgram/README.md
+      - Microsoft 365 Visual Studio sandbox: source/1_M365/DeveloperProgram/0_Microsoft365-Developer-Program-Visual-Studio.md
       - Power Platform and Copilot Studio: power-platform-and-copilot.md
       - Copilot Studio publishing and rollback: source/3_PowerPlatform/2_CopilotStudio/3_publish-refresh-rollback.md
   - Marketplace:
