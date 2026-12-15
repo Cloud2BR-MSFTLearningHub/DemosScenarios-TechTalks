@@ -1,4 +1,4 @@
-# Visual Studio 2015 license review
+﻿# Visual Studio 2015 license review
 
 > **Purpose:** Help a partner or customer prepare for a review when they ask whether a Visual Studio 2015 license can still be reviewed or used today.
 
@@ -19,7 +19,7 @@ An old purchase does not automatically disappear, but an expired subscription ma
   <img src="./images/visual-studio-2015-review-flow.png" alt="Visual Studio 2015 license review decision flow" width="900">
 </p>
 
-*Figure 1 — Start with purchase evidence, then validate the channel, user, rights, and outcome.*
+*Figure 1 â€” Start with purchase evidence, then validate the channel, user, rights, and outcome.*
 
 ## Today: review steps
 
@@ -53,7 +53,7 @@ For EA and Volume Licensing customers, use the agreement, line-item evidence, Pr
   <img src="./images/visual-studio-2015-csp-vs-ea.png" alt="CSP versus EA Visual Studio 2015 review paths" width="900">
 </p>
 
-*Figure 2 — CSP and EA use different entitlement and key-review paths.*
+*Figure 2 â€” CSP and EA use different entitlement and key-review paths.*
 
 ### 3. Determine perpetual IDE rights
 
@@ -126,7 +126,7 @@ Continuing to use 2015 should be based on valid perpetual rights or a valid stan
   <img src="./images/visual-studio-2015-evidence-checklist.png" alt="Visual Studio 2015 customer evidence checklist" width="900">
 </p>
 
-*Figure 3 — Use this evidence checklist to prepare the customer conversation.*
+*Figure 3 â€” Use this evidence checklist to prepare the customer conversation.*
 
 - [ ] Identify entitlement by SKU, edition, agreement, and purchase date.
 - [ ] Identify the channel: CSP, EA, retail, Marketplace, or Microsoft Store.
@@ -168,7 +168,8 @@ Other users: 2 contractors require separate named-user review
 Action: Validate EA line item and key; confirm activation history; determine install scope
 ```
 
-## References
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Visual Studio Licensing Guidance](https://www.microsoft.com/licensing/guidance/Visual-Studio)
 - [Visual Studio Pricing: Compare Subscription Plans & Costs](https://visualstudio.microsoft.com/vs/pricing/?tab=paid-subscriptions)
@@ -179,3 +180,5 @@ Action: Validate EA line item and key; confirm activation history; determine ins
 - [Sell on-premises software through CSP](https://learn.microsoft.com/en-us/partner-center/customers/csp-on-premises-software)
 - [Microsoft Licensing Resources and Documents](https://www.microsoft.com/licensing/docs)
 - [Visual Studio licenses and EULA directory](https://aka.ms/VisualStudioLicenses)
+
+</details>

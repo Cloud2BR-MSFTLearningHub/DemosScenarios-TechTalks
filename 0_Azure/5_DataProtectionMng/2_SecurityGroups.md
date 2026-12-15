@@ -1,4 +1,4 @@
-# Azure Security Groups - Overview 
+﻿# Azure Security Groups - Overview 
 
 Costa Rica
 
@@ -9,7 +9,8 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 <details>
 <summary><b>Table of Wiki </b> (Click to expand)</summary>
@@ -21,8 +22,7 @@ Last updated: 2026-01-29
 
 </details>
 
-
-## Creating a Network Security Group (NSG) in Azure
+</details>## Creating a Network Security Group (NSG) in Azure
 
 > A Network Security Group (NSG) in Azure acts as a `virtual firewall to control inbound and outbound traffic to Azure resources`
 

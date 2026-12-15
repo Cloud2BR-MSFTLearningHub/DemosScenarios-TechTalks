@@ -1,4 +1,4 @@
-# Azure SQL Database - Overview
+﻿# Azure SQL Database - Overview
 
 Costa Rica
 
@@ -11,7 +11,8 @@ Last updated: 2026-01-29
 
 > Azure SQL Database is a relational database-as-a-service (DBaaS) that supports both standalone databases and elastic pools. It uses the latest stable version of the SQL Server Database Engine and offers features like T-SQL commands for creating tables, bulk loading data, and querying data
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>
@@ -33,7 +34,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview
+</details>## Overview
 
 | Topic                        | Description                                                                                                                                                                                                 |
 |------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

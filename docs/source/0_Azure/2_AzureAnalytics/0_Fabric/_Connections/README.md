@@ -1,4 +1,4 @@
-# Data Extraction & Storage
+﻿# Data Extraction & Storage
 
 Costa Rica
 
@@ -8,7 +8,8 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Security in Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/security/security-overview)
 - [Microsoft Fabric end-to-end security scenario](https://learn.microsoft.com/en-us/fabric/security/security-scenario)
@@ -21,7 +22,7 @@ Last updated: 2026-01-29
 | Scalability            | Handles large-scale data operations efficiently|
 | Security               | Ensures data security and compliance           |
 
-## Data Extraction & Storage Capabilities
+</details>## Data Extraction & Storage Capabilities
 
 ```mermaid
 graph LR

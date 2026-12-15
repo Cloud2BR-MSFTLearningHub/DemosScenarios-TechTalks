@@ -1,4 +1,4 @@
-# Arc SQL Server - Overview 
+﻿# Arc SQL Server - Overview 
 
 Costa Rica
 
@@ -9,7 +9,8 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 <details>
 <summary><b>Table of Wiki </b> (Click to expand)</summary>
@@ -28,7 +29,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview 
+</details>## Overview 
 
 > Once Azure Arc is connected, you can manage your SQL Server instances from the Azure portal, allowing you to view detailed inventory, run cross-SQL Server queries, and optimize configurations based on best practices
 

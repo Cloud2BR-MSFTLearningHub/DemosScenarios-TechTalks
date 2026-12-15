@@ -1,4 +1,4 @@
-# Connecting Microsoft Fabric to Azure HDI Platform
+﻿# Connecting Microsoft Fabric to Azure HDI Platform
 
 Costa Rica
 
@@ -8,15 +8,16 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Transform data by running an Azure HDInsight activity](https://learn.microsoft.com/en-us/fabric/data-factory/azure-hdinsight-activity)
 
 > Prerequisites: 
 >  1. **Install On-Premises Data Gateway**: Ensure you have an on-premises data gateway installed and configured. <br/>
->  2. **Install HDI Client**: Ensure the HDI client is installed on the machine running the on-premises data gateway. 
+>  2. **Install HDI Client**: Ensure the HDI client is installed on the machine running the on-premises data gateway.
 
-## How to
+</details>## How to
 
 ```mermaid
 graph LR
@@ -39,7 +40,7 @@ graph LR
    <img width="200" alt="image" src="https://github.com/user-attachments/assets/c722730e-b104-4577-ad44-d6e595026e0b">
 
 2. **Create a New Data Pipeline**:
-    - Click on the “Create pipeline” button.
+    - Click on the â€œCreate pipelineâ€ button.
       
       <img width="400" alt="image" src="https://github.com/user-attachments/assets/8f5048f1-4ffc-43af-8150-caa768afd620"> <br/>
 

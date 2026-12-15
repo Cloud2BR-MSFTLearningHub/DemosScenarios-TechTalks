@@ -1,4 +1,4 @@
-# How to Purchase Claude through Azure Marketplace
+﻿# How to Purchase Claude through Azure Marketplace
 
 Atlanta, USA
 
@@ -73,13 +73,15 @@ See [discounts and Azure Marketplace private offers](https://learn.microsoft.com
 
 For the current details, see [where to view Claude pricing, usage, and cost](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing#where-to-view-claude-pricing-usage-and-cost).
 
-## References
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Available Claude models in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models#available-claude-models)
 - [Subscribing to a Claude offer in Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing#subscribing-to-a-claude-offer-in-foundry)
 - [Claude consumption units billing in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing)
 - [Claude pricing](https://aka.ms/ccu-pricing)
 
+</details>
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1494-limegreen" alt="Total views">

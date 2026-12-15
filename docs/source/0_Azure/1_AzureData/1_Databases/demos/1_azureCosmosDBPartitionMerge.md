@@ -1,4 +1,4 @@
-# Azure Cosmos DB Partition Merge: Overview 
+﻿# Azure Cosmos DB Partition Merge: Overview 
 
 Costa Rica
 
@@ -9,7 +9,8 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Merge partitions in Azure Cosmos DB (preview)](https://learn.microsoft.com/en-us/azure/cosmos-db/merge?tabs=azure-powershell%2Cnosql)
 - [Redistribute throughput across partitions (preview)](https://learn.microsoft.com/en-us/azure/cosmos-db/nosql/distribute-throughput-across-partitions?tabs=azure-powershell%2Cnosql)
@@ -21,8 +22,7 @@ Last updated: 2026-01-29
 - [An Introduction to the new Data Migration Tool for Azure Cosmos DB](https://learn.microsoft.com/en-us/shows/azure-cosmos-db-conf-2023/an-introduction-to-the-new-data-migration-tool-for-azure-cosmos-db)
 - [Live Migrate Azure Cosmos DB SQL API Containers data with Spark Connector and Azure Databricks](https://github.com/Azure/azure-sdk-for-java/tree/main/sdk/cosmos/azure-cosmos-spark_3_2-12/Samples/DatabricksLiveContainerMigration)
 
-
-## Requirements 
+</details>## Requirements 
 
 To be eligible for the partition merge preview in Azure Cosmos DB, your account must meet the following criteria:
 
@@ -138,7 +138,7 @@ Workaround - Create a New Account with Periodic Backups:
      - Once the migration is complete, verify that all data has been correctly transferred to the target database.
      - Ensure that the data structure and configurations are intact.
 - Step 6: Update Applications
-  1. **Update Connection Strings**: Update your application’s connection strings to point to the new Cosmos DB account.
+  1. **Update Connection Strings**: Update your applicationâ€™s connection strings to point to the new Cosmos DB account.
   2. **Test Applications**: Run tests to ensure that your applications are functioning correctly with the new database.
 
 ### Using Azure Data Factory
@@ -175,7 +175,7 @@ Workaround - Create a New Account with Periodic Backups:
      ```
      com.azure.cosmos.spark:azure-cosmos-spark_3_2-12:<version>
      ```
-3. **Configure the Spark Session**: Configure your Spark session to use the Azure Cosmos DB Spark connector. Here’s an example configuration:
+3. **Configure the Spark Session**: Configure your Spark session to use the Azure Cosmos DB Spark connector. Hereâ€™s an example configuration:
      ```scala
      import com.azure.cosmos.spark._
      import org.apache.spark.sql.SparkSession

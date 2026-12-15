@@ -1,4 +1,4 @@
-# Parsing XML files in Power Query - Overview 
+﻿# Parsing XML files in Power Query - Overview 
 
 Costa Rica
 
@@ -10,7 +10,8 @@ Last updated: 2026-01-29
 
 > Parsing an XML file and converting it into columns and rows using Microsoft Fabric's Data Factory
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 <details>
 <summary><b>List of References </b> (Click to expand)</summary>
@@ -20,8 +21,7 @@ Last updated: 2026-01-29
 
 </details>
 
-
-## Content 
+</details>## Content 
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>

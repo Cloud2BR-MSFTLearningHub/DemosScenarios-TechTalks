@@ -1,4 +1,4 @@
-# Microsoft Marketplace - Overview
+﻿# Microsoft Marketplace - Overview
 
 Costa Rica
 
@@ -31,7 +31,8 @@ Microsoft Marketplace brings together Microsoft and partner offers that customer
 - Discuss consumption-based billing, cost visibility, applicable commitments, and private offers.
 - Validate deployment, data handling, support, and governance requirements before production use.
 
-## References
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Azure Marketplace](https://marketplace.microsoft.com/)
 - [Claude models in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models)
@@ -40,6 +41,7 @@ Microsoft Marketplace brings together Microsoft and partner offers that customer
 > [!IMPORTANT]
 > These notes are a learning guide. Confirm current offer terms, eligibility, pricing, availability, and deployment requirements in the official documentation and with your account team.
 
+</details>
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1494-limegreen" alt="Total views">

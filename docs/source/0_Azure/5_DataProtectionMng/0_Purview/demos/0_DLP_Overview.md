@@ -1,4 +1,4 @@
-# Data Loss Prevention (DLP) in Azure Purview - Overview
+﻿# Data Loss Prevention (DLP) in Azure Purview - Overview
 
 Costa Rica
 
@@ -9,7 +9,9 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
+
 - [Learn about data loss prevention](https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp)
 - [Get started with collecting files that match data loss prevention policies from devices](https://learn.microsoft.com/en-us/purview/dlp-copy-matched-items-get-started?tabs=purview-portal%2Cpurview)
 - [Learn about Endpoint data loss prevention](https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about)
@@ -25,7 +27,7 @@ Last updated: 2026-01-29
 - [Connector classification - Power Platform](https://learn.microsoft.com/en-us/power-platform/admin/dlp-connector-classification)
 - [DLP for custom connectors](https://learn.microsoft.com/en-us/power-platform/admin/dlp-custom-connector-parity)
 
-## Boundaries of DLP without Microsoft Purview
+</details>## Boundaries of DLP without Microsoft Purview
 
 > Data Loss Prevention (DLP) without Microsoft Purview can still be effective, but it has some limitations compared to the comprehensive features offered by Purview.
 

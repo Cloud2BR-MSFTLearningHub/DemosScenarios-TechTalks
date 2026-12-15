@@ -1,4 +1,4 @@
-# Microsoft Fabric: Power Bi How to Manage Accesss - Overview 
+﻿# Microsoft Fabric: Power Bi How to Manage Accesss - Overview 
 
 Costa Rica
 
@@ -8,7 +8,8 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-## References 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 <details>
 <summary><b>Table of References </b> (Click to expand)</summary>
@@ -19,8 +20,7 @@ Last updated: 2026-01-29
   
 </details>
 
-
-## Overview 
+</details>## Overview 
 
 > Power BI offers a comprehensive suite of analytics tools for organizational insights. You can connect to hundreds of data sources, simplifies data preparation, and facilitates ad hoc analysis. Power BI allows you to produce beautiful reports, then publish them for your organization to consume on the web and across mobile devices.
 

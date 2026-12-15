@@ -1,4 +1,4 @@
-# Fabric Copilot Power Bi - Demo
+﻿# Fabric Copilot Power Bi - Demo
 
 Costa Rica
 
@@ -12,13 +12,14 @@ Last updated: 2026-01-29
 >  - **Admin Account**: Ensure you have admin privileges in Microsoft Fabric.
 >  - **Licenses**: You need a paid Fabric capacity (F64 or higher) or Power BI Premium capacity (P1 or higher).
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Enable Copilot in Fabric - Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/get-started/copilot-enable-fabric)
 - [Enable Fabric Copilot for Power BI - Power BI](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-enable-power-bi)
 - [How to enable Copilot in Fabric for Everyone](https://blog.fabric.microsoft.com/en-us/blog/how-to-enable-copilot-in-fabric-for-everyone-2/)
 
-## How to 
+</details>## How to 
 
 ### Tenant configuration 
 

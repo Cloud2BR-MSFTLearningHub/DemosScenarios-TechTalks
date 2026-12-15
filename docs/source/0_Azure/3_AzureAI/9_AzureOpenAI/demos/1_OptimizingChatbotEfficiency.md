@@ -1,4 +1,4 @@
-# Optimizing Chatbot Efficiency
+﻿# Optimizing Chatbot Efficiency
 
 Costa Rica
 
@@ -65,13 +65,13 @@ Last updated: 2026-01-29
 > Store and manage conversation context on the server. The application retrieves and sends the relevant context along with the latest message; storing it does not automatically make it available to the model.
 
 - Set Up a Server: To store the conversation context. This can be done using a web server with a database.
-- Store Conversation Context: When a user sends a message, store the conversation context in a database. This context can include the user’s previous messages, the bot’s responses, and any other relevant information.
+- Store Conversation Context: When a user sends a message, store the conversation context in a database. This context can include the userâ€™s previous messages, the botâ€™s responses, and any other relevant information.
 - Retrieve Context: When a new message is received, retrieve the stored context from the database. Combine this context with the new user message to form the prompt for the model.
-- Update Context: After generating a response, update the stored context with the new user message and the bot’s response.
+- Update Context: After generating a response, update the stored context with the new user message and the botâ€™s response.
 
 ### Example
 
-> Here’s a simplified example using Python and a database like Azure SQL. See the [Azure SQL Python quickstart](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-python-quickstart?view=azuresql&tabs=windows%2Csql-auth#add-code-to-connect-to-azure-sql-database). Azure OpenAI On Your Data retired on October 14, 2026; see Microsoft's [migration guidance and alternatives](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/use-your-data).
+> Hereâ€™s a simplified example using Python and a database like Azure SQL. See the [Azure SQL Python quickstart](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-python-quickstart?view=azuresql&tabs=windows%2Csql-auth#add-code-to-connect-to-azure-sql-database). Azure OpenAI On Your Data retired on October 14, 2026; see Microsoft's [migration guidance and alternatives](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/use-your-data).
 
 > This is a minimal illustration, not production-ready conversation storage. Authenticate and authorize each user, isolate tenants and conversations, prevent concurrent updates from overwriting one another, define retention and deletion, and use managed identity or a secure secret store instead of embedding credentials.
 
@@ -190,7 +190,8 @@ store_context(user_id, new_context)
 - To enhance context management, consider truncating older parts of the conversation, summarizing previous discussions, and using tokens effectively to manage prompt size.
 - For security and privacy, ensure the stored context is secure and adheres to privacy laws by encrypting sensitive data, implementing access controls, and ensuring compliance with data protection regulations like GDPR and CCPA.
 
-## Wiki
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Create and deploy an Azure OpenAI Service resource](https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/create-resource?pivots=web-portal)
 - [Quickstart: Get started generating text using Azure OpenAI Service](https://learn.microsoft.com/en-us/azure/ai-services/openai/quickstart?tabs=command-line%2Cpython-new&pivots=programming-language-python)
@@ -206,6 +207,7 @@ store_context(user_id, new_context)
 
 - [Strategies for Optimizing High-Volume Token Usage with Azure OpenAI](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/strategies-for-optimizing-high-volume-token-usage-with-azure/ba-p/4007751)
 
+</details>
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

@@ -1,4 +1,4 @@
-# Copilot Studio publish, refresh, versions, and rollback
+﻿# Copilot Studio publish, refresh, versions, and rollback
 
 **Purpose:** Explain why publishing again creates a new published version even
 when no visible content changed, what users see in each connected channel, and
@@ -136,10 +136,13 @@ owner and change-management process.
 - [ ] Back up the current production state before rollback.
 - [ ] Publish and validate the restored agent in each channel.
 
-## References
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Key concepts - Publish and deploy your agent](https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-fundamentals-publish-channels)
 - [Publish an agent](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/publication-publish-agent)
 - [Export and import agents using solutions](https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-solutions-import-export)
 - [View the history of a solution](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/solution-history)
 - [How to update the version number of an agent](https://community.powerplatform.com/forums/thread/details/?threadid=7bfd5d6c-f329-f011-8c4e-7c1e520dbb77)
+
+</details>

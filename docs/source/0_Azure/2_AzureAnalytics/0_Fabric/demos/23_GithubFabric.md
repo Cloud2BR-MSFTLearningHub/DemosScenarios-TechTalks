@@ -1,4 +1,4 @@
-# Integrating GitHub with Microsoft Fabric - Overview 
+﻿# Integrating GitHub with Microsoft Fabric - Overview 
 
 Costa Rica
 
@@ -9,7 +9,8 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 <details>
 <summary><b>Table of Wiki </b> (Click to expand)</summary>
@@ -23,7 +24,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Content
+</details>## Content
 
 <details>
 <summary><b>Table of Content </b> (Click to expand)</summary>

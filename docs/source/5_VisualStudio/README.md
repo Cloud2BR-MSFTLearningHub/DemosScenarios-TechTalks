@@ -1,4 +1,4 @@
-# Visual Studio
+﻿# Visual Studio
 
 Microsoft Visual Studio licensing resources and customer-review scenarios.
 
@@ -19,9 +19,11 @@ Microsoft Visual Studio licensing resources and customer-review scenarios.
 
 These notes are a learning guide and not a substitute for the Microsoft License Terms, Microsoft Product Terms, Product Use Rights, or advice from a qualified licensing professional. Rights can vary by purchase date, agreement, channel, edition, and customer terms.
 
-## References
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Visual Studio Licensing Guidance](https://www.microsoft.com/licensing/guidance/Visual-Studio)
 - [Visual Studio Pricing: Compare Subscription Plans & Costs](https://visualstudio.microsoft.com/vs/pricing/?tab=paid-subscriptions)
 - [Visual Studio 2015 Licensing White Paper](https://www.microsoft.com/en-us/download/details.aspx?id=13350)
 
+</details>

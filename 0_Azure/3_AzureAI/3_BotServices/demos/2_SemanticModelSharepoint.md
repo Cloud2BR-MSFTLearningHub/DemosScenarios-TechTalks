@@ -1,4 +1,4 @@
-# Accessing Semantic Model from Sharepoint 
+﻿# Accessing Semantic Model from Sharepoint 
 
 Costa Rica
 
@@ -10,7 +10,9 @@ Last updated: 2026-01-29
 
 > A semantic index is an `advanced framework used to organize, interpret, and retrieve information based on its meaning` rather than just keyword matching.
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
+
 - [Working with SharePoint sites in Microsoft Graph](https://learn.microsoft.com/en-us/graph/api/resources/sharepoint?view=graph-rest-beta)
 - [Microsoft Graph API for SharePoint Pages is now generally available](https://devblogs.microsoft.com/microsoft365dev/microsoft-graph-api-for-sharepoint-pages-is-now-generally-available/)
 - [Semantic Index for Copilot | Microsoft Learn](https://learn.microsoft.com/en-us/microsoftsearch/semantic-index-for-copilot)
@@ -22,7 +24,7 @@ Last updated: 2026-01-29
 - [How Microsoft 365 Copilot Can Work with Your External Data](https://techcommunity.microsoft.com/t5/microsoft-mechanics-blog/how-microsoft-365-copilot-can-work-with-your-external-data/ba-p/3937645)
 - [Semantic Link: OneLake Integrated Semantic Models | Microsoft Fabric](https://support.fabric.microsoft.com/en-us/blog/semantic-link-onelake-integrated-semantic-models?ft=All)
 
-## What is a Semantic Index?
+</details>## What is a Semantic Index?
 
 | Feature                  | Description                                                                                                                |
 |--------------------------|----------------------------------------------------------------------------------------------------------------------------|
@@ -43,7 +45,7 @@ Last updated: 2026-01-29
 | Category       | Information                                                                                                                                                                                                 |
 |----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Benefits       | - **Improved Search Results**: Provides more accurate and contextually relevant search results.<br/> - **Personalization**: Tailors search results based on individual user interactions and preferences.<br/> - **Efficiency**: Helps users find the information they need more quickly and efficiently.<br/> - **Intelligent Summarization**: Can generate summaries of lengthy documents by understanding core themes and key points.<br/> - **Context-Aware Assistance**: Offers contextually relevant suggestions and recommendations when drafting documents, emails, or presentations. |
-| How it Works   | - **Content Categorization**: Categorizes and tags content based on themes, topics, and entities, creating a structured representation of the information.<br/> - **Relationship Mapping**: Maps relationships between different pieces of information, linking related documents, emails, and other data based on their content and context.<br/> - **Continuous Learning**: Utilizes machine learning algorithms to continuously learn from user interactions and feedback, improving its accuracy and relevance over time.<br/> - **Integration with Microsoft Graph**: Generated from content in Microsoft Graph, which includes data from SharePoint Online.<br/> - **Enhanced Search**: Supports enhanced search experiences by allowing users to find relevant content based on keywords, personal preferences, and social connections.<br/> - **Security and Compliance**: Respects organizational boundaries and is built on Microsoft’s comprehensive approach to security, compliance, and privacy. |
+| How it Works   | - **Content Categorization**: Categorizes and tags content based on themes, topics, and entities, creating a structured representation of the information.<br/> - **Relationship Mapping**: Maps relationships between different pieces of information, linking related documents, emails, and other data based on their content and context.<br/> - **Continuous Learning**: Utilizes machine learning algorithms to continuously learn from user interactions and feedback, improving its accuracy and relevance over time.<br/> - **Integration with Microsoft Graph**: Generated from content in Microsoft Graph, which includes data from SharePoint Online.<br/> - **Enhanced Search**: Supports enhanced search experiences by allowing users to find relevant content based on keywords, personal preferences, and social connections.<br/> - **Security and Compliance**: Respects organizational boundaries and is built on Microsoftâ€™s comprehensive approach to security, compliance, and privacy. |
 | Applications   | - **Enhanced Search Engines**: Used in search engines to provide more relevant results based on user queries.<br/> - **AI Assistants**: Powers AI assistants like Microsoft Copilot to understand and respond to user queries more effectively.<br/> - **Data Analysis**: Helps in organizing and analyzing large volumes of data by understanding the relationships and context within the data. |
 
 ## How to build the Semantic Model from Sharepoint 

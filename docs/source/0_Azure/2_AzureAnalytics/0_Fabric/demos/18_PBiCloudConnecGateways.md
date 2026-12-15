@@ -1,4 +1,4 @@
-# Power Bi: Cloud Connections & Gateways
+﻿# Power Bi: Cloud Connections & Gateways
 
 Costa Rica
 
@@ -8,7 +8,8 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 <details>
 <summary><b>Table of Wiki</b> (Click to expand)</summary>
@@ -28,7 +29,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Content 
+</details>## Content 
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>
@@ -84,7 +85,7 @@ Managing cloud connections in Power BI, below you can find differences between p
 
 Steps: 
 - Go to [Power Bi](https://app.powerbi.com/)
-- Click on ⚙️, and go to `Manage connections and gateways`
+- Click on âš™ï¸, and go to `Manage connections and gateways`
 
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/248c9c85-2a86-426e-b5dd-d30ec715c52c">
 
@@ -105,7 +106,7 @@ Steps:
 
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/a38641f4-4139-429a-9f8e-81de965ddc0d">
 
-- Another way go to that view og assign the connection, you can click on ⚙️, and go to `Power Bi Settings`. Search for your semantic models, and the `Gateway and cloud connections`:
+- Another way go to that view og assign the connection, you can click on âš™ï¸, and go to `Power Bi Settings`. Search for your semantic models, and the `Gateway and cloud connections`:
 
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/549fd9e3-eed8-41cc-ad20-65887ae99838">
 
@@ -118,7 +119,7 @@ The admin monitoring workspace in Microsoft Fabric is designed for `administrato
 Steps to setup admin monitoring workspace:
 
 - Go to [Power Bi](https://app.powerbi.com/)
-- Click on ⚙️, and go to `Admin portal`
+- Click on âš™ï¸, and go to `Admin portal`
 - Under `Usage metrics`, and go to `Open admin monitoring workspace`
   
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/fcf3adfa-ff37-488d-8bb0-165a6aa87a6d">
@@ -188,7 +189,7 @@ Connection Roles:
 Steps to Manage Gateway and Connection Roles:
 
 - Go to [Power Bi/Fabric admin center](https://app.powerbi.com/)
-- Click on ⚙️, and go to `Manage Connections and Gateways`
+- Click on âš™ï¸, and go to `Manage Connections and Gateways`
 - Choose `Connections`, `On premises data gateway` or `Virtual Network data gateways`:
    
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/7c102a22-9040-4ba8-b17a-720c5dd88dd3">

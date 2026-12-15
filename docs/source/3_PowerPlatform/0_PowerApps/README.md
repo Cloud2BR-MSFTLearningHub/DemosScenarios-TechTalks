@@ -1,4 +1,4 @@
-# Microsoft Power Apps
+﻿# Microsoft Power Apps
 
 Costa Rica
 
@@ -12,10 +12,12 @@ Microsoft Power Apps is a suite of apps, services, and connectors, as well as a 
 
 `Using Power Apps, you can create three types of apps: canvas, model-driven, and portal.`
 
-## Wiki
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
+
 - [Learning Microsoft PowerApps (2019)](https://www.linkedin.com/learning/learning-microsoft-powerapps-2019/create-powerful-business-apps?u=2095204)
-  
-## Key Features
+
+</details>## Key Features
 - **Rapid Application Development**: Power Apps allows you to quickly build custom business apps that connect to your data stored either in the underlying data platform (Microsoft Dataverse) or in various online and on-premises data sources.
 - **Business Logic and Workflow Capabilities**: Apps built using Power Apps provide rich business logic and workflow capabilities to transform your manual business operations into digital, automated processes.
 - **Responsive Design**: Apps built using Power Apps have a responsive design and can run seamlessly in a browser and on mobile devices (phone or tablet).
@@ -29,10 +31,10 @@ Microsoft Power Apps is a suite of apps, services, and connectors, as well as a 
 - **Developers**: Developers are app makers who can write code to extend business app creation and customization.
 
 ## Functions 
-### `→ Date`
+### `â†’ Date`
 
 ```python 
-formatDateTime(utcNow(), 'MM-dd-yyyy')
+formatDateTime(utcNow(),Â 'MM-dd-yyyy')
 ```
 
 <!-- START BADGE -->

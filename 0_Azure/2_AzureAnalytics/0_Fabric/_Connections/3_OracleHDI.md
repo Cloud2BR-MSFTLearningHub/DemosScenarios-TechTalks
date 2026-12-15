@@ -1,4 +1,4 @@
-# Connecting Microsoft Fabric to Oracle HDI 
+﻿# Connecting Microsoft Fabric to Oracle HDI 
 
 Costa Rica
 
@@ -10,7 +10,9 @@ Last updated: 2026-01-29
 
 > Oracle Health Data Intelligence (HDI), formerly known as HealtheIntent, is a modular suite of cloud applications, services, and analytics. It enables healthcare and government stakeholders to use data from across the healthcare ecosystem to advance patient health, improve care delivery, and drive operational efficiency.
 
-## Wiki
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
+
 - [API Access and Fees and Registering an App](https://www.oracle.com/health/developer/api/)
 - [Healthcare Analytics Data Integration Documentation](https://docs.oracle.com/en/industries/health-sciences/analytics-data-integration/index.html)
 - [Hospital Use of APIs to Enable Data Sharing Between EHRs and Apps](https://www.healthit.gov/data/data-briefs/hospital-use-apis-enable-data-sharing-between-ehrs-and-apps)
@@ -27,7 +29,7 @@ Last updated: 2026-01-29
 >     - **Oracle Client**: Ensure the Oracle Client is installed on the machine running the on-premises data gateway.
 >     - **Microsoft Fabric**: Set up Microsoft Fabric and ensure you have the necessary permissions to create and manage data pipelines.
 
-## How to 
+</details>## How to 
 
 > **Set Up Data Gateway**: If your Oracle database is on-premises, configure the on-premises data gateway to facilitate the connection.
 

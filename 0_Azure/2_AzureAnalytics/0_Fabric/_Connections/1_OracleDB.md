@@ -1,4 +1,4 @@
-# Connecting Microsoft Fabric to Oracle Database
+﻿# Connecting Microsoft Fabric to Oracle Database
 
 Costa Rica
 
@@ -8,7 +8,8 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Set up your Oracle database connection](https://learn.microsoft.com/en-us/fabric/data-factory/connector-oracle-database): This article outlines the steps to create an Oracle database connection in Microsoft Fabric. It includes details on supported authentication types, prerequisites, and how to set up your connection in a data pipeline.
 - [Oracle database connector overview](https://learn.microsoft.com/en-us/fabric/data-factory/connector-oracle-database#oracle-database-connector-overview): This provides an overview of the supported capabilities of the Oracle database connector in Microsoft Fabric, including support in data pipelines and the necessary prerequisites.
@@ -19,7 +20,7 @@ Last updated: 2026-01-29
 > 1. **Install On-Premises Data Gateway**: Ensure you have an on-premises data gateway installed and configured. <br/> 
 > 2. **Install Oracle Client for Microsoft Tools (OCMT)**: Download and install the 64-bit OCMT on the computer running the on-premises data gateway.
 
-## How to 
+</details>## How to 
 
 ```mermaid
 graph LR
@@ -46,7 +47,7 @@ graph LR
    <img width="200" alt="image" src="https://github.com/user-attachments/assets/c722730e-b104-4577-ad44-d6e595026e0b"> 
 
 2. **Create a New Data Pipeline**:
-    - Click on the “Create pipeline” button.
+    - Click on the â€œCreate pipelineâ€ button.
       
       <img width="400" alt="image" src="https://github.com/user-attachments/assets/8f5048f1-4ffc-43af-8150-caa768afd620"> <br/>
 

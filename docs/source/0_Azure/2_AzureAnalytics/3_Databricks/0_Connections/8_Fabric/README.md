@@ -1,4 +1,4 @@
-# Connecting to Azure Fabric
+﻿# Connecting to Azure Fabric
 
 Costa Rica
 
@@ -15,7 +15,9 @@ Last updated: 2026-01-29
 </div>
 <!-- END BADGE -->
 
-## Wiki
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
+
 - [Using Azure Databricks with Microsoft Fabric and OneLake](https://blog.fabric.microsoft.com/en-us/blog/using-azure-databricks-with-microsoft-fabric-and-onelake?ft=All:)
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/4806d8dc-5a64-4a68-bc03-28ebcf6b9672">
@@ -34,7 +36,7 @@ Last updated: 2026-01-29
 
 <img width="600" alt="image" src="https://microsoft.github.io/TechExcel-Fabric-with-Databricks-for-Data-Analytics/docs/media/instructions240153/ArchitectureDiagramMFADBNew.png">
 
-## How to Integrate Microsoft Fabric with Azure Databricks
+</details>## How to Integrate Microsoft Fabric with Azure Databricks
 
 ```mermaid
 graph TD

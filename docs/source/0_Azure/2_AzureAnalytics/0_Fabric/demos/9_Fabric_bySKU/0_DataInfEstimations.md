@@ -1,4 +1,4 @@
-# Fabric: Data Information Estimations - Overview  
+﻿# Fabric: Data Information Estimations - Overview  
 
 Costa Rica
 
@@ -9,7 +9,8 @@ Last updated: 2026-01-29
 ------------------------------------------
 
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 <details>
 <summary><b>Table of References </b> (Click to expand)</summary>
@@ -20,7 +21,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Content
+</details>## Content
 
 <details>
 <summary><b>Table of Contents </b> (Click to expand)</summary>

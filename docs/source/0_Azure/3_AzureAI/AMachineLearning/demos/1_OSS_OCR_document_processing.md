@@ -1,4 +1,4 @@
-# Open-Source Models for OCR and Document Processing in Azure
+﻿# Open-Source Models for OCR and Document Processing in Azure
 
 Costa Rica
 
@@ -11,7 +11,8 @@ Last updated: 2026-01-29
 
 > **Optical Character Recognition `(OCR)`** is a technology that converts different types of documents, such as scanned paper documents, PDFs, or images captured by a digital camera, into editable and searchable data. OCR is widely used to digitize printed texts so that they can be electronically edited, searched, and stored more compactly.
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [How to use Open Source foundation models curated by Azure Machine](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-use-foundation-models?view=azureml-api-2)
 - [Model Catalog and Collections](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-catalog?view=azureml-api-2)
@@ -20,7 +21,7 @@ Last updated: 2026-01-29
 - [Journey Series for Generative AI Application Architecture](https://techcommunity.microsoft.com/t5/educator-developer-blog/journey-series-for-generative-ai-application-architecture/ba-p/4065564)
 - [Automate document processing with AI Document Intelligence](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/automate-document-processing-azure-form-recognizer)
 
-## OSS Models 
+</details>## OSS Models 
 
 | **Model** | **Provider** | **Capabilities** |
 |-----------|--------------|------------------|

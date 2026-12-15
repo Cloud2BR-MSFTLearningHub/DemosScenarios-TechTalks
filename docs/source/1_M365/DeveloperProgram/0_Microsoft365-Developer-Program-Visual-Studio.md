@@ -1,4 +1,4 @@
-# Microsoft 365 Developer Program with a Visual Studio subscription
+﻿# Microsoft 365 Developer Program with a Visual Studio subscription
 
 Atlanta, USA
 
@@ -20,7 +20,7 @@ An eligible Visual Studio standard subscription can provide a Microsoft 365 E5 d
   <img src="./images/m365-developer-entry-paths.png" alt="Microsoft 365 Developer Sandbox Visual Studio entry paths" width="900">
 </p>
 
-*Figure 1 — Eligible standard subscriptions can activate the benefit or link an existing Developer Program sandbox.*
+*Figure 1 â€” Eligible standard subscriptions can activate the benefit or link an existing Developer Program sandbox.*
 
 ## Eligibility
 
@@ -57,7 +57,7 @@ Use the Visual Studio subscriber portal for the guided activation flow:
   <img src="./images/m365-developer-sandbox-activation.png" alt="Microsoft 365 E5 developer sandbox activation flow" width="900">
 </p>
 
-*Figure 2 — Activation and sandbox setup are separate steps.*
+*Figure 2 â€” Activation and sandbox setup are separate steps.*
 
 ## Joining directly and linking Visual Studio
 
@@ -106,7 +106,7 @@ If the Visual Studio subscription expires, is canceled, or is no longer assigned
   <img src="./images/m365-developer-subscription-lifecycle.png" alt="Microsoft 365 Visual Studio linked developer subscription lifecycle" width="900">
 </p>
 
-*Figure 3 — Qualification, linking, lifecycle, and retirement should be reviewed together.*
+*Figure 3 â€” Qualification, linking, lifecycle, and retirement should be reviewed together.*
 
 ## Important account limits
 
@@ -130,7 +130,8 @@ If the Visual Studio subscription expires, is canceled, or is no longer assigned
 - [ ] Check legacy-subscription retirement rules where applicable.
 - [ ] Validate add-ons and Copilot licensing separately.
 
-## References
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Activate Microsoft 365 developer subscriptions - Visual Studio Subscription](https://learn.microsoft.com/en-us/visualstudio/subscriptions/vs-m365)
 - [Join the Microsoft 365 Developer Program with a Visual Studio Professional or Enterprise subscription](https://learn.microsoft.com/en-us/office/developer-program/join-with-visual-studio)
@@ -138,6 +139,7 @@ If the Visual Studio subscription expires, is canceled, or is no longer assigned
 - [Microsoft 365 Developer Program FAQ](https://learn.microsoft.com/en-us/office/developer-program/office-365-developer-program-faq)
 - [Microsoft 365 Developer Program Terms and Conditions](https://learn.microsoft.com/en-us/office/developer-program/terms-and-conditions)
 
+</details>
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

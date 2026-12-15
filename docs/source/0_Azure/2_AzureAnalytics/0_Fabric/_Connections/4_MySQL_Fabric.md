@@ -1,4 +1,4 @@
-# MySQL and Fabric connection
+﻿# MySQL and Fabric connection
 
 Costa Rica
 
@@ -8,7 +8,8 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>
@@ -18,7 +19,7 @@ Last updated: 2026-01-29
   
 </details>
 
-## Overview 
+</details>## Overview 
 
 | **Deployment Type**            | **Suggested Connection Method**                                                                 | **Security Considerations**                                                                 |
 |--------------------------------|--------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|

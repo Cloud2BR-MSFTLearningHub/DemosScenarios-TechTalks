@@ -1,4 +1,4 @@
-# Microsoft Fabric SKU Helper - Ilustrative tool 
+﻿# Microsoft Fabric SKU Helper - Ilustrative tool 
 
 Costa Rica
 
@@ -24,11 +24,13 @@ Last updated: 2026-01-29
 - `LICENSE`: Contains the license information for the project.
 - `README.md`: Provides documentation about the project, including how to set it up and use it.
 
-## References 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Announcing New Recruitment for the Private Preview of Microsoft Fabric SKU Estimator](https://blog.fabric.microsoft.com/en-us/blog/announcing-new-recruitment-for-the-private-preview-of-microsoft-fabric-sku-estimator?ft=All)
 - [Announcing the Fabric Roadmap](https://blog.fabric.microsoft.com/en-us/blog/announcing-the-fabric-roadmap?ft=All)
 
+</details>
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

@@ -1,4 +1,4 @@
----
+﻿---
 name: repository-markdown-format
 description: Apply the repository Markdown and documentation formatting standard for demos, READMEs, headings, generated images, links, and badges.
 ---
@@ -7,34 +7,11 @@ description: Apply the repository Markdown and documentation formatting standard
 
 Use this format for Markdown demo pages and README updates in this repository.
 
-## Required page header
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
-Immediately after the main H1 title, use:
 
-```md
-Atlanta, USA
-
-[GitHub](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
-
-Last updated: 2026-01-29
-
-----------
-```
-
-For new pages, set `Last updated` to `2026-01-29` unless the repository owner explicitly requests another date.
-
-## Required content pattern
-
-- Start with a concise purpose statement.
-- Use descriptive H2 and H3 headings.
-- Add diagrams or screenshots when they explain a workflow.
-- Store page images in a local `images/` folder next to the demo.
-- Mirror user-facing source content in `docs/source/`.
-- Include official Microsoft references at the end.
-- Mark important caveats in a blockquote or admonition.
-- Use `<!-- START BADGE -->` and `<!-- END BADGE -->` exactly at the end of the page.
-
-## Required badge block
+</details>## Required badge block
 
 ```md
 <!-- START BADGE -->

@@ -1,4 +1,4 @@
-# Assistants Playground - Overview
+﻿# Assistants Playground - Overview
 
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
@@ -39,14 +39,15 @@ Microsoft documentation; do not assume that classic functionality or historical
 limits carry over unchanged. Assess data privacy and review generated outputs
 before taking actions.
 
-## References
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Foundry Agent Service overview](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)
 - [Migrate to the new Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate)
 - [Navigate from Foundry classic](https://learn.microsoft.com/en-us/azure/foundry/how-to/navigate-from-classic)
 - [Foundry classic agent quickstart and retirement notice](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/quickstart)
 
-
+</details>
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

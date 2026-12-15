@@ -1,4 +1,4 @@
-# Microsoft Fabric 
+﻿# Microsoft Fabric 
 
 Costa Rica
 
@@ -15,7 +15,8 @@ Microsoft Fabric is an end-to-end analytics and data platform designed for enter
 > `Azure Data`: Fabric integrates data engineering and data management tools. <br/>
 > `Azure Analytics`: It includes business intelligence and analytics tools, especially with its integration with Power BI.
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 <details>
   <summary> List of References (Click here to display) </summary>
@@ -44,7 +45,7 @@ Microsoft Fabric is an end-to-end analytics and data platform designed for enter
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/fcd6e652-2de5-4f62-849f-a6e734508710">
 
-## Recommended Trainings 
+</details>## Recommended Trainings 
 
 - [Get started with Microsoft Fabric](https://learn.microsoft.com/en-us/training/paths/get-started-fabric/)
 

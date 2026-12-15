@@ -1,4 +1,4 @@
-#  Microsoft Fabric for Power BI and Azure Data Factory (ADF) with a focus on Snowflake integration 
+﻿#  Microsoft Fabric for Power BI and Azure Data Factory (ADF) with a focus on Snowflake integration 
 
 Costa Rica
 
@@ -8,11 +8,12 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Frequently asked questions for Mirroring Snowflake in Microsoft Fabric (Preview)](https://learn.microsoft.com/en-us/fabric/database/mirrored-database/snowflake-mirroring-faq#can-snowflake-mirroring-be-accessed-through-the-power-bi-gateway-or-behind-a-firewall--)
 
-## Content 
+</details>## Content 
 
 <details>
 <summary><b>Table of Content </b> (Click to expand)</summary>
@@ -86,12 +87,12 @@ Here are some key points and new features you can highlight:
     <img width="200" alt="image" src="https://github.com/user-attachments/assets/3b57f63c-bb09-4f11-9012-06f59dfa4893">
 
 2. **Create a New Data Pipeline**:
-    - Click on the “Create pipeline” button.
+    - Click on the â€œCreate pipelineâ€ button.
     
     <img width="400" alt="image" src="https://github.com/user-attachments/assets/52cfe364-9022-47b0-a76d-33f78d85144e">
 
 3. **Add Data Sources**:
-    - Click on the “Activity” tab.
+    - Click on the â€œActivityâ€ tab.
     - Add a Copy Data activity to the pipeline.
     - Select the type of data source (e.g., Snowflake, Oracle, MySQL).
     - Configure the connection settings for each data source (e.g., server name, database name, credentials).
@@ -134,7 +135,7 @@ Here are some key points and new features you can highlight:
          - Ensure that your workspace is in either **Premium Power BI (P1 and above)** or **paid Fabric (F64 and above)** capacity.
 
 3. **Create a New Report:**
-    - Click on “Create” and select “Report”.
+    - Click on â€œCreateâ€ and select â€œReportâ€.
     
     <img width="300" alt="image" src="https://github.com/user-attachments/assets/572bfb26-9154-4ae9-99f7-24221fb9559e">
 
@@ -144,7 +145,7 @@ Here are some key points and new features you can highlight:
 
 4. **Use Copilot for Insights:**
     - In the report canvas, click on the Copilot icon.
-    - Describe the insights or visualizations you need (e.g., “Show me sales trends over the last year”).
+    - Describe the insights or visualizations you need (e.g., â€œShow me sales trends over the last yearâ€).
     - Copilot will generate the appropriate visuals and insights based on your description.
       
     <img width="600" alt="image" src="https://github.com/user-attachments/assets/809558d4-e78b-45c8-9c46-e658c77b1ce8">

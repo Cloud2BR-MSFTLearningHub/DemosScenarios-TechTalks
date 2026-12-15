@@ -1,4 +1,4 @@
-# Retrieving Access Token from Team's bot
+﻿# Retrieving Access Token from Team's bot
 
 Costa Rica
 
@@ -8,17 +8,18 @@ Last updated: 2026-01-29
 
 ---------------
 
-## Wiki 
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
 
 - [Add authentication to a bot](https://learn.microsoft.com/en-us/azure/bot-service/bot-builder-authentication?view=azure-bot-service-4.0&tabs=userassigned%2Caadv2%2Ccsharp)
 - [Teams Auth Bot](https://github.com/OfficeDev/Microsoft-Teams-Samples/tree/main/samples/bot-teams-authentication/python)
 - [TeamsFx SDK](https://learn.microsoft.com/en-us/microsoftteams/platform/toolkit/teamsfx-sdk)
 
-## Ideas on How to Implement it:
+</details>## Ideas on How to Implement it:
 
-Here’s are some ideas on how you can retrieve an access token for Microsoft Graph calls within a Teams chat using Bot Framework:
+Hereâ€™s are some ideas on how you can retrieve an access token for Microsoft Graph calls within a Teams chat using Bot Framework:
 
-### BotFrameworkAdapter’s GetUserTokenAsync (Python example):
+### BotFrameworkAdapterâ€™s GetUserTokenAsync (Python example):
 
 | Pros | Cons |
 | ---- | ---- | 
@@ -76,7 +77,7 @@ The Teams Authentication Library, also known as TeamsFx, is a powerful tool for 
 | **Cross-Platform Support**: Can be used in both client and server environments, including browser and Node.js. | **Complex Configuration**: Setting up the app manifest and configuring authentication providers can be complex. |
 | **Simplified Code**: Reduces the complexity of writing authentication code, often down to single-line statements. | **Potential Security Risks**: Misconfiguration can lead to security vulnerabilities. |
 
-Here’s an example of how to use TeamsFx for Single Sign-On (SSO) in a Teams bot application:
+Hereâ€™s an example of how to use TeamsFx for Single Sign-On (SSO) in a Teams bot application:
 
 1. Install the TeamsFx SDK:
 
@@ -84,7 +85,7 @@ Here’s an example of how to use TeamsFx for Single Sign-On (SSO) in a Teams bo
 pip install msal requests
 ```
 
-2. Set Up Your Bot: In your bot’s code, you need to configure the MSAL (Microsoft Authentication Library) to handle authentication.
+2. Set Up Your Bot: In your botâ€™s code, you need to configure the MSAL (Microsoft Authentication Library) to handle authentication.
 
 ```python
 from msal import ConfidentialClientApplication
