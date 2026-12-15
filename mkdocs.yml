@@ -65,6 +65,7 @@ nav:
       - Operations, protection, and apps: azure-operations-and-apps.md
       - Microsoft Cloud PKI overview: source/0_Azure/5_DataProtectionMng/demos/MicrosoftCloudPKI/README.md
       - Azure updates and events: source/0_Azure/WhatsNew/4_AzureUpdates-and-Events.md
+      - Azure region availability and Windows VM pricing: source/0_Azure/WhatsNew/5_AzureRegionAvailability-and-VM-Pricing.md
   - Microsoft cloud business apps:
       - Microsoft 365 and Dynamics 365: microsoft-365-and-dynamics.md
       - Microsoft 365 Developer Program: source/1_M365/DeveloperProgram/README.md

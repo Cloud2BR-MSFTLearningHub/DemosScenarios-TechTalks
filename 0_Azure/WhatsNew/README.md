@@ -16,6 +16,7 @@ Last updated: 2026-01-29
 - [​What's new in Azure AI Vision?​ - March 2025 Overview](./1_AIvisionMarch2025.md)
 - [Microsoft Fabric Community Conference (Las Vegas 2025) - Overview](./2_FabricConfVegas2025.md)
 - [Azure Updates and Upcoming Americas Events](./4_AzureUpdates-and-Events.md)
+- [Azure Regional Availability and Windows VM Pricing](./5_AzureRegionAvailability-and-VM-Pricing.md)
 
 <!-- START BADGE -->
 <div align="center">
