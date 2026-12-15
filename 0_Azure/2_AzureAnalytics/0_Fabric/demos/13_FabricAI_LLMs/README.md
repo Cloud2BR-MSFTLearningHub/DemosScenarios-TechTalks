@@ -8,7 +8,6 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-> Microsoft Fabric is a comprehensive data and analytics platform designed to unify various data operations and enhance AI capabilities. 
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -25,6 +24,10 @@ Last updated: 2026-01-29
 - [Harness Microsoft Fabric AI Skill to Unlock Context-Rich Insights from Your Data](https://blog.fabric.microsoft.com/en-us/blog/harness-microsoft-fabric-ai-skill-to-unlock-context-rich-insights-from-your-data)
 - [LangChain-AzureOpenAI Parameter API Reference](https://python.langchain.com/api_reference/openai/chat_models/langchain_openai.chat_models.azure.AzureChatOpenAI.html#)
 </details>
+
+> Microsoft Fabric is a comprehensive data and analytics platform designed to unify various data operations and enhance AI capabilities. 
+
+
 
 ## Overview 
 

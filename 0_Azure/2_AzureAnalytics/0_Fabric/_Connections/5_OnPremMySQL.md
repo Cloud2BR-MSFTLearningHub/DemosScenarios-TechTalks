@@ -1,4 +1,4 @@
-﻿# Connecting Microsoft Fabric to On-Premises MySQL
+# Connecting Microsoft Fabric to On-Premises MySQL
 
 Costa Rica
 
@@ -8,7 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> Securely connect your remote-hosted MySQL database to Microsoft Fabric, leveraging encryption to protect your data.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -18,7 +17,11 @@ Last updated: 2026-01-29
 - [Security in Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/security/security-overview)
 - [Microsoft Fabric end-to-end security scenario](https://learn.microsoft.com/en-us/fabric/security/security-scenario)
 
-</details>## How to setup 
+</details>
+
+> Securely connect your remote-hosted MySQL database to Microsoft Fabric, leveraging encryption to protect your data.
+
+## How to setup 
 
 - Step 1: Prepare Your MySQL Database: Make sure that any prerequisites for the MySQL database are installed or set up before connecting
   1. **Ensure MySQL is Accessible**: Verify that your MySQL database is accessible from the internet. You might need to configure your firewall settings to allow connections from Microsoft Fabric's IP ranges.

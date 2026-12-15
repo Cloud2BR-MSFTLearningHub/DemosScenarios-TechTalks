@@ -9,15 +9,18 @@ Last updated: 2026-01-29
 
 ----------
 
->  `Seattle from May 19 to May 21.`. Showcased significant advancements and innovations across different domains of Microsoft products. 
 
- 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
 
 - [ Microsoft Build 2025 BOOK OF NEWS](https://news.microsoft.com/build-2025-book-of-news/?msockid=38ec3806873362243e122ce086486339)
 
 </details>
+
+>  `Seattle from May 19 to May 21.`. Showcased significant advancements and innovations across different domains of Microsoft products. 
+
+ 
+
 
 <details>
 <summary><b>Table of Content</b> (Click to expand)</summary>

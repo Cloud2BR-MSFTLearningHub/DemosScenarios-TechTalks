@@ -1,4 +1,4 @@
-﻿# Accessing Semantic Model from Sharepoint 
+# Accessing Semantic Model from Sharepoint 
 
 Costa Rica
 
@@ -8,7 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> A semantic index is an `advanced framework used to organize, interpret, and retrieve information based on its meaning` rather than just keyword matching.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -24,7 +23,11 @@ Last updated: 2026-01-29
 - [How Microsoft 365 Copilot Can Work with Your External Data](https://techcommunity.microsoft.com/t5/microsoft-mechanics-blog/how-microsoft-365-copilot-can-work-with-your-external-data/ba-p/3937645)
 - [Semantic Link: OneLake Integrated Semantic Models | Microsoft Fabric](https://support.fabric.microsoft.com/en-us/blog/semantic-link-onelake-integrated-semantic-models?ft=All)
 
-</details>## What is a Semantic Index?
+</details>
+
+> A semantic index is an `advanced framework used to organize, interpret, and retrieve information based on its meaning` rather than just keyword matching.
+
+## What is a Semantic Index?
 
 | Feature                  | Description                                                                                                                |
 |--------------------------|----------------------------------------------------------------------------------------------------------------------------|

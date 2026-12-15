@@ -1,4 +1,4 @@
-﻿# Azure Cosmos DB Partition Merge: Overview 
+# Azure Cosmos DB Partition Merge: Overview 
 
 Costa Rica
 
@@ -8,6 +8,7 @@ Costa Rica
 Last updated: 2026-01-29
 
 ----------
+
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -22,7 +23,9 @@ Last updated: 2026-01-29
 - [An Introduction to the new Data Migration Tool for Azure Cosmos DB](https://learn.microsoft.com/en-us/shows/azure-cosmos-db-conf-2023/an-introduction-to-the-new-data-migration-tool-for-azure-cosmos-db)
 - [Live Migrate Azure Cosmos DB SQL API Containers data with Spark Connector and Azure Databricks](https://github.com/Azure/azure-sdk-for-java/tree/main/sdk/cosmos/azure-cosmos-spark_3_2-12/Samples/DatabricksLiveContainerMigration)
 
-</details>## Requirements 
+</details>
+
+## Requirements 
 
 To be eligible for the partition merge preview in Azure Cosmos DB, your account must meet the following criteria:
 

@@ -9,11 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> [!IMPORTANT]
-> Is designed to provide monitoring capabilities for Fabric and Power BI Premium capacities
-
-> [!NOTE]
-> Ensure you have admin rights for the capacity you want to monitor.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -28,6 +23,14 @@ Last updated: 2026-01-29
 - [Manage audit log retention policies](https://learn.microsoft.com/en-us/purview/audit-log-retention-policies?tabs=microsoft-purview-portal)
 
 </details>
+
+> [!IMPORTANT]
+> Is designed to provide monitoring capabilities for Fabric and Power BI Premium capacities
+
+> [!NOTE]
+> Ensure you have admin rights for the capacity you want to monitor.
+
+
 
 <details>
 <summary><b>Table of Content</b> (Click to expand)</summary>

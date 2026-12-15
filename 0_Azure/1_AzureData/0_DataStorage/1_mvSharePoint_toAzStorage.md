@@ -1,4 +1,4 @@
-﻿# Move files from a SharePoint site to Azure File Storage
+# Move files from a SharePoint site to Azure File Storage
 
 Costa Rica
 
@@ -9,11 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-There might be few ways to do it:
-
-- Using Az Copy
-- Using Data Factory
-- Using Logic App
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -22,7 +17,15 @@ There might be few ways to do it:
 - [Move files from a SharePoint site to Azure File Storage](https://learn.microsoft.com/en-us/answers/questions/1382373/move-files-from-a-sharepoint-site-to-azure-file-st)
 - [Copy data from SharePoint Online List by using Azure Data Factory or Azure Synapse Analytics](https://learn.microsoft.com/en-us/azure/data-factory/connector-sharepoint-online-list?tabs=data-factory)
 
-</details>## Using AzCopy
+</details>
+
+There might be few ways to do it:
+
+- Using Az Copy
+- Using Data Factory
+- Using Logic App
+
+## Using AzCopy
 
 1. **Set Up Azure Storage**:
    - Create a storage account in Azure if you don't have one.

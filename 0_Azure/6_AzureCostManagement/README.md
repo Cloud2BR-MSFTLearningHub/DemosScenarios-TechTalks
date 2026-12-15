@@ -9,7 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> `Azure Cost Management` is a suite of tools designed to help organizations monitor, allocate, and optimize their cloud spending. It provides comprehensive insights into your Azure usage and costs, enabling you to manage your budget effectively and ensure that your spending aligns with your financial goals.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -20,6 +19,10 @@ Last updated: 2026-01-29
 - [Pricing calculator](https://azure.microsoft.com/en-us/pricing/calculator/?msockid=38ec3806873362243e122ce086486339)
 
 </details>
+
+> `Azure Cost Management` is a suite of tools designed to help organizations monitor, allocate, and optimize their cloud spending. It provides comprehensive insights into your Azure usage and costs, enabling you to manage your budget effectively and ensure that your spending aligns with your financial goals.
+
+
 
 ## Overview 
 

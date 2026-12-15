@@ -1,4 +1,4 @@
-﻿# Integrating Azure Language Services with Power Automate - Demo
+# Integrating Azure Language Services with Power Automate - Demo
 
 Costa Rica
 
@@ -9,12 +9,15 @@ Last updated: 2026-01-29
 
 ----------
 
+
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
 
 - [Use the Language service in Power Automate](https://learn.microsoft.com/en-us/azure/ai-services/language-service/tutorials/power-automate)
 
-</details>## How to 
+</details>
+
+## How to 
 
 -  Step 1: Create a Language Resource in Azure
     1. **Sign in to Azure Portal**:

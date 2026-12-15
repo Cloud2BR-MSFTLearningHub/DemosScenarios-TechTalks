@@ -1,4 +1,4 @@
-﻿# Microsoft Cloud: <br> Demos Scenarios and Tech Talks
+# Microsoft Cloud: <br> Demos Scenarios and Tech Talks
 
 Costa Rica
 
@@ -8,8 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> [!IMPORTANT]
-> This repository showcases demonstrations and scenarios using Microsoft Cloud technologies. Please note that `these demos are intended as a guide and are based on my personal experiences. For official guidance, support, or more detailed information, please refer to Microsoft's official documentation or contact Microsoft directly`: [Microsoft Sales and Support](https://support.microsoft.com/contactus?ContactUsExperienceEntryPointAssetId=S.HP.SMC-HOME)
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -18,6 +16,11 @@ Last updated: 2026-01-29
 - [Open source projects and samples from Microsoft](https://github.com/microsoft)
 
 </details>
+
+> [!IMPORTANT]
+> This repository showcases demonstrations and scenarios using Microsoft Cloud technologies. Please note that `these demos are intended as a guide and are based on my personal experiences. For official guidance, support, or more detailed information, please refer to Microsoft's official documentation or contact Microsoft directly`: [Microsoft Sales and Support](https://support.microsoft.com/contactus?ContactUsExperienceEntryPointAssetId=S.HP.SMC-HOME)
+
+
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>

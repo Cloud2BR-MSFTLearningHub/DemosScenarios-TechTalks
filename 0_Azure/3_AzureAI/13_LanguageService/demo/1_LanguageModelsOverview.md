@@ -1,4 +1,4 @@
-﻿# Language Models Overview
+# Language Models Overview
 
 Costa Rica
 
@@ -9,7 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> Language models are essential tools in natural language processing (NLP). They help in understanding, generating, and manipulating human language.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -19,7 +18,11 @@ Last updated: 2026-01-29
 - [Introduction to Language Models](https://link.springer.com/content/pdf/10.1007/978-1-4842-8844-3_1.pdf)
 - [Formal Models of Language](https://www.cl.cam.ac.uk/teaching/1718/ForModLang/slides/lecture1.pdf)
 
-</details>## Types 
+</details>
+
+> Language models are essential tools in natural language processing (NLP). They help in understanding, generating, and manipulating human language.
+
+## Types 
 
 | **Type of Language Model** | **Description**                                                                 | **Examples**                          | **Use Cases**                                      |
 |----------------------------|---------------------------------------------------------------------------------|---------------------------------------|----------------------------------------------------|

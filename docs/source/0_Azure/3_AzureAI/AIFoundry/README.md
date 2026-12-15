@@ -8,10 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> [!IMPORTANT]
-> This page preserves an older Azure AI Studio and hub-based walkthrough. Screenshots, portal steps, service names, model availability, and capabilities can differ from current Microsoft Foundry experiences. Not all projects require a hub. For current setup, see [What is Microsoft Foundry?](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry). Verify network, identity, pricing, and regional availability for your chosen services.
-
-> Prompt flow in Microsoft Foundry and Azure Machine Learning retires April 20, 2027 and is not recommended for new development. See the [migration guidance](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/prompt-flow-migration-overview).
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -32,6 +28,13 @@ Last updated: 2026-01-29
 - [How to evaluate generative AI models and applications with Azure AI Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/evaluate-generative-ai-app)
 
 </details>
+
+> [!IMPORTANT]
+> This page preserves an older Azure AI Studio and hub-based walkthrough. Screenshots, portal steps, service names, model availability, and capabilities can differ from current Microsoft Foundry experiences. Not all projects require a hub. For current setup, see [What is Microsoft Foundry?](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry). Verify network, identity, pricing, and regional availability for your chosen services.
+
+> Prompt flow in Microsoft Foundry and Azure Machine Learning retires April 20, 2027 and is not recommended for new development. See the [migration guidance](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/prompt-flow-migration-overview).
+
+
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>

@@ -1,4 +1,4 @@
-﻿# Data Extraction & Storage
+# Data Extraction & Storage
 
 Costa Rica
 
@@ -7,6 +7,7 @@ Costa Rica
 Last updated: 2026-01-29
 
 ----------
+
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -22,7 +23,9 @@ Last updated: 2026-01-29
 | Scalability            | Handles large-scale data operations efficiently|
 | Security               | Ensures data security and compliance           |
 
-</details>## Data Extraction & Storage Capabilities
+</details>
+
+## Data Extraction & Storage Capabilities
 
 ```mermaid
 graph LR

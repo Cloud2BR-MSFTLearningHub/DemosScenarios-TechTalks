@@ -8,9 +8,6 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-> Microsoft Foundry is not just a rebrand, it’s a major evolution. `It shifts from model-centric experimentation to agent-centric enterprise AI,
-> with unified governance, observability, and developer tooling.` If you used Classic Foundry, expect a more streamlined portal,
-> stronger compliance features, and a deeper focus on agents.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -22,6 +19,12 @@ Last updated: 2026-01-29
 - [Foundry Agent Service at Ignite 2025: Simple to Build. Powerful to Deploy. Trusted to Operate.](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-agent-service-at-ignite-2025-simple-to-build-powerful-to-deploy-trusted-/4469788)
 
 </details>
+
+> Microsoft Foundry is not just a rebrand, it’s a major evolution. `It shifts from model-centric experimentation to agent-centric enterprise AI,
+> with unified governance, observability, and developer tooling.` If you used Classic Foundry, expect a more streamlined portal,
+> stronger compliance features, and a deeper focus on agents.
+
+
 
 | MSFT Foundry (New) | AI Foundry (Classic) |
 | --- | --- | 

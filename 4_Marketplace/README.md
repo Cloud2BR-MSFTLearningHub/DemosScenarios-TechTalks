@@ -9,6 +9,16 @@ Last updated: 2026-11-16
 
 ----------
 
+
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
+
+- [Azure Marketplace](https://marketplace.microsoft.com/)
+- [Claude models in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models)
+- [Claude consumption units billing in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing)
+
+</details>
+
 > Microsoft Marketplace brings together Microsoft and partner offers that customers can discover, purchase, and manage through their Microsoft commercial relationship. These notes support conversations about purchasing, billing, and deploying marketplace solutions.
 
 <details>
@@ -19,14 +29,7 @@ Last updated: 2026-11-16
 
 </details>
 
-<details>
-<summary><b>List of References</b> (Click to expand)</summary>
 
-- [Azure Marketplace](https://marketplace.microsoft.com/)
-- [Claude models in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models)
-- [Claude consumption units billing in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing)
-
-</details>
 
 ## Demos
 

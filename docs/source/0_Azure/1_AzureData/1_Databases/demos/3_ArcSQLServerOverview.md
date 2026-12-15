@@ -1,4 +1,4 @@
-﻿# Arc SQL Server - Overview 
+# Arc SQL Server - Overview 
 
 Costa Rica
 
@@ -8,6 +8,9 @@ Costa Rica
 Last updated: 2026-01-29
 
 ----------
+
+
+
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>

@@ -1,4 +1,4 @@
-﻿# Embedding Power BI Reports
+# Embedding Power BI Reports
 
 Costa Rica
 
@@ -8,7 +8,6 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-> To allow users of a system to access Power BI reports without needing individual Power BI licenses, you can use **Power BI Embedded** or **Power BI Premium**. Find below a guide of the requirements, licensing options, and steps to achieve this integration.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -16,7 +15,11 @@ Last updated: 2026-01-29
 - [Power BI Embedded Documentation](https://docs.microsoft.com/en-us/power-bi/developer/embedded/embedding)
 - [Power BI Premium Documentation](https://docs.microsoft.com/en-us/power-bi/admin/service-premium-what-is)
 
-</details>## Requirements
+</details>
+
+> To allow users of a system to access Power BI reports without needing individual Power BI licenses, you can use **Power BI Embedded** or **Power BI Premium**. Find below a guide of the requirements, licensing options, and steps to achieve this integration.
+
+## Requirements
 1. **Power BI Pro or Premium Per User (PPU) License**: Required for creating and publishing reports.
 2. **Power BI Workspace**: The reports need to be published in a workspace.
 3. **Microsoft Entra Tenant**: Necessary for managing authentication and permissions.

@@ -9,15 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> When resource usage exceeds capacity limits, throttling and smoothing mechanisms are applied to manage the load. However, if demand is excessively high, performance issues may still occur. `If capacity is exceeded and an error message appears, it is recommended to pausa and start the fabric capacity in the Azure portal`.
-
-
-> [!IMPORTANT]
-> Ensure you have admin rights for the capacity you want to monitor.
-
-> [!NOTE]
-> In Microsoft Fabric, `smoothing is automatically applied to help manage and optimize capacity usage by spreading the compute demand over time`. This helps prevent sudden spikes and ensures more consistent performance.
-> However, `there is no automatic autoscale feature available. Instead, you can configure the autoscale a P capacity or you can manually adjust your capacity based on your usage patterns and needs`. 
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -33,6 +24,18 @@ Last updated: 2026-01-29
 - [Notifications considerations and limitations](https://learn.microsoft.com/en-us/fabric/admin/service-admin-premium-capacity-notifications#considerations-and-limitations)
 
 </details>
+
+> When resource usage exceeds capacity limits, throttling and smoothing mechanisms are applied to manage the load. However, if demand is excessively high, performance issues may still occur. `If capacity is exceeded and an error message appears, it is recommended to pausa and start the fabric capacity in the Azure portal`.
+
+
+> [!IMPORTANT]
+> Ensure you have admin rights for the capacity you want to monitor.
+
+> [!NOTE]
+> In Microsoft Fabric, `smoothing is automatically applied to help manage and optimize capacity usage by spreading the compute demand over time`. This helps prevent sudden spikes and ensures more consistent performance.
+> However, `there is no automatic autoscale feature available. Instead, you can configure the autoscale a P capacity or you can manually adjust your capacity based on your usage patterns and needs`. 
+
+
 
 <details>
 <summary><b>Table of Content </b> (Click to expand)</summary>

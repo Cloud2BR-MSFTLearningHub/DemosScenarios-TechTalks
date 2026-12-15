@@ -1,4 +1,4 @@
-﻿# Setting Up SQLDB Data Refresh and Publishing Pipelines with Azure Data Factory in Microsoft Fabric
+# Setting Up SQLDB Data Refresh and Publishing Pipelines with Azure Data Factory in Microsoft Fabric
 
 Costa Rica
 
@@ -8,7 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> Here is a small guide on how to set up a refresh with Azure Data Factory (ADF) in Microsoft Fabric, publish the data pipeline, and update the gateway.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -20,7 +19,11 @@ Last updated: 2026-01-29
 - [What is an on-premises data gateway?](https://learn.microsoft.com/en-us/data-integration/gateway/service-gateway-onprem)
 - [Example of script to update gateway PowerShell](https://github.com/Azure/Azure-DataFactory/blob/main/SamplesV2/SelfHostedIntegrationRuntime/AutomationScripts/script-update-gateway.ps1)
 
-</details>## General Steps
+</details>
+
+> Here is a small guide on how to set up a refresh with Azure Data Factory (ADF) in Microsoft Fabric, publish the data pipeline, and update the gateway.
+
+## General Steps
 
 1. **Access Data Factory within Fabric**:
     - Log in to the Microsoft Fabric portal.

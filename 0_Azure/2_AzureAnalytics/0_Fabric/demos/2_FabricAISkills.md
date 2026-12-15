@@ -1,4 +1,4 @@
-﻿# Fabric AI Skill (Preview) - Demo
+# Fabric AI Skill (Preview) - Demo
 
 Costa Rica
 
@@ -8,12 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> Fabric AI Skills allow you to create custom conversational Q&A systems using generative AI. By setting up these skills, you can enable your colleagues to ask questions and receive reliable, data-driven answers. This involves providing instructions and examples to guide the AI, ensuring it understands your organizationâ€™s context and data before being widely shared.
-
-Key Features:
-- Customizable Q&A Systems: Tailor the AI to answer specific questions relevant to your organization.
-- Generative AI: Leverage advanced AI to interact with your data, enhancing data-driven decision-making.
-- Ease of Use: Once set up, users can simply ask questions and get accurate answers without needing deep technical knowledge.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -24,7 +18,16 @@ Key Features:
 - [Prebuilt Azure AI services in Fabric](https://blog.fabric.microsoft.com/en-us/blog/prebuilt-azure-ai-services-in-fabric-2?ft=02-2024:date)
 - [AI skill example with the AdventureWorks dataset -preview](https://learn.microsoft.com/en-us/fabric/data-science/ai-skill-scenario)
 
-</details>## Setup required
+</details>
+
+> Fabric AI Skills allow you to create custom conversational Q&A systems using generative AI. By setting up these skills, you can enable your colleagues to ask questions and receive reliable, data-driven answers. This involves providing instructions and examples to guide the AI, ensuring it understands your organizationâ€™s context and data before being widely shared.
+
+Key Features:
+- Customizable Q&A Systems: Tailor the AI to answer specific questions relevant to your organization.
+- Generative AI: Leverage advanced AI to interact with your data, enhancing data-driven decision-making.
+- Ease of Use: Once set up, users can simply ask questions and get accurate answers without needing deep technical knowledge.
+
+## Setup required
 
 1. **F64 Fabric capacity or higher**: Ensure you have the appropriate Fabric capacity.
 2. **Workspace configured with Fabric Capacity**:

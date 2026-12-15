@@ -1,4 +1,4 @@
-﻿# Microsoft SharePoint
+# Microsoft SharePoint
 
 Costa Rica
 
@@ -10,6 +10,10 @@ Last updated: 2026-01-29
 
 ----------
 
+
+
+
+
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
 
@@ -18,7 +22,6 @@ Last updated: 2026-01-29
 - [SharePoint 365: Integrating with PowerBI](https://www.linkedin.com/learning/sharepoint-365-integrating-with-powerbi/welcome?u=2095204)
 
 </details>
-
 
 | Aspect | Information |
 | -------- | -------- |

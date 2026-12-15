@@ -1,4 +1,4 @@
-﻿# Connecting Microsoft Fabric to Azure HDI Platform
+# Connecting Microsoft Fabric to Azure HDI Platform
 
 Costa Rica
 
@@ -7,6 +7,7 @@ Costa Rica
 Last updated: 2026-01-29
 
 ----------
+
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -17,7 +18,9 @@ Last updated: 2026-01-29
 >  1. **Install On-Premises Data Gateway**: Ensure you have an on-premises data gateway installed and configured. <br/>
 >  2. **Install HDI Client**: Ensure the HDI client is installed on the machine running the on-premises data gateway.
 
-</details>## How to
+</details>
+
+## How to
 
 ```mermaid
 graph LR

@@ -9,8 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> [!IMPORTANT]
-> Please review this article first: [Important Changes to App Service Managed Certificates: Is Your Certificate Affected?](https://techcommunity.microsoft.com/blog/appsonazureblog/important-changes-to-app-service-managed-certificates-is-your-certificate-affect/4435193)
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -19,6 +17,11 @@ Last updated: 2026-01-29
 - [Important Changes to App Service Managed Certificates: Is Your Certificate Affected?](https://techcommunity.microsoft.com/blog/appsonazureblog/important-changes-to-app-service-managed-certificates-is-your-certificate-affect/4435193)
 
 </details>
+
+> [!IMPORTANT]
+> Please review this article first: [Important Changes to App Service Managed Certificates: Is Your Certificate Affected?](https://techcommunity.microsoft.com/blog/appsonazureblog/important-changes-to-app-service-managed-certificates-is-your-certificate-affect/4435193)
+
+
 
 
 > [!NOTE]

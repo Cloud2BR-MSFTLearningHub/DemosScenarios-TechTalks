@@ -9,7 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> To build your code or deploy your software using Azure Pipelines
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -23,6 +22,10 @@ Last updated: 2026-01-29
 - [Self-hosted agent authentication options](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/agent-authentication-options?view=azure-devops)
 
 </details>
+
+> To build your code or deploy your software using Azure Pipelines
+
+
 
 > `Agents` are the workers that run your build and deployment jobs. 
 

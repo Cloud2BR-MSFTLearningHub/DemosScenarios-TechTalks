@@ -1,4 +1,4 @@
-﻿---
+---
 name: repository-markdown-format
 description: Apply the repository Markdown and documentation formatting standard for demos, READMEs, headings, generated images, links, and badges.
 ---
@@ -7,11 +7,48 @@ description: Apply the repository Markdown and documentation formatting standard
 
 Use this format for Markdown demo pages and README updates in this repository.
 
+## Required page header
+
+Immediately after the main H1 title, use:
+
+```md
+Atlanta, USA
+
+[GitHub](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
+
+Last updated: 2026-01-29
+
+----------
+
+
+
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
 
+- [Reference title](https://example.com)
 
-</details>## Required badge block
+</details>
+
+```
+
+Place the `List of References` block immediately after the `Last updated` and separator section, before the main page content.
+
+## Required references format
+
+Use an exact collapsible block name:
+
+```md
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
+
+- [Reference title](https://example.com)
+
+</details>
+```
+
+Do not place reference bullets at the end of the page or use a separate `## References` heading.
+
+## Required badge block
 
 ```md
 <!-- START BADGE -->

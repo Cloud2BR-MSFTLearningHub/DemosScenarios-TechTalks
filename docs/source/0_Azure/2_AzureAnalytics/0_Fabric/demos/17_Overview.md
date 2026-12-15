@@ -9,12 +9,6 @@ Last updated: 2026-01-29
 ------------------------------------------
 
 
-> Microsoft Fabric is a comprehensive analytics and data platform tailored for enterprise needs, offering a seamless solution
-> by integrating `Software as a Service (SaaS)`. It merges both new and pre-existing elements from Power BI, Azure Synapse Analytics,
->  Azure Data Factory, among others, into one cohesive platform. <br/> <br/>
-> Microsoft Fabric encompasses both Azure Data and Azure Analytics: <br/>
-> - `Azure Data`: Incorporates tools for data engineering and management. <br/>
-> - `Azure Analytics`: Features business intelligence and analytics tools, notably through its Power BI integration.
 
 <details>
 <summary><b>List of references</b> (Click to expand)</summary>
@@ -24,6 +18,15 @@ Last updated: 2026-01-29
 - [What is the SQL analytics endpoint for a lakehouse?](https://learn.microsoft.com/en-us/fabric/data-engineering/lakehouse-sql-analytics-endpoint)
   
 </details>
+
+> Microsoft Fabric is a comprehensive analytics and data platform tailored for enterprise needs, offering a seamless solution
+> by integrating `Software as a Service (SaaS)`. It merges both new and pre-existing elements from Power BI, Azure Synapse Analytics,
+>  Azure Data Factory, among others, into one cohesive platform. <br/> <br/>
+> Microsoft Fabric encompasses both Azure Data and Azure Analytics: <br/>
+> - `Azure Data`: Incorporates tools for data engineering and management. <br/>
+> - `Azure Analytics`: Features business intelligence and analytics tools, notably through its Power BI integration.
+
+
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>

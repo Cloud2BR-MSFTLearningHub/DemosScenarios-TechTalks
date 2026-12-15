@@ -1,4 +1,4 @@
-﻿# Integrating On-Premises Data into Microsoft Fabric
+# Integrating On-Premises Data into Microsoft Fabric
 
 Costa Rica
 
@@ -8,13 +8,16 @@ Last updated: 2026-01-29
 
 ----------
 
+
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
 
 - [How to access on-premises data sources in Data Factory/Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/data-factory/how-to-access-on-premises-data)
 - [Integrating On-Premises Data into Microsoft Fabric Using Data Pipelines - Blog](https://blog.fabric.microsoft.com/en-us/blog/integrating-on-premises-data-into-microsoft-fabric-using-data-pipelines-in-data-factory?ft=All)
 
-</details>## HIPAA Audit Requirements
+</details>
+
+## HIPAA Audit Requirements
 
 `HIPAA -> Health Insurance Portability and Accountability Act of 1996`
 

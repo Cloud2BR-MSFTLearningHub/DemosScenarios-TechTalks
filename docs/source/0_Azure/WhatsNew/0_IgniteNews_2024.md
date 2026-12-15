@@ -9,7 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> The 2024 Microsoft Ignite conference announced a series of groundbreaking updates and features across data and AI products. This document provides an overview of the key announcements
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -27,6 +26,10 @@ Last updated: 2026-01-29
 - [Azure AI Content Understanding PREVIEW](https://azure.microsoft.com/en-us/products/ai-services/ai-content-understanding)
 
 </details>
+
+> The 2024 Microsoft Ignite conference announced a series of groundbreaking updates and features across data and AI products. This document provides an overview of the key announcements
+
+
 
 ## Content
 

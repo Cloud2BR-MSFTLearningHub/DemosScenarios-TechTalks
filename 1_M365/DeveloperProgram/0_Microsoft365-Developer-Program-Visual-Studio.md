@@ -1,4 +1,4 @@
-﻿# Microsoft 365 Developer Program with a Visual Studio subscription
+# Microsoft 365 Developer Program with a Visual Studio subscription
 
 Atlanta, USA
 
@@ -7,6 +7,18 @@ Atlanta, USA
 Last updated: 2026-01-29
 
 ----------
+
+
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
+
+- [Activate Microsoft 365 developer subscriptions - Visual Studio Subscription](https://learn.microsoft.com/en-us/visualstudio/subscriptions/vs-m365)
+- [Join the Microsoft 365 Developer Program with a Visual Studio Professional or Enterprise subscription](https://learn.microsoft.com/en-us/office/developer-program/join-with-visual-studio)
+- [Set up a Microsoft 365 developer sandbox subscription](https://learn.microsoft.com/en-us/office/developer-program/microsoft-365-developer-program-get-started)
+- [Microsoft 365 Developer Program FAQ](https://learn.microsoft.com/en-us/office/developer-program/office-365-developer-program-faq)
+- [Microsoft 365 Developer Program Terms and Conditions](https://learn.microsoft.com/en-us/office/developer-program/terms-and-conditions)
+
+</details>
 
 **Purpose:** Explain how eligible Visual Studio Professional and Enterprise subscribers join the Microsoft 365 Developer Program, activate a Microsoft 365 E5 developer sandbox, and maintain or renew the linked benefit.
 
@@ -130,16 +142,7 @@ If the Visual Studio subscription expires, is canceled, or is no longer assigned
 - [ ] Check legacy-subscription retirement rules where applicable.
 - [ ] Validate add-ons and Copilot licensing separately.
 
-<details>
-<summary><b>List of References</b> (Click to expand)</summary>
 
-- [Activate Microsoft 365 developer subscriptions - Visual Studio Subscription](https://learn.microsoft.com/en-us/visualstudio/subscriptions/vs-m365)
-- [Join the Microsoft 365 Developer Program with a Visual Studio Professional or Enterprise subscription](https://learn.microsoft.com/en-us/office/developer-program/join-with-visual-studio)
-- [Set up a Microsoft 365 developer sandbox subscription](https://learn.microsoft.com/en-us/office/developer-program/microsoft-365-developer-program-get-started)
-- [Microsoft 365 Developer Program FAQ](https://learn.microsoft.com/en-us/office/developer-program/office-365-developer-program-faq)
-- [Microsoft 365 Developer Program Terms and Conditions](https://learn.microsoft.com/en-us/office/developer-program/terms-and-conditions)
-
-</details>
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

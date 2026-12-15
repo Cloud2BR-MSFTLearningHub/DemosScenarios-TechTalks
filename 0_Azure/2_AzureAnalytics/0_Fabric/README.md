@@ -1,4 +1,4 @@
-﻿# Microsoft Fabric 
+# Microsoft Fabric 
 
 Costa Rica
 
@@ -9,11 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-Microsoft Fabric is an end-to-end analytics and data platform designed for enterprises that require a unified solution. It's built on a foundation of `Software as a Service (SaaS)` and `combines both new and existing components from Power BI, Azure Synapse Analytics, Azure Data Factory, and more services into a unified environment`.
-
-> Microsoft Fabric covers Azure Data and Azure Analytics: <br/>
-> `Azure Data`: Fabric integrates data engineering and data management tools. <br/>
-> `Azure Analytics`: It includes business intelligence and analytics tools, especially with its integration with Power BI.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -37,6 +32,14 @@ Microsoft Fabric is an end-to-end analytics and data platform designed for enter
     <li><a href="https://learn.microsoft.com/en-us/fabric/database/mirrored-database/azure-sql-database">Mirroring Azure SQL Database (Preview)</a></li>
   </ul>
 </details>
+
+Microsoft Fabric is an end-to-end analytics and data platform designed for enterprises that require a unified solution. It's built on a foundation of `Software as a Service (SaaS)` and `combines both new and existing components from Power BI, Azure Synapse Analytics, Azure Data Factory, and more services into a unified environment`.
+
+> Microsoft Fabric covers Azure Data and Azure Analytics: <br/>
+> `Azure Data`: Fabric integrates data engineering and data management tools. <br/>
+> `Azure Analytics`: It includes business intelligence and analytics tools, especially with its integration with Power BI.
+
+
 
 - [What is the difference between Real-Time Intelligence and comparable Azure solutions?](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/real-time-intelligence-compare)
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/a26c562f-373a-4df5-a334-447c42acbdaf">

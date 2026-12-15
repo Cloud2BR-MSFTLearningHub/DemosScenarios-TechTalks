@@ -1,4 +1,4 @@
-﻿# Comprehensive Guide to Azure-Based Chatbot Solutions
+# Comprehensive Guide to Azure-Based Chatbot Solutions
 
 > **Historical integrations:** LUIS and QnA Maker are retired. The Bot Framework SDK and Emulator are archived and no longer maintained; SDK support tickets ended December 31, 2025. For current options, review Microsoft's [language migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) and [Bot Framework SDK guidance](https://learn.microsoft.com/en-us/azure/bot-service/bot-service-resources-links-help?view=azure-bot-service-4.0). The SDK's lifecycle does not mean all Azure Bot Service components have retired.
 
@@ -9,6 +9,7 @@ Costa Rica
 Last updated: 2026-01-29
 
 ----------
+
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -26,7 +27,9 @@ Last updated: 2026-01-29
 - [Build your own Copilot with Azure AI Studio - live](https://www.youtube.com/watch?v=obfs_LEzPHo)
 - [Tutorial: Build and deploy a question and answer copilot with prompt flow in Azure AI Studio](https://learn.microsoft.com/en-us/azure/ai-studio/tutorials/deploy-copilot-ai-studio)
 
-</details>## Copilot Studio and Azure Bot Service:
+</details>
+
+## Copilot Studio and Azure Bot Service:
 
 | Consideration | Copilot Studio | Azure Bot Service and custom agents |
 | --- | --- | --- |

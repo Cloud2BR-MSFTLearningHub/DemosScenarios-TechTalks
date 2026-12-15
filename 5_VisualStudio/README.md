@@ -1,4 +1,4 @@
-﻿# Visual Studio
+# Visual Studio
 
 Atlanta, USA 
 
@@ -7,6 +7,16 @@ Atlanta, USA
 Last updated: 2026-01-29
 
 ----------
+
+
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
+
+- [Visual Studio Licensing Guidance](https://www.microsoft.com/licensing/guidance/Visual-Studio)
+- [Visual Studio Pricing: Compare Subscription Plans & Costs](https://visualstudio.microsoft.com/vs/pricing/?tab=paid-subscriptions)
+- [Visual Studio 2015 Licensing White Paper](https://www.microsoft.com/en-us/download/details.aspx?id=13350)
+
+</details>
 
 > Microsoft Visual Studio licensing resources and customer-review scenarios.
 
@@ -28,14 +38,7 @@ Last updated: 2026-01-29
 
 > These notes are a learning guide and not a substitute for the Microsoft License Terms, Microsoft Product Terms, Product Use Rights, or advice from a qualified licensing professional. Rights can vary by purchase date, agreement, channel, edition, and customer terms.
 
-<details>
-<summary><b>List of References</b> (Click to expand)</summary>
 
-- [Visual Studio Licensing Guidance](https://www.microsoft.com/licensing/guidance/Visual-Studio)
-- [Visual Studio Pricing: Compare Subscription Plans & Costs](https://visualstudio.microsoft.com/vs/pricing/?tab=paid-subscriptions)
-- [Visual Studio 2015 Licensing White Paper](https://www.microsoft.com/en-us/download/details.aspx?id=13350)
-
-</details>
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

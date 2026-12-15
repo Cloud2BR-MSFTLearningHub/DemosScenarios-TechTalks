@@ -9,7 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> Agents you build in Copilot Studio stay within your own Microsoft tenant/subscription by default. They are not publicly accessible unless you explicitly configure them to be shared or published (for example, deploying them to Teams, a website, or another channel).
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -21,6 +20,10 @@ Last updated: 2026-01-29
 - [Key concepts - Publish and deploy your agent](https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-fundamentals-publish-channels?tabs=web)
 
 </details>
+
+> Agents you build in Copilot Studio stay within your own Microsoft tenant/subscription by default. They are not publicly accessible unless you explicitly configure them to be shared or published (for example, deploying them to Teams, a website, or another channel).
+
+
 
 <details>
 <summary><b>Table of Content</b> (Click to expand)</summary>

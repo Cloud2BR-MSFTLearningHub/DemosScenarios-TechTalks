@@ -1,4 +1,4 @@
-﻿# Integration and Compatibility
+# Integration and Compatibility
 
 Costa Rica
 
@@ -8,6 +8,14 @@ Last updated: 2026-01-29
 
 ----------
 
+
+<details>
+<summary><b>List of References</b> (Click to expand)</summary>
+
+- [Connect to data sources from Azure Databricks](https://learn.microsoft.com/en-us/azure/databricks/scenarios/databricks-connect-to-data-sources)
+
+</details>
+
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
@@ -15,12 +23,7 @@ Last updated: 2026-01-29
 </div>
 <!-- END BADGE -->
 
-<details>
-<summary><b>List of References</b> (Click to expand)</summary>
-
-- [Connect to data sources from Azure Databricks](https://learn.microsoft.com/en-us/azure/databricks/scenarios/databricks-connect-to-data-sources)
-
-</details>## Integration with Azure Services
+## Integration with Azure Services
 
 Azure Databricks can integrate with several other Azure services, enhancing its capabilities for data processing, analytics, and machine learning.
 

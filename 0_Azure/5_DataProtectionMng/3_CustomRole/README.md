@@ -9,14 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> [!NOTE]
-> This example is around how to grant access to a subscription using a custom role.
-
-
-> Custom roles in Azure are a powerful feature of Azure Role-Based Access Control (RBAC) that allow you to create roles tailored to the specific needs of your organization
-
-> E.g., Imagine you have a team of developers who need to manage virtual machines but should not have access to billing information. You can create a custom role that includes permissions to start, stop, and restart virtual machines but excludes any billing-related actions.
-
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -26,6 +18,17 @@ Last updated: 2026-01-29
 - [Tutorial: Create an Azure custom role using Azure PowerShell](https://learn.microsoft.com/en-us/azure/role-based-access-control/tutorial-custom-role-powershell)
 
 </details>
+
+> [!NOTE]
+> This example is around how to grant access to a subscription using a custom role.
+
+
+> Custom roles in Azure are a powerful feature of Azure Role-Based Access Control (RBAC) that allow you to create roles tailored to the specific needs of your organization
+
+> E.g., Imagine you have a team of developers who need to manage virtual machines but should not have access to billing information. You can create a custom role that includes permissions to start, stop, and restart virtual machines but excludes any billing-related actions.
+
+
+
 
 
 ## Overview 

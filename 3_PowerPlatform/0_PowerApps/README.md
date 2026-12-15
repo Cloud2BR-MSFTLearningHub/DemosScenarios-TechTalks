@@ -1,4 +1,4 @@
-﻿# Microsoft Power Apps
+# Microsoft Power Apps
 
 Costa Rica
 
@@ -8,16 +8,19 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-Microsoft Power Apps is a suite of apps, services, and connectors, as well as a data platform. It provides a rapid development environment to build custom apps for your business needs. <br/>
-
-`Using Power Apps, you can create three types of apps: canvas, model-driven, and portal.`
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
 
 - [Learning Microsoft PowerApps (2019)](https://www.linkedin.com/learning/learning-microsoft-powerapps-2019/create-powerful-business-apps?u=2095204)
 
-</details>## Key Features
+</details>
+
+Microsoft Power Apps is a suite of apps, services, and connectors, as well as a data platform. It provides a rapid development environment to build custom apps for your business needs. <br/>
+
+`Using Power Apps, you can create three types of apps: canvas, model-driven, and portal.`
+
+## Key Features
 - **Rapid Application Development**: Power Apps allows you to quickly build custom business apps that connect to your data stored either in the underlying data platform (Microsoft Dataverse) or in various online and on-premises data sources.
 - **Business Logic and Workflow Capabilities**: Apps built using Power Apps provide rich business logic and workflow capabilities to transform your manual business operations into digital, automated processes.
 - **Responsive Design**: Apps built using Power Apps have a responsive design and can run seamlessly in a browser and on mobile devices (phone or tablet).

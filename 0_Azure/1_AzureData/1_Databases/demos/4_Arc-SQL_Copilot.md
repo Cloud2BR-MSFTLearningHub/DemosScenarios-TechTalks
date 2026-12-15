@@ -1,4 +1,4 @@
-﻿# Azure Arch Copilot & SQL Copilot - Overview 
+# Azure Arch Copilot & SQL Copilot - Overview 
 
 Costa Rica
 
@@ -9,9 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> Azure Arch Copilot focuses on cloud architecture <br/>
-> SQL Copilot focuses on enhancing database management and operations within Azure SQL Database. <br/>
-> Both tools aim to improve productivity and streamline tasks within their respective domains.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -29,6 +26,12 @@ Last updated: 2026-01-29
 | **SQL Copilot**        | Specifically tailored for database management and operations within Azure SQL Database. | Converts natural language queries into SQL, assists with database administration tasks, and provides insights into database performance and health. | Beneficial for database administrators and developers who need to interact with and manage SQL databases more efficiently. |
 
 </details>
+
+> Azure Arch Copilot focuses on cloud architecture <br/>
+> SQL Copilot focuses on enhancing database management and operations within Azure SQL Database. <br/>
+> Both tools aim to improve productivity and streamline tasks within their respective domains.
+
+
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

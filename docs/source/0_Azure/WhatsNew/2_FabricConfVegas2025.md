@@ -9,8 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
->  `Las Vegas from March 31 to April 2`. Showcased significant advancements and innovations across different domains of the Fabric platform.
-
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -30,6 +28,11 @@ Last updated: 2026-01-29
 - [Autoscale Billing for Spark in Microsoft Fabric - github](https://github.com/MicrosoftDocs/fabric-docs/blob/main/docs/data-engineering/autoscale-billing-for-spark-overview.md)
 
 </details>
+
+>  `Las Vegas from March 31 to April 2`. Showcased significant advancements and innovations across different domains of the Fabric platform.
+
+
+
 
 <details>
 <summary><b>Table of Content</b> (Click to expand)</summary>

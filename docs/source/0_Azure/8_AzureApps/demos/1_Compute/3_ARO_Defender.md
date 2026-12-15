@@ -9,8 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> [!NOTE]
-> If ARO, you can assume Linux by default, but asking is still fair in case they’ve configured Windows worker nodes via WMCO
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -33,6 +31,11 @@ Last updated: 2026-01-29
 
 
 </details>
+
+> [!NOTE]
+> If ARO, you can assume Linux by default, but asking is still fair in case they’ve configured Windows worker nodes via WMCO
+
+
 
 > [!IMPORTANT]
 > - AKS has tighter native integration with Defender.

@@ -9,7 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> Here you can search for more [Microsoft Customer Success Stories](https://www.microsoft.com/en-us/customers/search)
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -23,6 +22,10 @@ Last updated: 2026-01-29
 - [Plan and prepare for Microsoft Copilot Studio in 2025 release wave 2](https://learn.microsoft.com/en-us/power-platform/release-plan/2025wave2/microsoft-copilot-studio/?utm_source=chatgpt.com)
 
 </details>
+
+> Here you can search for more [Microsoft Customer Success Stories](https://www.microsoft.com/en-us/customers/search)
+
+
 
 > [!NOTE]
 > **Cross-cutting Pattern: Multi-Agent RAG**

@@ -1,4 +1,4 @@
-﻿#  Microsoft Fabric for Power BI and Azure Data Factory (ADF) with a focus on Snowflake integration 
+#  Microsoft Fabric for Power BI and Azure Data Factory (ADF) with a focus on Snowflake integration 
 
 Costa Rica
 
@@ -8,12 +8,15 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
+
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
 
 - [Frequently asked questions for Mirroring Snowflake in Microsoft Fabric (Preview)](https://learn.microsoft.com/en-us/fabric/database/mirrored-database/snowflake-mirroring-faq#can-snowflake-mirroring-be-accessed-through-the-power-bi-gateway-or-behind-a-firewall--)
 
-</details>## Content 
+</details>
+
+## Content 
 
 <details>
 <summary><b>Table of Content </b> (Click to expand)</summary>

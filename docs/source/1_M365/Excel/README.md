@@ -1,4 +1,4 @@
-﻿# Excel
+# Excel
 
 Costa Rica
 
@@ -10,7 +10,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> Microsoft Excel is a spreadsheet editor developed by Microsoft for Windows, macOS, Android, iOS and iPadOS. It was initially released on November 19, 1987.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -18,6 +17,10 @@ Last updated: 2026-01-29
 - [Excel: Avoiding Common Mistakes (Office 365/Excel 2019)](https://www.linkedin.com/learning/excel-avoiding-common-mistakes-office-365-excel-2019/optimize-your-excel-skills?u=2095204)
 
 </details>
+
+> Microsoft Excel is a spreadsheet editor developed by Microsoft for Windows, macOS, Android, iOS and iPadOS. It was initially released on November 19, 1987.
+
+
 
 | Aspect | Information |
 | -------- | -------- |

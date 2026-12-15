@@ -1,4 +1,4 @@
-﻿# Connecting to Azure Fabric
+# Connecting to Azure Fabric
 
 Costa Rica
 
@@ -8,12 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -36,7 +30,16 @@ Last updated: 2026-01-29
 
 <img width="600" alt="image" src="https://microsoft.github.io/TechExcel-Fabric-with-Databricks-for-Data-Analytics/docs/media/instructions240153/ArchitectureDiagramMFADBNew.png">
 
-</details>## How to Integrate Microsoft Fabric with Azure Databricks
+</details>
+
+<!-- START BADGE -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
+  <p>Refresh Date: 2026-04-07</p>
+</div>
+<!-- END BADGE -->
+
+## How to Integrate Microsoft Fabric with Azure Databricks
 
 ```mermaid
 graph TD

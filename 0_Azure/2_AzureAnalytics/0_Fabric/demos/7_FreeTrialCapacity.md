@@ -8,8 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> [!IMPORTANT]
-> Each standard trial of a Microsoft Fabric capacity includes `64 capacity units`. `The person who initiates the trial becomes the Capacity administrator for that trial capacity`. Other users within the same tenant can also start their own Fabric trial and become Capacity administrators for their respective trial capacities. However, `there is a limit on the number of trial capacities that can be created per tenant`. If your tenant has reached this limit, you need to purchase a Fabric capacity, consider reservations for discounts.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -26,6 +24,11 @@ Last updated: 2026-01-29
 - [Workspace roles in Fabric data warehousing](https://learn.microsoft.com/en-us/fabric/data-warehouse/workspace-roles)
 
 </details>
+
+> [!IMPORTANT]
+> Each standard trial of a Microsoft Fabric capacity includes `64 capacity units`. `The person who initiates the trial becomes the Capacity administrator for that trial capacity`. Other users within the same tenant can also start their own Fabric trial and become Capacity administrators for their respective trial capacities. However, `there is a limit on the number of trial capacities that can be created per tenant`. If your tenant has reached this limit, you need to purchase a Fabric capacity, consider reservations for discounts.
+
+
 
 <details>
 <summary><b>Table of Content</b> (Click to expand)</summary>

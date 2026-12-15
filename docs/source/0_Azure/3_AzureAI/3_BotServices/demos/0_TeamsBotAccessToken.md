@@ -1,4 +1,4 @@
-﻿# Retrieving Access Token from Team's bot
+# Retrieving Access Token from Team's bot
 
 Costa Rica
 
@@ -8,6 +8,7 @@ Last updated: 2026-01-29
 
 ---------------
 
+
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
 
@@ -15,7 +16,9 @@ Last updated: 2026-01-29
 - [Teams Auth Bot](https://github.com/OfficeDev/Microsoft-Teams-Samples/tree/main/samples/bot-teams-authentication/python)
 - [TeamsFx SDK](https://learn.microsoft.com/en-us/microsoftteams/platform/toolkit/teamsfx-sdk)
 
-</details>## Ideas on How to Implement it:
+</details>
+
+## Ideas on How to Implement it:
 
 Hereâ€™s are some ideas on how you can retrieve an access token for Microsoft Graph calls within a Teams chat using Bot Framework:
 

@@ -8,7 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> Azure provides a rich set of **platform services and tools** to help you build, deploy, modernize, and scale applications,  whether they’re cloud-native, containerized, or legacy apps being modernized.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -18,6 +17,10 @@ Last updated: 2026-01-29
   - [What is Azure Functions?](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview)
   
 </details>
+
+> Azure provides a rich set of **platform services and tools** to help you build, deploy, modernize, and scale applications,  whether they’re cloud-native, containerized, or legacy apps being modernized.
+
+
 
 > [!TIP]
 > Why Azure? Benefits:

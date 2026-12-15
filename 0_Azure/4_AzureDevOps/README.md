@@ -1,4 +1,4 @@
-﻿# Azure DevOps 
+# Azure DevOps 
 
 Costa Rica
 
@@ -9,10 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-## Items Duration 
-
-Any item (product backlog, task, user story, feature, etc) in Azure DevOps has two different attributes that allow you to track lifetime.
-![Alt text](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/img/AzureDevOps/%5Bimg%5D_AzureDevOpsDurationCycle.png)
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -21,6 +17,13 @@ Any item (product backlog, task, user story, feature, etc) in Azure DevOps has t
 - [Cycle Time and Lead Time Reference](https://docs.microsoft.com/en-us/azure/devops/report/dashboards/cycle-time-and-lead-time?view=azure-devops)
 
 </details>
+
+## Items Duration 
+
+Any item (product backlog, task, user story, feature, etc) in Azure DevOps has two different attributes that allow you to track lifetime.
+![Alt text](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/img/AzureDevOps/%5Bimg%5D_AzureDevOpsDurationCycle.png)
+
+
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

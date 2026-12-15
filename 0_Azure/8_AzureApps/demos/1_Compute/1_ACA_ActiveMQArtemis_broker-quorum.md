@@ -11,10 +11,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> Big picture: `ActiveMQ Artemis provides the messaging and HA logic; Azure Container Apps provides the resilient execution platform`
-> - `Artemis` is the brain: `It knows how to broker messages, enforce HA, and use voters to stay consistent.`
-> - `ACA` is the body: `It runs those brokers and voters in a resilient, elastic, cloud‑native environment.`
-> - Together: `You get a geo‑redundant, fault‑tolerant messaging backbone where failover is decided by quorum voters, and ACA ensures the containers are always healthy, distributed, and secure.`
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -27,6 +23,13 @@ Last updated: 2026-01-29
     <img width="1155" height="414" alt="image" src="https://github.com/user-attachments/assets/67cc7bd5-4cee-45b3-aaa3-64fad2de90cf" />
 
 </details>
+
+> Big picture: `ActiveMQ Artemis provides the messaging and HA logic; Azure Container Apps provides the resilient execution platform`
+> - `Artemis` is the brain: `It knows how to broker messages, enforce HA, and use voters to stay consistent.`
+> - `ACA` is the body: `It runs those brokers and voters in a resilient, elastic, cloud‑native environment.`
+> - Together: `You get a geo‑redundant, fault‑tolerant messaging backbone where failover is decided by quorum voters, and ACA ensures the containers are always healthy, distributed, and secure.`
+
+
 
 <details>
 <summary><b>Table of Content</b> (Click to expand)</summary>

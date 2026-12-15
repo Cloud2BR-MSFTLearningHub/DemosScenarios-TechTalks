@@ -8,8 +8,6 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-> [!NOTE]
-> A landing zone is a general `cloud framework that sets up the core structure for all workloads`. Each use case (like an app, data pipeline, or API) then builds on top of this framework, using the `same environments (Dev → Test → UAT → Prod) and CI/CD pipelines to move code safely into production.` It’s general by design, but `applied per use case.`
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -59,6 +57,11 @@ Last updated: 2026-01-29
 - SQL server/Grafana PE - [How to connect to Azure SQL sever from Azure AKS cluster via private endpoint](https://stackoverflow.com/questions/72438761/how-to-connect-to-azure-sql-sever-from-azure-aks-cluster-via-private-endpoint)
  
 </details>
+
+> [!NOTE]
+> A landing zone is a general `cloud framework that sets up the core structure for all workloads`. Each use case (like an app, data pipeline, or API) then builds on top of this framework, using the `same environments (Dev → Test → UAT → Prod) and CI/CD pipelines to move code safely into production.` It’s general by design, but `applied per use case.`
+
+
 
 ## Content 
 

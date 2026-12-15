@@ -11,8 +11,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> Azure Language Service is part of Azure AI, is cloud-based service that provides a suite of Natural Language Processing (NLP) features for understanding and analyzing text. It helps build intelligent applications using the web-based Language Studio, REST APIs, and client libraries, offering a comprehensive suite of AI services and tools for developers to build intelligent natural language solutions. <br/> 
-> It leverages state-of-the-art language models, including Z-Code++ and fine-tuned GPT models.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -22,6 +20,11 @@ Last updated: 2026-01-29
 - [azurerm_cognitive_account - terraform doc](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/cognitive_account)
 
 </details>
+
+> Azure Language Service is part of Azure AI, is cloud-based service that provides a suite of Natural Language Processing (NLP) features for understanding and analyzing text. It helps build intelligent applications using the web-based Language Studio, REST APIs, and client libraries, offering a comprehensive suite of AI services and tools for developers to build intelligent natural language solutions. <br/> 
+> It leverages state-of-the-art language models, including Z-Code++ and fine-tuned GPT models.
+
+
 
 ## Overview
 

@@ -1,4 +1,4 @@
-﻿# Azure Databricks
+# Azure Databricks
 
 Costa Rica
 
@@ -7,6 +7,7 @@ Costa Rica
 Last updated: 2026-01-29
 
 ----------
+
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -22,7 +23,9 @@ Last updated: 2026-01-29
 - [Query data in Azure Synapse Analytics](https://learn.microsoft.com/en-us/azure/databricks/connect/external-systems/synapse-analytics)
 - [Connection from databricks to azure synapse](https://stackoverflow.com/questions/72873898/connection-from-databricks-to-azure-synapse)
 
-</details>## Introduction to Azure Databricks
+</details>
+
+## Introduction to Azure Databricks
 
 > Azure Databricks is a comprehensive analytics platform for big data and AI, built on Apache Spark. It offers a collaborative workspace for data engineers, scientists, and analysts to engage in data processing, machine learning, and real-time analytics.
 

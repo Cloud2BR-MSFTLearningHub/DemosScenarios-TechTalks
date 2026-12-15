@@ -8,12 +8,6 @@ Last updated: 2026-01-29
 
 ----------
 
-> - **Cost Flexibility & Cloud-Native Model**: Logic Apps offers `pay-per-use (Consumption) or predictable pricing (Standard).` No heavy upfront licensing, ideal for scaling Manhattan Active integrations and EDI flows.
-> - **Enterprise-Grade EDI/B2B Support**: Built-in `AS2, X12, EDIFACT actions with Integration Account Premium (unlimited artifacts, VNET support).` Plus `lossless B2B tracking via Azure Data Explorer for compliance.`
-> - **Hybrid & Multicloud Ready**: APIM self-hosted gateway can run near `Manhattan on GCP while keeping governance centralized in Azure`, reducing `latency and egress costs.`
-> - **Developer Productivity & Automation**: Visual workflow designer, 400+ connectors, `CI/CD with Azure DevOps/GitHub Actions`, and `Infrastructure-as-Code support.`
-
-https://github.com/user-attachments/assets/14f21262-a153-4a8b-880e-5a53ced605f6
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -22,6 +16,15 @@ https://github.com/user-attachments/assets/14f21262-a153-4a8b-880e-5a53ced605f6
 - [Storage queues and Service Bus queues - compared and contrasted](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-azure-and-service-bus-queues-compared-contrasted)
 
 </details>
+
+> - **Cost Flexibility & Cloud-Native Model**: Logic Apps offers `pay-per-use (Consumption) or predictable pricing (Standard).` No heavy upfront licensing, ideal for scaling Manhattan Active integrations and EDI flows.
+> - **Enterprise-Grade EDI/B2B Support**: Built-in `AS2, X12, EDIFACT actions with Integration Account Premium (unlimited artifacts, VNET support).` Plus `lossless B2B tracking via Azure Data Explorer for compliance.`
+> - **Hybrid & Multicloud Ready**: APIM self-hosted gateway can run near `Manhattan on GCP while keeping governance centralized in Azure`, reducing `latency and egress costs.`
+> - **Developer Productivity & Automation**: Visual workflow designer, 400+ connectors, `CI/CD with Azure DevOps/GitHub Actions`, and `Infrastructure-as-Code support.`
+
+https://github.com/user-attachments/assets/14f21262-a153-4a8b-880e-5a53ced605f6
+
+
 
 ## What is Manhattan Active platform?
 

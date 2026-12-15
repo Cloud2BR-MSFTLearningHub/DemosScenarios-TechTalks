@@ -1,4 +1,4 @@
-﻿# Azure Analytics
+# Azure Analytics
 
 Costa Rica
 
@@ -9,13 +9,7 @@ Last updated: 2026-01-29
 
 ----------
 
-## Content
 
-- [Microsoft Fabric](./0_Fabric/README.md)
-- [Azure Synapse Analytics](./1_SynapseAnalytics/README.md)
-- [Azure Event Hubs](./2_EventHubs)
-- [Azure Databricks](./3_Databricks)
-  
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
 
@@ -29,6 +23,15 @@ Last updated: 2026-01-29
 | Data Integration | Service | [Azure Data Factory](https://azure.microsoft.com/en-us/products/data-factory/) | Azure Data Factory is a cloud-based data integration service that allows you to create data-driven workflows for orchestrating data movement and transforming data at scale. <br/> <br/> For more information: <br/> [Azure Data Factory Overview](https://azure.microsoft.com/en-us/products/data-factory/) <br/> [What is Azure Data Factory?](https://learn.microsoft.com/en-us/azure/data-factory/introduction) <br/> [Azure Data Factory Learning documents](https://learn.microsoft.com/en-us/azure/data-factory/). |
 
 </details>
+
+## Content
+
+- [Microsoft Fabric](./0_Fabric/README.md)
+- [Azure Synapse Analytics](./1_SynapseAnalytics/README.md)
+- [Azure Event Hubs](./2_EventHubs)
+- [Azure Databricks](./3_Databricks)
+  
+
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

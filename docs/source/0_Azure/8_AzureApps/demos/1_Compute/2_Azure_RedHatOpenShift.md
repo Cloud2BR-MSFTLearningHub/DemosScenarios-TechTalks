@@ -9,9 +9,6 @@ Last updated: 2026-01-29
 
 ----------
 
-`Red Hat OpenShift is built on open source technologies, but the commercial Red Hat OpenShift product itself is not fully open source. Instead, its upstream community project called OKD (Origin Kubernetes Distribution) is the open source version that powers Red Hat OpenShift`
-
-> Red Hat OpenShift is a Kubernetes-based container platform, and Azure Red Hat OpenShift (ARO) is the same OpenShift technology but offered as a fully managed service running on Azure infrastructure, jointly operated and supported by Microsoft and Red Hat.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -29,6 +26,12 @@ Last updated: 2026-01-29
 - [Red Hat OpenShift Ecosystem](https://github.com/redhat-openshift-ecosystem)  - GH org
 
 </details>
+
+`Red Hat OpenShift is built on open source technologies, but the commercial Red Hat OpenShift product itself is not fully open source. Instead, its upstream community project called OKD (Origin Kubernetes Distribution) is the open source version that powers Red Hat OpenShift`
+
+> Red Hat OpenShift is a Kubernetes-based container platform, and Azure Red Hat OpenShift (ARO) is the same OpenShift technology but offered as a fully managed service running on Azure infrastructure, jointly operated and supported by Microsoft and Red Hat.
+
+
 
 
 <details>
