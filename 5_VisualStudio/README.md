@@ -26,7 +26,7 @@ Last updated: 2026-01-29
 
 ## Important
 
-These notes are a learning guide and not a substitute for the Microsoft License Terms, Microsoft Product Terms, Product Use Rights, or advice from a qualified licensing professional. Rights can vary by purchase date, agreement, channel, edition, and customer terms.
+> These notes are a learning guide and not a substitute for the Microsoft License Terms, Microsoft Product Terms, Product Use Rights, or advice from a qualified licensing professional. Rights can vary by purchase date, agreement, channel, edition, and customer terms.
 
 ## References
 
