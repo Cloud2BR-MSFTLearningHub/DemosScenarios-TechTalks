@@ -19,7 +19,7 @@ Last updated: 2026-01-29
 
 ## Demos
 
-1. [Microsoft Cloud PKI overview](./demos/6_MicrosoftCloudPKI.md)
+1. [Microsoft Cloud PKI overview](./demos/MicrosoftCloudPKI/)
 
 > Understanding the distinctions between data governance, management, and security is essential for effective data handling and protection. The table below highlights these differences, including relevant Microsoft products and usage examples. 
 
