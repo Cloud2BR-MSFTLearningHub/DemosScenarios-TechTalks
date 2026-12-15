@@ -1,6 +1,15 @@
 # Visual Studio
 
-Microsoft Visual Studio licensing resources and customer-review scenarios.
+Atlanta, USA 
+
+[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
+
+Last updated: 2026-01-29
+
+----------
+
+> Microsoft Visual Studio licensing resources and customer-review scenarios.
+
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>
@@ -25,3 +34,9 @@ These notes are a learning guide and not a substitute for the Microsoft License 
 - [Visual Studio Pricing: Compare Subscription Plans & Costs](https://visualstudio.microsoft.com/vs/pricing/?tab=paid-subscriptions)
 - [Visual Studio 2015 Licensing White Paper](https://www.microsoft.com/en-us/download/details.aspx?id=13350)
 
+<!-- START BADGE -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
+  <p>Refresh Date: 2026-04-07</p>
+</div>
+<!-- END BADGE -->
