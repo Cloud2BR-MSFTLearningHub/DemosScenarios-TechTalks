@@ -1,4 +1,4 @@
-# Power Bi: Cloud Connections & Gateways
+﻿# Power Bi: Cloud Connections & Gateways
 
 Costa Rica
 
@@ -8,7 +8,7 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-## Wiki 
+## Wiki
 
 <details>
 <summary><b>Table of Wiki</b> (Click to expand)</summary>
@@ -28,11 +28,11 @@ Last updated: 2026-01-29
 
 </details>
 
-## Content 
+## Content
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>
-  
+
 - [Power Bi: Cloud Connections & Gateways](#power-bi-cloud-connections--gateways)
     - [Wiki](#wiki)
     - [Content](#content)
@@ -80,11 +80,11 @@ Managing cloud connections in Power BI, below you can find differences between p
 | --- | --- |
 | Private | Contains sensitive or confidential information, and the visibility of the data source may be restricted to authorized users. It is completely isolated from other data sources. Examples include Facebook data, a text file containing stock awards, or a workbook containing an employee review. |
 | Organizational    | Limits the visibility of a data source to a trusted group of people. It is isolated from all Public data sources, but is visible to other Organizational data sources. A common example is a Microsoft Word document on an intranet SharePoint site with permissions enabled for a trusted group. |
-| Public | Gives everyone visibility to the data. Only files, internet data sources, or workbook data can be marked Public. Examples include data from a Wikipedia page, or a local file containing data copied from a public web page.| 
+| Public | Gives everyone visibility to the data. Only files, internet data sources, or workbook data can be marked Public. Examples include data from a Wikipedia page, or a local file containing data copied from a public web page.|
 
-Steps: 
+Steps:
 - Go to [Power Bi](https://app.powerbi.com/)
-- Click on ⚙️, and go to `Manage connections and gateways`
+- Click on âš™ï¸, and go to `Manage connections and gateways`
 
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/248c9c85-2a86-426e-b5dd-d30ec715c52c">
 
@@ -94,7 +94,7 @@ Steps:
 
 ### Managing Connections
 
-> - `Switching to Shareable Connections`: If you want to switch from a personal cloud connection to a shareable one, you can do so in the Semantic model settings. This allows you to leverage the benefits of shareable connections, such as easier management and sharing capabilities. <br/> 
+> - `Switching to Shareable Connections`: If you want to switch from a personal cloud connection to a shareable one, you can do so in the Semantic model settings. This allows you to leverage the benefits of shareable connections, such as easier management and sharing capabilities. <br/>
 > - `Granular Access Control`: Power BI allows for granular access control at the tenant, workspace, and semantic model levels. This means you can enforce access policies to ensure that only authorized users can create or use specific connections.
 
 - To assign the connection a semantic model, click on `...` over your semantic model, and go to `Settings`
@@ -105,7 +105,7 @@ Steps:
 
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/a38641f4-4139-429a-9f8e-81de965ddc0d">
 
-- Another way go to that view og assign the connection, you can click on ⚙️, and go to `Power Bi Settings`. Search for your semantic models, and the `Gateway and cloud connections`:
+- Another way go to that view og assign the connection, you can click on âš™ï¸, and go to `Power Bi Settings`. Search for your semantic models, and the `Gateway and cloud connections`:
 
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/549fd9e3-eed8-41cc-ad20-65887ae99838">
 
@@ -118,17 +118,17 @@ The admin monitoring workspace in Microsoft Fabric is designed for `administrato
 Steps to setup admin monitoring workspace:
 
 - Go to [Power Bi](https://app.powerbi.com/)
-- Click on ⚙️, and go to `Admin portal`
+- Click on âš™ï¸, and go to `Admin portal`
 - Under `Usage metrics`, and go to `Open admin monitoring workspace`
-  
+
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/fcf3adfa-ff37-488d-8bb0-165a6aa87a6d">
 
-> The report can be accessed from the Admin monitoring workspace and is designed for admins to analyze various usage scenarios. 
+> The report can be accessed from the Admin monitoring workspace and is designed for admins to analyze various usage scenarios.
 
 | Report Name | Details |
-| --- | --- | 
+| --- | --- |
 | Feature Usage and Adoption Report | This report provides an in-depth analysis of how different features are utilized and adopted across your Microsoft Fabric tenant. It includes pages for activity overview, analysis, and detailed activity scenarios, helping identify which users are making use of cloud connections. |
-| Purview Hub | Offers insights into data governance and compliance. It helps administrators manage and monitor data policies, ensuring that data usage aligns with organizational standards and regulatory requirements. | 
+| Purview Hub | Offers insights into data governance and compliance. It helps administrators manage and monitor data policies, ensuring that data usage aligns with organizational standards and regulatory requirements. |
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/7b40d8a6-bdf8-4a9c-b5dc-1772823c6c3e">
 
@@ -159,14 +159,14 @@ Benefits of sharing the semantic model:
 - Click on `...`, and select `Manage permissions`
 
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/7a0d0a96-6519-4d84-bd56-5aa7c2497cea">
-  
+
 - You will see something like this:
 
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/11633c88-d19d-4e33-bf33-24c985afbb78">
 
 ## Restrict Access from new gateway connections
 
-> Facilitate secure data transfer between Power BI or Power Apps and non-cloud data sources like on-premises SQL Server databases or SharePoint sites. 
+> Facilitate secure data transfer between Power BI or Power Apps and non-cloud data sources like on-premises SQL Server databases or SharePoint sites.
 
 Gateway Roles:
 
@@ -188,9 +188,9 @@ Connection Roles:
 Steps to Manage Gateway and Connection Roles:
 
 - Go to [Power Bi/Fabric admin center](https://app.powerbi.com/)
-- Click on ⚙️, and go to `Manage Connections and Gateways`
+- Click on âš™ï¸, and go to `Manage Connections and Gateways`
 - Choose `Connections`, `On premises data gateway` or `Virtual Network data gateways`:
-   
+
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/7c102a22-9040-4ba8-b17a-720c5dd88dd3">
 
 - Click on `...`, and select `Manage users`:

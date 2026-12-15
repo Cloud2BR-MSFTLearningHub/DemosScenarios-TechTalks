@@ -1,4 +1,4 @@
-# Azure Q&A Bot Document Based - Overview
+﻿# Azure Q&A Bot Document Based - Overview
 
 Costa Rica
 
@@ -42,7 +42,7 @@ graph TD
     I -->|Track performance and health| C
 ```
 
-## Solution Architecture 
+## Solution Architecture
 
 1. Document Storage
     - **Azure Blob Storage**: Store your documents in Azure Blob Storage. This service is scalable and cost-effective for storing large amounts of unstructured data. Ensure that all data stored in Azure Blob Storage is encrypted at rest and in transit.
@@ -61,8 +61,8 @@ graph TD
 8. Scalability: Consider how the architecture can scale to handle increased loads or additional document types. For example:
     - Azure Blob Storage and Azure AI Search are designed to scale automatically to handle large volumes of data.
     - Azure Functions can scale out to handle more requests as needed.
-    
-## E.g Workflow 
+
+## E.g Workflow
 1. **User Query**: The user asks a question via the bot.
 2. **Query Processing**: The bot sends the query to an Azure Function.
 3. **Document Intelligence**: The Azure Function uses Document Intelligence to extract relevant data from the documents.

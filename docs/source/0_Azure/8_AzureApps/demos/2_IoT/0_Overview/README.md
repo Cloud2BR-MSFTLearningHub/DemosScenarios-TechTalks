@@ -1,4 +1,4 @@
-# IoT with Azure - Overview 
+﻿# IoT with Azure - Overview
 
 Costa Rica
 
@@ -31,7 +31,7 @@ Last updated: 2026-01-29
 > - From there, `requests flow into the Application and Compute layer`. Here, we run our `business logic and core workloads` using Azure App Service for web apps, Azure Functions for serverless event-driven tasks, Azure Container Apps for microservices, and AKS (Azure Kubernetes Service) for orchestrating containers at scale.
 > - Next, we have Integration and Messaging. This is where Azure Event Hubs `ingests large streams of data,` Service Bus `handles reliable messaging between services,` and Logic Apps `automate workflows. Functions can also be used here for custom integrations.`
 > - All the `data generated and processed moves into our Data and Storage layer.` We use SQL Database for relational data, Cosmos DB for globally distributed NoSQL, Blob Storage for unstructured files, Redis Cache for fast in-memory access, and PostgreSQL for open-source database needs.
-> - For intelligence and insights, we leverage the AI and Analytics layer. Azure’s AI Services `provide prebuilt APIs for vision, speech, and language.` Machine Learning `let's us build and deploy models.` Synapse Analytics `handles big data and warehousing,` Power BI `visualizes our data, and AI Search enables powerful search capabilities.`
+> - For intelligence and insights, we leverage the AI and Analytics layer. Azureâ€™s AI Services `provide prebuilt APIs for vision, speech, and language.` Machine Learning `let's us build and deploy models.` Synapse Analytics `handles big data and warehousing,` Power BI `visualizes our data, and AI Search enables powerful search capabilities.`
 > - Wrapping everything is Security and Monitoring. Azure Monitor `keeps an eye on our resources,` Key Vault `secures our secrets,` Defender for Cloud `protects against threats,` and Microsoft Sentinel provides SIEM (Security Information and Event Management)
 
 <img width="1600" height="933" alt="image" src="https://github.com/user-attachments/assets/ae012d37-6e70-4a43-803d-3e0dbda0d06d" />

@@ -1,4 +1,4 @@
-# Fabric Capacity Reservations - Overview
+﻿# Fabric Capacity Reservations - Overview
 
 Costa Rica
 
@@ -9,8 +9,8 @@ Last updated: 2026-01-29
 ------------------------------------------
 
 > Each license level provides different amounts of computational power and features, allowing organizations to choose the one that best fits their needs <br/> <br/>
-> `Pay-as-you-go` capacities related with specific Azure `resource groups`. This allows you to manage and allocate resources within your organizational structure more effectively. <br/> 
-> `Reservation` capacities are managed at the `subscription level`. This means you can’t directly associate them with individual resource groups. Instead, they apply to the entire subscription, providing a discount for committing to a certain amount of capacity over a period of time.
+> `Pay-as-you-go` capacities related with specific Azure `resource groups`. This allows you to manage and allocate resources within your organizational structure more effectively. <br/>
+> `Reservation` capacities are managed at the `subscription level`. This means you canâ€™t directly associate them with individual resource groups. Instead, they apply to the entire subscription, providing a discount for committing to a certain amount of capacity over a period of time.
 > Assign the capacity to your workspace
 
 > [!NOTE]
@@ -21,7 +21,7 @@ Last updated: 2026-01-29
 
 <details>
 <summary><b>Lis of References</b> (Click to expand)</summary>
-  
+
 - [Microsoft Fabric trial capacity](https://learn.microsoft.com/en-us/fabric/get-started/fabric-trial)
 - [Buy a Microsoft Fabric subscription](https://learn.microsoft.com/en-us/fabric/enterprise/buy-subscription)
 - [Microsoft Fabric pricing table: compute + storage](https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/)
@@ -48,7 +48,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview 
+## Overview
 
 | **Benefit**               | **Description**                                                                                       |
 |---------------------------|-------------------------------------------------------------------------------------------------------|
@@ -69,9 +69,9 @@ Overall process:
 > Microsoft Fabric `Reservations are agreements` for a specific time period and compute capacity. Whether using the Pay-as-you-go model or reservations, you need to create the Microsoft Fabric Capacity within a resource group. <br/> <br/>
 > Reservations in Azure, including Microsoft Fabric `reservations`, are `managed at the subscription level`. This means that the reserved capacity units (CUs) apply to the entire subscription, not to individual resource groups. <br/>
 > - `Reservations`: Provide a `subscription-wide discount` for committing to a certain amount of capacity over a period of time. <br/>
-> - `Capacity Creation`: You create and manage Fabric `capacities within specific resource groups`, but the `cost benefits from the reservation apply at the subscription level`. 
+> - `Capacity Creation`: You create and manage Fabric `capacities within specific resource groups`, but the `cost benefits from the reservation apply at the subscription level`.
 
-> While manage resources within resource groups, the reservation’s cost benefits are applied across the entire subscription.
+> While manage resources within resource groups, the reservationâ€™s cost benefits are applied across the entire subscription.
 
 | **Aspect** | **Details** |
 |------------|-------------|
@@ -98,7 +98,7 @@ Overall process:
 
 4. Choose a Subscription: Select the subscription you want to use for the reservation.
 5. Select a Scope: Define the scope of the reservation
-    
+
     | **Scope Option**         | **Description**                                                                                       |
     |--------------------------|-------------------------------------------------------------------------------------------------------|
     | **Single resource group**| Applies the reservation discount to the matching resources in the selected resource group only.       |
@@ -146,7 +146,7 @@ Overall process:
 ## Assign Workspace Capacity
 
 - **Log In**: Open your web browser and go to the Power BI Admin portal. Log in using your administrator credentials.
-- **Navigate to Admin Portal**: Once logged in, click on the gear icon (⚙️) in the top right corner and select `Admin Portal` from the dropdown menu.
+- **Navigate to Admin Portal**: Once logged in, click on the gear icon (âš™ï¸) in the top right corner and select `Admin Portal` from the dropdown menu.
 
    <img width="550" alt="image" src="https://github.com/user-attachments/assets/ec0c32dc-17aa-46c5-9912-1f5920d7e0d3">
 
@@ -159,7 +159,7 @@ Overall process:
 
 ## How to Change Scope of a Reservation
 
-> - **Permissions**: Ensure you have the necessary permissions to change the scope. Typically, you need to be an owner or have the reservation purchaser role on the subscription. <br/> 
+> - **Permissions**: Ensure you have the necessary permissions to change the scope. Typically, you need to be an owner or have the reservation purchaser role on the subscription. <br/>
 > - **Impact**: Changing the scope can affect how the reservation discount is applied across your resources, so make sure to review the changes carefully.
 
 1. **Sign in to the Azure Portal**: Go to the Azure portal and sign in with your credentials.

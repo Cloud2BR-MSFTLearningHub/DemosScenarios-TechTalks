@@ -1,8 +1,8 @@
-# Optimizing Chatbot Efficiency
+﻿# Optimizing Chatbot Efficiency
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -20,10 +20,10 @@ Last updated: 2026-01-29
 - [Example](#example)
 - [Other considerations:](#other-considerations)
 - [Wiki](#wiki)
- 
+
 </details>
 
-      
+
 > Find below strategies to enhance process efficiency, these approaches can significantly reduce computational demands and enhance model efficiency in chatbot applications.
 
 - [Contextual Memory](#implement-contextual-memory-in-the-application): Retain conversation context on the server and include relevant context with each model request. The model still processes the context sent with the request.
@@ -32,7 +32,7 @@ Last updated: 2026-01-29
 - **Parameterization**: Use a parameterized format for prompts to allow dynamic input substitution, reducing prompt size while keeping it flexible.
 - **Preprocessing**: Clean and preprocess input data to eliminate unnecessary whitespace, punctuation, and formatting issues, optimizing prompt processing efficiency.
 
-## General Overview 
+## General Overview
 ### Set Up Your Azure Environment
 
 | **Task**                    | **Steps**|
@@ -42,7 +42,7 @@ Last updated: 2026-01-29
 
 ### Set Up a Database for Context Storage
 
-> Using Azure SQL Database: 
+> Using Azure SQL Database:
 
 1. Create an Azure SQL Database:
     - In the Azure Portal, click on `Create a resource`.
@@ -52,8 +52,8 @@ Last updated: 2026-01-29
 2. Configure the Database:
     - Set up the firewall rules to allow your application to connect to the database.
     - Create a table to store conversation context.
-    
-    ```sql 
+
+    ```sql
     CREATE TABLE context (
         user_id NVARCHAR(50) PRIMARY KEY,
         conversation NVARCHAR(MAX)
@@ -65,13 +65,13 @@ Last updated: 2026-01-29
 > Store and manage conversation context on the server. The application retrieves and sends the relevant context along with the latest message; storing it does not automatically make it available to the model.
 
 - Set Up a Server: To store the conversation context. This can be done using a web server with a database.
-- Store Conversation Context: When a user sends a message, store the conversation context in a database. This context can include the user’s previous messages, the bot’s responses, and any other relevant information.
+- Store Conversation Context: When a user sends a message, store the conversation context in a database. This context can include the userâ€™s previous messages, the botâ€™s responses, and any other relevant information.
 - Retrieve Context: When a new message is received, retrieve the stored context from the database. Combine this context with the new user message to form the prompt for the model.
-- Update Context: After generating a response, update the stored context with the new user message and the bot’s response.
+- Update Context: After generating a response, update the stored context with the new user message and the botâ€™s response.
 
 ### Example
 
-> Here’s a simplified example using Python and a database like Azure SQL. See the [Azure SQL Python quickstart](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-python-quickstart?view=azuresql&tabs=windows%2Csql-auth#add-code-to-connect-to-azure-sql-database). Azure OpenAI On Your Data retired on October 14, 2026; see Microsoft's [migration guidance and alternatives](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/use-your-data).
+> Hereâ€™s a simplified example using Python and a database like Azure SQL. See the [Azure SQL Python quickstart](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-python-quickstart?view=azuresql&tabs=windows%2Csql-auth#add-code-to-connect-to-azure-sql-database). Azure OpenAI On Your Data retired on October 14, 2026; see Microsoft's [migration guidance and alternatives](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/use-your-data).
 
 > This is a minimal illustration, not production-ready conversation storage. Authenticate and authorize each user, isolate tenants and conversations, prevent concurrent updates from overwriting one another, define retention and deletion, and use managed identity or a secure secret store instead of embedding credentials.
 
@@ -92,11 +92,11 @@ connection_string = (
 )
 
 def get_db_connection():
-    ## Establish a connection to the Azure SQL database.## 
+    ## Establish a connection to the Azure SQL database.##
     return pyodbc.connect(connection_string)
 
 def create_table():
-    ## Create the context table if it doesn't exist.## 
+    ## Create the context table if it doesn't exist.##
     with get_db_connection() as conn:
         if conn:
             with conn.cursor() as cursor:
@@ -112,7 +112,7 @@ def create_table():
                 conn.commit()
 
 def store_context(user_id, conversation):
-    ## Store the conversation context in the database.## 
+    ## Store the conversation context in the database.##
     with get_db_connection() as conn:
         if conn:
             with conn.cursor() as cursor:
@@ -120,15 +120,15 @@ def store_context(user_id, conversation):
                 MERGE INTO context AS target
                 USING (SELECT ? AS user_id, ? AS conversation) AS source
                 ON (target.user_id = source.user_id)
-                WHEN MATCHED THEN 
+                WHEN MATCHED THEN
                     UPDATE SET conversation = source.conversation
-                WHEN NOT MATCHED THEN 
+                WHEN NOT MATCHED THEN
                     INSERT (user_id, conversation) VALUES (source.user_id, source.conversation);
                 ''', (user_id, conversation))
                 conn.commit()
 
 def retrieve_context(user_id):
-    ## Retrieve the conversation context from the database.## 
+    ## Retrieve the conversation context from the database.##
     with get_db_connection() as conn:
         if conn:
             with conn.cursor() as cursor:
@@ -145,14 +145,14 @@ def retrieve_context(user_id):
 ```python
 import os
 from openai import AzureOpenAI
-    
+
 client = AzureOpenAI(
-    api_key=os.getenv("AZURE_OPENAI_API_KEY"),  
+    api_key=os.getenv("AZURE_OPENAI_API_KEY"),
     api_version="2024-02-01",
     azure_endpoint = os.getenv("AZURE_OPENAI_ENDPOINT")
     )
 
-#This will correspond to the custom name you chose for your deployment when you deployed a model. 
+#This will correspond to the custom name you chose for your deployment when you deployed a model.
 deployment_name='REPLACE_WITH_YOUR_DEPLOYMENT_NAME'
 
 # Function to send prompt to the model

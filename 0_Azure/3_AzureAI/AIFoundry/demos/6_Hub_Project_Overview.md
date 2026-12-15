@@ -1,4 +1,4 @@
-# Understanding project vs Hub in Azure AI platform - Overview
+﻿# Understanding project vs Hub in Azure AI platform - Overview
 
 > These screenshots illustrate a historical Foundry experience. Deployment visibility depends on the selected resource, connections, and permissions; the screenshots are not an isolation or authorization guarantee. Consult the current [resource overview](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/ai-resources) and [access guidance](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/hub-rbac-azure-ai-foundry?view=foundry-classic).
 
@@ -20,7 +20,7 @@ Last updated: 2026-01-29
 - [Manage and increase quotas for hub resources](https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/hub-quota)
 
   <img width="1542" height="950" alt="image" src="https://github.com/user-attachments/assets/20f0e813-a69f-4f62-843c-e83873f82efb" />
- 
+
 </details>
 
 
@@ -40,13 +40,13 @@ E.g:
 
      <img width="1115" height="506" alt="image" src="https://github.com/user-attachments/assets/7ce89e2a-498e-4395-875b-1f9a34490acc" />
 
- - Depending on who the parent is, you’ll see the deployments show up differently. For example, when the project has the hub or AI Foundry as the parent, it’s group by the AI service. (e.g yellow marked)
+ - Depending on who the parent is, youâ€™ll see the deployments show up differently. For example, when the project has the hub or AI Foundry as the parent, itâ€™s group by the AI service. (e.g yellow marked)
 
- 
+
      <img width="1115" height="506" alt="image" src="https://github.com/user-attachments/assets/1689b1b9-a930-445a-8d8b-6c1eb445f73b" />
 
 - Inherited permissions associated with the resources linked to the project:
- 
+
     <img width="1223" height="556" alt="image" src="https://github.com/user-attachments/assets/40dd4a2b-5a92-46f4-8855-e32773333d0d" />
 
     <img width="1450" height="639" alt="image" src="https://github.com/user-attachments/assets/87595fc8-f4cb-4200-a012-96ec3148d24a" />

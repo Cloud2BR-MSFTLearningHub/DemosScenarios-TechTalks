@@ -1,4 +1,4 @@
-# Custom Roles - RBAC ( Role-Based Access Control)
+﻿# Custom Roles - RBAC ( Role-Based Access Control)
 
 Costa Rica
 
@@ -28,7 +28,7 @@ Last updated: 2026-01-29
 </details>
 
 
-## Overview 
+## Overview
 
 > Custom roles are user-defined roles that provide fine-grained access management to Azure resources. Unlike built-in roles, which come predefined with a set of permissions, custom roles allow you to specify exactly what actions can be performed and on which resources. <br/>
 
@@ -48,7 +48,7 @@ Custom roles are used to:
 - `Enhance Security`: By limiting permissions to the minimum required, you enhance the security of your Azure environment.
 - `Improve Compliance`: Ensure that users have permissions that align with organizational policies and compliance requirements.
 
-  
+
 ## How to Setup
 
 Custom roles can be created using various methods:
@@ -147,9 +147,9 @@ Custom roles can be created using various methods:
     ```powershell
      az role definition create --role-definition {file-name}.json
     ```
-    
+
     In this example:
-    
+
     ```powershell
     az role definition create --role-definition custom_role.json
     ```
@@ -173,7 +173,7 @@ Custom roles can be created using various methods:
     <img width="600" alt="image" src="https://github.com/user-attachments/assets/3da6fd4a-f968-45ad-b285-dc834846cc0a">
 
   - Search for the role name in either the `Job Function Roles` or `Privileged Administrator Roles` tabs. Select the role, click on `+ Select members`, add the required members, and finally click on `Review + assign`:
-  
+
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/10a5b8d3-8ff0-49eb-aaa6-a3271e1baa0c">
 
 7. Once you assign the role, the new member will receive an email similar to this:
@@ -193,9 +193,9 @@ Custom roles can be created using various methods:
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/454b915d-0f9c-41f9-91e1-97c6716cf074" />
 
-| Before the change | After the change | 
-| --- | --- | 
-| <img width="550" alt="image" src="https://github.com/user-attachments/assets/a8aed7bc-7f7a-43b0-8eee-789ed6397f31"> | <img width="650" alt="image" src="https://github.com/user-attachments/assets/cf6af4cf-8479-499b-b002-1a1c783c5b59" /> | 
+| Before the change | After the change |
+| --- | --- |
+| <img width="550" alt="image" src="https://github.com/user-attachments/assets/a8aed7bc-7f7a-43b0-8eee-789ed6397f31"> | <img width="650" alt="image" src="https://github.com/user-attachments/assets/cf6af4cf-8479-499b-b002-1a1c783c5b59" /> |
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/813f1137-c16e-464d-b8bf-41761578ba9a" />
 

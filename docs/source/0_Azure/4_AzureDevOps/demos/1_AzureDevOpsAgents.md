@@ -1,4 +1,4 @@
-# Azure DevOps Agents
+﻿# Azure DevOps Agents
 
 Costa Rica
 
@@ -24,7 +24,7 @@ Last updated: 2026-01-29
 
 </details>
 
-> `Agents` are the workers that run your build and deployment jobs. 
+> `Agents` are the workers that run your build and deployment jobs.
 
 There are two main types of agents:
 
@@ -54,7 +54,7 @@ They consist of several components:
 
 ## Setting Up macOS Agents
 
-For `macOS`, you can use both Microsoft-hosted and self-hosted agents. 
+For `macOS`, you can use both Microsoft-hosted and self-hosted agents.
 
 ```mermaid
 graph TD
@@ -136,7 +136,7 @@ Setting up a self-hosted macOS agent involves a few more steps but gives you mor
       | 8/20/2024  8:00 AM    |  2753  | run-docker.sh |
       | 8/20/2024  8:00 AM    |  2014  | run.sh        |
 
-   - Follow the prompts to configure the agent. You’ll need:
+   - Follow the prompts to configure the agent. Youâ€™ll need:
      - Your Azure DevOps organization URL.
      - A Personal Access Token (PAT) for authentication, Service Principals, or Device Code Flow (Entra ID) for registering the agent.
 

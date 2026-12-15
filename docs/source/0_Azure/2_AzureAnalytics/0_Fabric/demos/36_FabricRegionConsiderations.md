@@ -1,8 +1,8 @@
-# Fabric region availability - Overview \&  Considerations
+﻿# Fabric region availability - Overview \&  Considerations
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -34,25 +34,25 @@ Last updated: 2026-01-29
 
 </details>
 
-## West Regions 
+## West Regions
 
 > As today, please click here to read more about [Fabric region availability](https://learn.microsoft.com/en-us/fabric/admin/region-availability)
 
-| **Region**   | **Available Copilot Workloads**                     | **Unavailable Features**                                                                 | 
+| **Region**   | **Available Copilot Workloads**                     | **Unavailable Features**                                                                 |
 |--------------|-----------------------------------------------------|-------------------------------------------------------------------------------------------|
 | **West US**  | - Dataflows<br>- Exploration<br>- Synapse Notebook  | - Mirroring for Azure SQL Managed Instance<br>- User Data Functions<br>- [Managed Private Endpoints](https://learn.microsoft.com/en-us/fabric/security/security-managed-private-endpoints-overview) |
 | **West US 2**| - Dataflows<br>- Exploration<br>- Synapse Notebook  | - Mirroring for Azure SQL Managed Instance<br>- User Data Functions<br>- Dataflow Gen2 with CI/CD |
-| **West US 3**| - Dataflows<br>- Synapse Notebook                   | - User Data Functions<br>- Dataflow Gen2 with CI/CD               | 
+| **West US 3**| - Dataflows<br>- Synapse Notebook                   | - User Data Functions<br>- Dataflow Gen2 with CI/CD               |
 
 ## Copilot Workload
 
 | **Copilot Workload**     | **What it is**                                                                 | **Copilot's Role**                                                                                                                                                                                                 | **Use Case**                                                                                          |
 |--------------------------|--------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| **Dataflows (Copilot)**  | A low-code/no-code tool for data transformation and preparation.              | Helps build and transform data pipelines using natural language. Copilot generates transformation steps based on user instructions like:<br>• "Clean this column"<br>• "Merge these tables"<br>• "Remove nulls"     | Ideal for business analysts or data engineers who want to automate ETL processes without coding.       |
-| **Exploration (Copilot)**| A feature that allows users to explore datasets interactively.                | Assists in understanding data by:<br>• Answering questions<br>• Generating summaries<br>• Suggesting visualizations or queries<br>• Highlighting trends, outliers, and patterns                                   | Great for data analysts or business users seeking quick insights without writing queries.              |
-| **Synapse Notebook (Copilot)** | A notebook environment (like Jupyter) for data science and engineering tasks. | Acts as an AI assistant that:<br>• Suggests code snippets (Python, Spark, SQL)<br>• Helps with data exploration and visualization<br>• Recommends ML models<br>• Offers debugging tips and documentation          | Perfect for data scientists and engineers working with large datasets, machine learning, or analytics. |
+| **Dataflows (Copilot)**  | A low-code/no-code tool for data transformation and preparation.              | Helps build and transform data pipelines using natural language. Copilot generates transformation steps based on user instructions like:<br>â€¢ "Clean this column"<br>â€¢ "Merge these tables"<br>â€¢ "Remove nulls"     | Ideal for business analysts or data engineers who want to automate ETL processes without coding.       |
+| **Exploration (Copilot)**| A feature that allows users to explore datasets interactively.                | Assists in understanding data by:<br>â€¢ Answering questions<br>â€¢ Generating summaries<br>â€¢ Suggesting visualizations or queries<br>â€¢ Highlighting trends, outliers, and patterns                                   | Great for data analysts or business users seeking quick insights without writing queries.              |
+| **Synapse Notebook (Copilot)** | A notebook environment (like Jupyter) for data science and engineering tasks. | Acts as an AI assistant that:<br>â€¢ Suggests code snippets (Python, Spark, SQL)<br>â€¢ Helps with data exploration and visualization<br>â€¢ Recommends ML models<br>â€¢ Offers debugging tips and documentation          | Perfect for data scientists and engineers working with large datasets, machine learning, or analytics. |
 
-## Pricing consideration 
+## Pricing consideration
 
 > Microsoft Fabric pricing is based on capacity units (CUs), region, and usage patterns. Costs can vary significantly depending on
 > whether you use pay-as-you-go or reserved pricing, and whether your workloads span multiple regions. Click here to see [Microsoft Fabric pricing](https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/?msockid=38ec3806873362243e122ce086486339).
@@ -87,7 +87,7 @@ Last updated: 2026-01-29
   > **Data transfer between Azure regions incurs egress fees**, which are not included in Fabric capacity pricing.
 
   1. Applies when moving data across regions (e.g., West US to East US).
-  2. Example: Transferring data from OneLake in West US 2 to another region may cost $0.02–$0.09 per GB, depending on the destination.
+  2. Example: Transferring data from OneLake in West US 2 to another region may cost $0.02â€“$0.09 per GB, depending on the destination.
 </details>
 
 <details>
@@ -116,7 +116,7 @@ Last updated: 2026-01-29
 
 ## Azure Pricing Calculator
 
-> [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/?msockid=38ec3806873362243e122ce086486339) will calculate storage costs if you exceed the included limit for your selected SKU. If your usage stays within the included storage capacity, you shouldn’t see additional charges for storage. <br/> <br/> 
+> [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/?msockid=38ec3806873362243e122ce086486339) will calculate storage costs if you exceed the included limit for your selected SKU. If your usage stays within the included storage capacity, you shouldnâ€™t see additional charges for storage. <br/> <br/>
 > The included storage in Microsoft Fabric primarily applies to **mirroring** across all F SKUs. This means that the free storage provided (e.g., 64 TB for F64) is specifically allocated for creating mirrored copies of your data to ensure redundancy and high availability. <br/> <br/>
 > For other types of storage, such as general data storage or storage used by Data Factory and AI capabilities, you will be billed if you exceed the included storage or if compute capacity is paused.This applies to all F SKUs, from F2 to F2048.
 

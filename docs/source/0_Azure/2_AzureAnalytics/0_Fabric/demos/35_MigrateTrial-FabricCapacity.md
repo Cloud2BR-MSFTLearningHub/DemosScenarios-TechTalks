@@ -1,4 +1,4 @@
-# Migrate from Trial Workspace to Fabric (Paid) - Overview 
+﻿# Migrate from Trial Workspace to Fabric (Paid) - Overview
 
  Costa Rica
 
@@ -26,11 +26,11 @@ Last updated: 2026-01-29
     - [Step 2: Remove Fabric Items](#step-2-remove-fabric-items)
     - [Step 3: Verify Workspace Contents](#step-3-verify-workspace-contents)
     - [Step 4: Migrate the Workspace](#step-4-migrate-the-workspace)
-    - [Step 5: Final Verification](#step-5-final-verification)    
+    - [Step 5: Final Verification](#step-5-final-verification)
 
 </details>
 
-## Overview 
+## Overview
 
 > Many users encounter this error when attempting to reassign a workspace that was on trial or located in a different region:
 
@@ -77,14 +77,14 @@ https://github.com/user-attachments/assets/b515273a-b134-4d5c-b906-1a97c510939a
 1. **Backup Data**: If necessary, back up any data or reports you need to retain.
 
     > Also, depending on the object, each item has a specific method to extract its code or configuration details. For example a `Copy Job`:
- 
+
       https://github.com/user-attachments/assets/7871a6de-405b-4a02-a8f8-c3ab8aaf5511
 
     > E.g `data pipeline`:
 
      https://github.com/user-attachments/assets/e5616aeb-3594-4324-97c4-0975d03bf81a
 
-3. **Delete Fabric Items**: 
+3. **Delete Fabric Items**:
    - Navigate to each Fabric item.
    - Select the item and choose the delete option.
    - Confirm the deletion.

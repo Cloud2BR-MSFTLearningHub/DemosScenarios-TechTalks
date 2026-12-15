@@ -1,4 +1,4 @@
-# AI Foundry: AI Model Management with Software Development Life Cycle (SDLC) 
+﻿# AI Foundry: AI Model Management with Software Development Life Cycle (SDLC)
 
 Costa Rica
 
@@ -91,7 +91,7 @@ Click here to see detailed table about [Project vs Hub](https://learn.microsoft.
 
 From [Migrate from hub-based to Foundry projects](https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/migrate-project?tabs=azure-ai-foundry)
 
-## Overview 
+## Overview
 
 > [!IMPORTANT]
 > This overview provides an example of how to create an infrastructure that enables efficient and secure delivery of AI models into different solutions. By setting up AI Foundry with RBAC, using Azure API Management, and implementing monitoring and analytics, you can ensure your AI models are accessible, manageable, and perform well across different environments. Please ensure to adjust the infrastructure, networking, and other configurations as required. <br/>
@@ -147,7 +147,7 @@ graph TD
 | **Flexible Model Modification** | This approach allows customers to modify and fine-tune the AI models according to their specific needs. | 1. **AI Foundry**: Use AI Foundry to host and manage your AI models. This platform provides tools for customers to modify and fine-tune models.<br>2. **Azure API Management**: Expose the models as APIs, allowing customers to integrate them into their systems.<br>3. **RBAC in AI Foundry**: Implement RBAC to manage permissions and ensure security. Assign roles based on user profile.<br>4. **Monitoring and Analytics**: Use Azure Monitor and Application Insights to track usage, performance, and modifications made by customers. |
 | **Ready-to-Use API**      | This approach provides customers with a ready-to-use API, requiring no modifications.              | 1. **AI Foundry**: Host the pre-trained models on AI Foundry.<br>2. **Azure API Management**: Expose these models as APIs, ensuring they are easy to integrate into customer systems.<br>3. **Documentation and Support**: Provide comprehensive documentation and support to help customers integrate the API into their systems without needing to modify the models.<br>4. **Monitoring and Analytics**: Use Azure Monitor and Application Insights to track API usage and performance. |
 
-## Demo 
+## Demo
 
 > Please follow the general setup for both approaches. You will then notice a distinction between these approaches in the subsequent subsections. Click [here to access the template arch diagram](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/0_Azure/3_AzureAI/AIFoundry/demos/2_AIFoundrySDLCStrategy/docs)
 
@@ -182,23 +182,23 @@ graph TD
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/9a7e2469-9636-4b1e-8574-2d6d9c2529fc" />
 
 2. Create a project: AI Hub with AI Foundry is a powerful platform designed to streamline the deployment and management of AI models. `It operates on a project-based structure`, allowing for organized and efficient handling of AI initiatives.
-  
+
     - Navigate to your `AI Foundry` instance.
-    
+
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/fa32b6b5-af32-416c-836d-28a8c9c1823c" />
-    
+
     > If you don't have a hub, you'll need to create one.
-    
+
     - Click `+ Create project`.
-    
+
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/54a96184-b55f-4c95-8a15-d787990d2738" />
-    
+
     - Enter a name for your project (e.g., `AIModelProject-Dev`).
     - Select your hub from the dropdown. If you don't have one, create a new hub as described above.
     - Click `Create`.
-    
+
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/598e1f2a-8f3b-481f-af39-6f803310306e" />
-    
+
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/06f54a42-c38b-473f-87be-e8ca8a582299" />
 
 ### Deploy AI Models on AI Foundry
@@ -237,7 +237,7 @@ graph TD
 
 ### Set Up Azure API Management
 
-> **Azure API Management** will be used to expose your AI models as APIs. This allows your customers to integrate the AI models into their systems seamlessly. Here are the key roles it plays: <br/> 
+> **Azure API Management** will be used to expose your AI models as APIs. This allows your customers to integrate the AI models into their systems seamlessly. Here are the key roles it plays: <br/>
 > 1. **API Exposure**: It helps in creating and managing APIs for your AI models, making them accessible to your customers. <br/>
 > 2. **Security**: It provides robust security features to protect your APIs, including authentication, authorization, and rate limiting. <br/>
 > 3. **Scalability**: It ensures that your APIs can handle varying levels of traffic, scaling up or down as needed. <br/>
@@ -287,11 +287,11 @@ graph TD
        - **Project Developer**: Access to develop and test models, including making modifications and running experiments.
        - **Project Reader**: View-only access for users who need to monitor models without making changes.
    - Go to `Management center`:
-     
+
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/15bfb87f-e98a-4217-9031-8b61d5875b8b" />
 
    - Make sure you create the remaining projects for the stages: development, testing, and production accordingly.
-    
+
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/5994cef2-adf3-41d3-8e8d-f43eda75048e" />
 
    -  Click on each project to manage users and roles. Under `Overview`, go to `Project users` and click on `View all`. To add the necessary personas.
@@ -308,7 +308,7 @@ graph TD
 
 ###  Ready-to-Use API (for Approach 2)
 
-> Provide Documentation and Support 
+> Provide Documentation and Support
 
 1. **Create Documentation**:
    - Develop comprehensive documentation for integrating the API.
@@ -316,7 +316,7 @@ graph TD
 2. **Set Up Support Channels**:
    - Provide support channels (e.g., email, chat) for customer queries and issues.
 
-### Implement Monitoring and Analytics 
+### Implement Monitoring and Analytics
 
 1. **Set Up Azure Monitor**:
    - Navigate to `Azure Monitor` in the Azure Portal.

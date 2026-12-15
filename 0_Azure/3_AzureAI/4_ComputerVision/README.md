@@ -1,7 +1,7 @@
-# Computer Vision
+﻿# Computer Vision
 
 > **Upcoming retirement:** The Azure Vision Image Analysis API retires on September 25, 2028. This notice applies to Image Analysis, not every vision capability; review Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/migration-options) for alternatives appropriate to your workload.
- 
+
 Costa Rica
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
@@ -14,9 +14,9 @@ Here are some of the key features of the Azure AI Vision service:
 - Optical Character Recognition (OCR): The OCR service extracted text from images. It used deep-learning-based models and worked with text on various surfaces and backgrounds.
 - Image Analysis: The Image Analysis service extracted many visual features from images, such as objects, faces, adult content, and auto-generated text descriptions.
 - Face: The Face service provided AI algorithms that detected, recognized, and analyzed human faces in images.
--  Video Analysis: Video Analysis included video-related features like Spatial Analysis and Video Retrieval.  
+-  Video Analysis: Video Analysis included video-related features like Spatial Analysis and Video Retrieval.
 
-| Azure Computer Vision vs Azure Custom Vision |  Azure Computer Vision  |  Azure Custom Vision | 
+| Azure Computer Vision vs Azure Custom Vision |  Azure Computer Vision  |  Azure Custom Vision |
 | --- | --- | --- |
 | Azure Computer Vision and Azure Custom Vision are both services that deal with image analysis, but they serve different purposes and offer different levels of customization. <br/>  <br/> In summary, while Azure Computer Vision provides a wide range of pre-trained models for various tasks, Azure Custom Vision offers more customization but requires your own data for training.| Azure Computer Vision is a pre-trained model that provides several general services: <br/> - **Image Classification**: The API gives a number of tags that classify the image along with a confidence score.<br/> - **Content Moderation**: The API can determine if the image meets certain criteria like being adult or racy content.<br/> - **OCR**: The API can read text within the images, including handwritten text.<br/> - **Facial Recognition**: This API can recognize the faces of celebrities or other well-known people within images.<br/> - **Landmark Recognition**: This API can recognize landmarks within images. | Azure Custom Vision is a service that allows you to build, deploy, and improve your own image classifiers. You can specify your own labels and train custom models to detect them. It primarily supports image classification and object detection. However, unlike Azure Computer Vision, you need to provide your own images for training. |
 

@@ -1,4 +1,4 @@
-# Azure Machine Learning <br> Data Scientist path
+﻿# Azure Machine Learning <br> Data Scientist path
 
 Costa Rica
 
@@ -24,7 +24,7 @@ This folder contains all Microsoft badges and trophies earned during the learnin
 10. [Work with relational data in Azure](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/0_Azure/_certifications/AzureAIMLDSpath/1_trophies/10-Work%20with%20relational%20data%20in%20Azure.pdf)
 
 
-## Courses Badges 
+## Courses Badges
 0. [Explore what Power BI can do for you](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/_certifications/AzureAIMLDSpath/0_badges/0-Explore%20what%20Power%20BI%20can%20do%20for%20you.pdf)
 1. [Choose a data storage approach in Azure](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/_certifications/AzureAIMLDSpath/0_badges/1-Choose%20a%20data%20storage%20approach%20in%20Azure.pdf)
 2. [Provision an Azure SQL database to store application data](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/_certifications/AzureAIMLDSpath/0_badges/2-Provision%20an%20Azure%20SQL%20database%20to%20store%20application%20data.pdf)

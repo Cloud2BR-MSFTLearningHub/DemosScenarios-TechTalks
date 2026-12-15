@@ -1,4 +1,4 @@
-#  Microsoft Fabric Community Conference (Las Vegas 2025) - Overview 
+﻿#  Microsoft Fabric Community Conference (Las Vegas 2025) - Overview
 
 Costa Rica
 
@@ -16,7 +16,7 @@ Last updated: 2026-01-29
 <summary><b>List of References</b> (Click to expand)</summary>
 
 - [Announcements from the Microsoft Fabric Community Conference](https://www.microsoft.com/en-us/microsoft-fabric/blog/2024/03/26/announcements-from-the-microsoft-fabric-community-conference/?msockid=38ec3806873362243e122ce086486339)
-- [FabCon 2025: Fueling tomorrow’s AI with new agentic capabilities and security innovations in Fabric](https://www.microsoft.com/en-us/microsoft-fabric/blog/2025/03/31/fabcon-2025-fueling-tomorrows-ai-with-new-agentic-capabilities-and-security-innovations-in-fabric/)
+- [FabCon 2025: Fueling tomorrowâ€™s AI with new agentic capabilities and security innovations in Fabric](https://www.microsoft.com/en-us/microsoft-fabric/blog/2025/03/31/fabcon-2025-fueling-tomorrows-ai-with-new-agentic-capabilities-and-security-innovations-in-fabric/)
 - [OneLake security overview](https://learn.microsoft.com/en-us/fabric/onelake/security/get-started-security)
 - [Best practices for OneLake security](https://learn.microsoft.com/en-us/fabric/onelake/security/best-practices-secure-data-in-onelake)
 - [What is Mirroring in Fabric?](https://learn.microsoft.com/en-us/fabric/database/mirrored-database/overview)
@@ -102,7 +102,7 @@ Last updated: 2026-01-29
 
   https://github.com/user-attachments/assets/3ee8eee2-cd0b-4575-aacc-5601c0ab49e2
 
-## Data Integration 
+## Data Integration
 
 | **Category**                | **Details**                                                                                                                                                                                                                                                                                                                                 |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -112,12 +112,12 @@ Last updated: 2026-01-29
 
 | **Source**                        | **Support Status** | **Connectivity**                                                                 | **Technical Details**|
 |-----------------------------------|--------------------|----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Azure SQL Database**            | Current Support    | On-Premises Data Gateway or VNET Data Gateway for secure and efficient data movement | - **Mirroring Mechanism**: Utilizes SQL’s Change Data Capture (CDC) stack optimized for lake-centric architecture. CDC stores changes locally in the database, while mirroring reads data from the transaction log and publishes it to OneLake.<br>- **Data Format**: Converts data to Parquet format for analytics.<br>- **Features**: Supports DDL (Data Definition Language) operations like Alter/Drop/Rename tables/columns, and Truncate tables while mirroring is active.<br>- **APIs**: Programmatic APIs available for setup and management. |
+| **Azure SQL Database**            | Current Support    | On-Premises Data Gateway or VNET Data Gateway for secure and efficient data movement | - **Mirroring Mechanism**: Utilizes SQLâ€™s Change Data Capture (CDC) stack optimized for lake-centric architecture. CDC stores changes locally in the database, while mirroring reads data from the transaction log and publishes it to OneLake.<br>- **Data Format**: Converts data to Parquet format for analytics.<br>- **Features**: Supports DDL (Data Definition Language) operations like Alter/Drop/Rename tables/columns, and Truncate tables while mirroring is active.<br>- **APIs**: Programmatic APIs available for setup and management. |
 | **Snowflake**                     | Current Support    | On-Premises Data Gateway or VNET Data Gateway for secure and efficient data movement | - **Mirroring Mechanism**: Similar to Azure SQL Database, leveraging secure gateways for data replication.<br>- **Data Format**: Ensures data is analytics-ready in OneLake. |
 | **Azure SQL Managed Instance (MI)**| Coming Soon        | Will use On-Premises Data Gateway or VNET Data Gateway for secure connectivity | - **Mirroring Mechanism**: Expected to follow the same CDC-based approach as Azure SQL Database.<br>- **Data Format**: Will convert data to Parquet format for seamless integration. |
 | **On-Premises SQL Server, Oracle, and Dataverse** | Future Support     | Will follow secure connectivity protocols using On-Premises Data Gateway          | - **Mirroring Mechanism**: Anticipated to use similar CDC-based replication.<br>- **Data Format**: Data will be converted to Parquet format for analytics. |
 
-> Installation Steps: 
+> Installation Steps:
 <details>
 <summary>Azure SQL Database</summary>
 
@@ -128,7 +128,7 @@ Last updated: 2026-01-29
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/7a4b8a0e-73eb-442f-9b4f-4e41bec59ce3" />
 
 2. **Configure Mirroring**:
-   - Go to the [Fabric workspace](https://app.fabric.microsoft.com) and select the ⚙️.
+   - Go to the [Fabric workspace](https://app.fabric.microsoft.com) and select the âš™ï¸.
    - Choose `Manage connection and gateways` to configure the connection to your Azure SQL Database.
 
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/c55024b9-1841-4a12-b0c8-81515d925553" />
@@ -171,7 +171,7 @@ Last updated: 2026-01-29
    - Configure the gateway to securely connect to your Snowflake account.
 
 3. **Configure Mirroring**:
-   - Go to the Fabric workspace and select the ⚙️.
+   - Go to the Fabric workspace and select the âš™ï¸.
    - Choose `Manage connection and gateways` to configure the connection to your Snowflake account.
 
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/c55024b9-1841-4a12-b0c8-81515d925553" />
@@ -198,7 +198,7 @@ Last updated: 2026-01-29
    - Enable System Assigned Managed Identity (SAMI) with a single step.
 
 2. **Configure Mirroring**:
-   - Go to the Fabric workspace and select the ⚙️.
+   - Go to the Fabric workspace and select the âš™ï¸.
    - Choose `Manage connection and gateways` to configure the connection to your Azure SQL Managed Instance.
 
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/c55024b9-1841-4a12-b0c8-81515d925553" />
@@ -312,7 +312,7 @@ Last updated: 2026-01-29
 
 > Copilot is now pre-installed, supports data-specific queries, and tracks historic interactions. Click here to see more about [Overview of Copilot for Data Science and Data Engineering (preview)](https://learn.microsoft.com/en-us/fabric/data-engineering/copilot-notebooks-overview)
 
-Data-Specific Queries: 
+Data-Specific Queries:
 
 > - **Enhanced Understanding**: Copilot `now supports data-specific queries, allowing users to ask questions directly related to their datasets`. <br/>
 > - **Context-Aware Responses**: It `understands the schema and metadata of the data, providing accurate and context-aware answers or code snippets`. <br/>
@@ -343,7 +343,7 @@ Historic Interaction Tracking:
 
 - **AI Functions**: Bring AI features to Data Warehouse, similar to Data Engineering & Data Science.
 - **User-Defined Functions (UDFs)**: Write custom Python functions and execute them directly through T-SQL.
-- **Migration Tool**: Public preview for migrating Azure Synapse Analytics warehouses to Fabric.    
+- **Migration Tool**: Public preview for migrating Azure Synapse Analytics warehouses to Fabric.
 
 ## Real-Time Intelligence
 
@@ -354,7 +354,7 @@ Historic Interaction Tracking:
 - **Direct Lake Semantic Models**: Create models directly in Power BI Desktop, and use data from multiple OneLake sources.
 - **Datapoint Annotations**: Add descriptive text to specific data points directly in PowerPoint presentations.
 - **Copilot Improvements**: Ask data questions from your model.
-- **Notebook Tools**: Quickly analyze semantic models with pre-built notebooks for best practices and memory optimization. 
+- **Notebook Tools**: Quickly analyze semantic models with pre-built notebooks for best practices and memory optimization.
 
 <!-- START BADGE -->
 <div align="center">

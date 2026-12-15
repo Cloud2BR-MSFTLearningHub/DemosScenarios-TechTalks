@@ -1,4 +1,4 @@
-# Power BI: Incremental Refresh 
+﻿# Power BI: Incremental Refresh
 
 Costa Rica
 
@@ -9,7 +9,7 @@ Last updated: 2026-01-29
 ----------
 
 > [!NOTE]
-> When you create a `semantic model in Microsoft Fabric`, it supports `incremental refresh` configurations defined in `Power BI Desktop as well as Fabric’s` own refresh orchestration tools. This allows you to set up policies such as retaining historical data while refreshing only recent periods, and once the model is published to Fabric, those settings are preserved and enforced. However, it is important to note that if you are working with a `Power BI semantic model`, the `incremental refresh must be configured in Power BI Desktop before publishing to Fabric`. Once published, you cannot define or modify the incremental refresh policy directly in the Fabric service. `This distinction ensures that refresh behavior is consistent and optimized, but it also means planning and configuration must be done in advance when using Power BI semantic models.`
+> When you create a `semantic model in Microsoft Fabric`, it supports `incremental refresh` configurations defined in `Power BI Desktop as well as Fabricâ€™s` own refresh orchestration tools. This allows you to set up policies such as retaining historical data while refreshing only recent periods, and once the model is published to Fabric, those settings are preserved and enforced. However, it is important to note that if you are working with a `Power BI semantic model`, the `incremental refresh must be configured in Power BI Desktop before publishing to Fabric`. Once published, you cannot define or modify the incremental refresh policy directly in the Fabric service. `This distinction ensures that refresh behavior is consistent and optimized, but it also means planning and configuration must be done in advance when using Power BI semantic models.`
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>
@@ -24,9 +24,9 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview 
+## Overview
 
-> Allows Power BI to refresh only the data that has changed or is new since the last refresh, rather than refreshing the entire dataset. Particularly useful for large datasets, reducing processing and transfer times. 
+> Allows Power BI to refresh only the data that has changed or is new since the last refresh, rather than refreshing the entire dataset. Particularly useful for large datasets, reducing processing and transfer times.
 
 | **Aspect**                      | **Details**                                                                                                                                                                                                 |
 |---------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -101,7 +101,7 @@ Last updated: 2026-01-29
 - **Use Tools**: Tools like **DAX Studio** and **VertiPaq Analyzer** can help you inspect the metadata and understand how VertiPaq is handling your data.
 - **Optimize Data Model**: Ensure your data model is well-structured, preferably using a star schema, to improve performance and make troubleshooting easier.
 - **Monitor Performance**: Keep an eye on performance metrics to identify any bottlenecks or issues related to data transformations and loading. Regular monitoring can help you catch and address issues before they impact your reports and dashboards.
-  
+
 ##  How to create a unique key
 
 > By concatenating multiple columns using DAX (Data Analysis Expressions) in Power BI
@@ -114,7 +114,7 @@ Last updated: 2026-01-29
    UniqueKey = [column1] & "_" & [column2] & "_" & [column3]
    ```
 
-  For example: 
+  For example:
 
    ```DAX
    UniqueKey = [DateTimeColumn] & "_" & [CallerID] & "_" & [CallID]

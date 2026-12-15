@@ -1,4 +1,4 @@
-#  Connecting to Azure Cosmos DB
+﻿#  Connecting to Azure Cosmos DB
 
 Costa Rica
 
@@ -28,7 +28,7 @@ graph TD
      - Upload the JAR file to your Databricks workspace.
      - Install the library on your Databricks cluster.
 3. Configure the Connection: Use the following code snippet in a Databricks notebook to configure the connection to Cosmos DB.
-   
+
    > This setup allows you to read from and write to Azure Cosmos DB directly from your Databricks environment, enabling efficient data processing and analytics.
 
 ```python

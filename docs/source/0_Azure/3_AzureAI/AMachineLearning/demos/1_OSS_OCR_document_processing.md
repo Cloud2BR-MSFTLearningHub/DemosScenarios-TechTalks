@@ -1,8 +1,8 @@
-# Open-Source Models for OCR and Document Processing in Azure
+﻿# Open-Source Models for OCR and Document Processing in Azure
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -11,7 +11,7 @@ Last updated: 2026-01-29
 
 > **Optical Character Recognition `(OCR)`** is a technology that converts different types of documents, such as scanned paper documents, PDFs, or images captured by a digital camera, into editable and searchable data. OCR is widely used to digitize printed texts so that they can be electronically edited, searched, and stored more compactly.
 
-## Wiki 
+## Wiki
 
 - [How to use Open Source foundation models curated by Azure Machine](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-use-foundation-models?view=azureml-api-2)
 - [Model Catalog and Collections](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-catalog?view=azureml-api-2)
@@ -20,7 +20,7 @@ Last updated: 2026-01-29
 - [Journey Series for Generative AI Application Architecture](https://techcommunity.microsoft.com/t5/educator-developer-blog/journey-series-for-generative-ai-application-architecture/ba-p/4065564)
 - [Automate document processing with AI Document Intelligence](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/automate-document-processing-azure-form-recognizer)
 
-## OSS Models 
+## OSS Models
 
 | **Model** | **Provider** | **Capabilities** |
 |-----------|--------------|------------------|
@@ -40,7 +40,7 @@ Models like **LayoutLMv3** and **DiT** from Hugging Face, which are designed for
 
 To build an OCR solution in Azure, you can use the following steps:
 
-```mermaid 
+```mermaid
 graph TD
     A[Upload Documents to Azure Blob Storage] --> B[OCR Processing with Tesseract or EasyOCR]
     B --> C[Extract Text from Documents]
@@ -76,14 +76,14 @@ graph TD
     <img width="800" alt="image" src="https://github.com/user-attachments/assets/c13badca-4053-4374-8395-1aeb83fb352f">
 
 - **Install Tesseract** using the following commands:
-    
+
     ```bash
     sudo apt-get update
     sudo apt-get install tesseract-ocr
     sudo apt-get install libtesseract-dev
     ```
     <img width="800" alt="image" src="https://github.com/user-attachments/assets/fe8e6692-999a-406a-b12a-1fb463a4e34b">
-       
+
 ### Step 4: Set Up Your Python Environment
 
 -  **Create a new Python environment** or use an existing one.
@@ -113,16 +113,16 @@ graph TD
     ```python
         import cv2
         import pytesseract
-    
+
         # Path to the Tesseract executable
         pytesseract.pytesseract.tesseract_cmd = r'/usr/bin/tesseract'
-    
+
         # Load an image
         image = cv2.imread('path_to_your_image')
-    
+
         # Perform OCR
         text = pytesseract.image_to_string(image)
-    
+
         print(text)
     ```
 
@@ -130,8 +130,8 @@ graph TD
 
 
     <img width="800" alt="image" src="https://github.com/user-attachments/assets/bb05da3a-5ea3-4d22-8ada-c80bf823c9c8">
-    
-## Recommended Trainings 
+
+## Recommended Trainings
 
 - **[OCR - Optical Character Recognition](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-ocr)**:
    - Learn how to use OCR services to extract printed and handwritten text from images and documents.

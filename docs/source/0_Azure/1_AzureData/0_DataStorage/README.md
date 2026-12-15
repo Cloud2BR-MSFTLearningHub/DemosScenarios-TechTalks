@@ -1,4 +1,4 @@
-# Azure Data Storage Overview 
+﻿# Azure Data Storage Overview
 
 Costa Rica
 
@@ -8,7 +8,7 @@ Last updated: 2026-01-29
 
 ----------
 
-## Products 
+## Products
 
 These products are designed to store, retrieve and manage data. They can handle various types of data such as files, images, videos, etc.
 

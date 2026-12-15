@@ -1,4 +1,4 @@
-# Comprehensive Guide to Azure-Based Chatbot Solutions
+﻿# Comprehensive Guide to Azure-Based Chatbot Solutions
 
 > **Historical integrations:** LUIS and QnA Maker are retired. The Bot Framework SDK and Emulator are archived and no longer maintained; SDK support tickets ended December 31, 2025. For current options, review Microsoft's [language migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) and [Bot Framework SDK guidance](https://learn.microsoft.com/en-us/azure/bot-service/bot-service-resources-links-help?view=azure-bot-service-4.0). The SDK's lifecycle does not mean all Azure Bot Service components have retired.
 
@@ -10,7 +10,7 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+## Wiki
 
 - [Add a copilot to Azure Bot Service channels](https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-connect-bot-to-azure-bot-service-channels)
 - [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio) and [Microsoft 365 Agents SDK overview](https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/agents-sdk-overview)
@@ -59,7 +59,7 @@ end-to-end private architecture.
 | **Industry-Specific Solutions** | **Health Bot**                            | Cloud platform for healthcare organizations to build and deploy compliant, AI-powered health bots.  | - **Compliance**: Meets healthcare industry standards and regulations<br>- **Personalization**: Provides intelligent and personalized access to health-related information<br>- **Integration**: Can integrate with existing healthcare systems and workflows | No               | - Healthcare-specific solutions<br>- Compliance with industry standards<br>- Personalized health information |
 | **Workflow Automation**    | **Azure Logic Apps**                      | Cloud service for automating and orchestrating tasks and workflows.                                 | - **Workflow Automation**: Automate workflows between your chatbot and other services<br>- **Integration**: Connects with over 200 Azure and third-party services<br>- **Scalability**: Scales to handle large volumes of requests | No               | - Workflow automation<br>- Integration with multiple services<br>- Handling large volumes of requests |
 
-## Recommended Trainings 
+## Recommended Trainings
 
 - [Develop your own custom copilots with Azure AI Studio](https://learn.microsoft.com/en-us/training/paths/create-custom-copilots-ai-studio/)
 

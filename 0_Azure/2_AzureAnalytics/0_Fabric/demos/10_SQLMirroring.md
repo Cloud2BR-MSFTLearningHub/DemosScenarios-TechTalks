@@ -1,4 +1,4 @@
-# SQL Database Mirroring in Microsoft Fabric
+﻿# SQL Database Mirroring in Microsoft Fabric
 
 Costa Rica
 
@@ -8,7 +8,7 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+## Wiki
 
 - [Public Preview: Azure SQL Database Mirroring in Microsoft Fabric](https://azure.microsoft.com/en-us/updates/public-preview-azure-sql-database-mirroring-in-microsoft-fabric/)
 - [Mirroring Azure SQL Database (Preview)](https://learn.microsoft.com/en-us/fabric/database/mirrored-database/azure-sql-database)

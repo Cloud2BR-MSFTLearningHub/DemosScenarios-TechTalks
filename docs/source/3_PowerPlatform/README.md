@@ -1,4 +1,4 @@
-# Microsoft Power Platform - Overview 
+﻿# Microsoft Power Platform - Overview
 
 Costa Rica
 
@@ -15,9 +15,9 @@ Last updated: 2026-01-29
 <details>
 <summary><b>Table of Content </b> (Click to expand)</summary>
 
-- [Power Platform](./3_PowerPlatform/) 
-    - [Power Apps](./3_PowerPlatform/0_PowerApps/) 
-    - [Power Bi](./3_PowerPlatform/1_PowerBI/) 
+- [Power Platform](./3_PowerPlatform/)
+    - [Power Apps](./3_PowerPlatform/0_PowerApps/)
+    - [Power Bi](./3_PowerPlatform/1_PowerBI/)
     - [Copilot Studio](./3_PowerPlatform/2_CopilotStudio/)
 
 </details>

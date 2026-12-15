@@ -1,4 +1,4 @@
-# Data Analysis Examples using Apache Spark 
+﻿# Data Analysis Examples using Apache Spark
 
 Costa Rica
 
@@ -8,7 +8,7 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-This collection of demos showcasing the powerful capabilities of Apache Spark within Microsoft Fabric. Apache Spark is a versatile open-source analytics engine designed for large-scale data processing, and Microsoft Fabric provides an integrated environment to leverage Spark’s full potential.
+This collection of demos showcasing the powerful capabilities of Apache Spark within Microsoft Fabric. Apache Spark is a versatile open-source analytics engine designed for large-scale data processing, and Microsoft Fabric provides an integrated environment to leverage Sparkâ€™s full potential.
 
 ## Prerequisites
 
@@ -17,7 +17,7 @@ This collection of demos showcasing the powerful capabilities of Apache Spark wi
 3. **Create a Notebook**: Create a new notebook in your workspace. Notebooks are interactive documents that allow you to write and execute code, visualize data, and document your analysis process. In this notebook, we will use PySpark, the Python API for Spark, to perform our data analysis.
 4. **Load Data into a DataFrame**: Load your data from the Lakehouse into a Spark DataFrame. DataFrames are distributed collections of data organized into named columns, making them ideal for data manipulation and analysis. We will use Spark's powerful data processing capabilities to clean, transform, and analyze the data.
 
-## Recommended Trainings 
+## Recommended Trainings
 
 - [Analyze data with Apache Spark and Python](https://learn.microsoft.com/en-us/fabric/data-science/python-guide/python-visualizations)
 - [Use Apache Spark in Microsoft Fabric](https://learn.microsoft.com/en-us/training/modules/use-apache-spark-work-files-lakehouse/)

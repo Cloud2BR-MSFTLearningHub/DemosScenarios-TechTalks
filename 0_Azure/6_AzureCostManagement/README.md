@@ -1,4 +1,4 @@
-# Azure Cost Management 
+﻿# Azure Cost Management
 
 Costa Rica
 
@@ -21,9 +21,9 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview 
+## Overview
 
-> Tips: 
+> Tips:
 > - **Use Tags**: Ensure your resources are properly tagged to make filtering and grouping easier.
 > - **Save Views**: You can save custom views in Cost Analysis for quick access in the future.
 > - **Set Up Alerts**: Consider setting up cost alerts to monitor spending and avoid unexpected charges.

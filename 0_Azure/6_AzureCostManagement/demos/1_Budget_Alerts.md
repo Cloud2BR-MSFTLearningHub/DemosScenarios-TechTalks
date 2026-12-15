@@ -1,4 +1,4 @@
-# Azure Cost Management: Budget \& Alerts - Overview
+﻿# Azure Cost Management: Budget \& Alerts - Overview
 
 Costa Rica
 
@@ -21,7 +21,7 @@ Last updated: 2026-01-29
  - Go to `Cost Management` > `Budgets`.
 
     <img width="324" alt="image" src="https://github.com/user-attachments/assets/b7f7eb28-e8a7-4029-ab34-16dbde88fb55">
-    
+
  - `Click on` `+ Add` to create a new budget.
 
     <img width="434" alt="image" src="https://github.com/user-attachments/assets/61e7e1fa-4d2c-423a-84b7-ee82c66b9a19">

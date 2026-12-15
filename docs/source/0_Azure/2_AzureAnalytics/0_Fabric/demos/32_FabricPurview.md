@@ -1,10 +1,10 @@
-# Purview for Fabric - Overview 
+﻿# Purview for Fabric - Overview
 > **Data governance transition:** Microsoft is retiring Purview Unified Catalog and classic Purview data governance capabilities. New Purview data governance accounts can no longer be created; existing capabilities remain in maintenance mode through November 12, 2027. Microsoft is consolidating data governance in Fabric. Evaluate your requirements and [Microsoft's transition guidance](https://aka.ms/DG-Deprecation); do not assume feature-for-feature equivalence. This notice does **not** retire Microsoft Purview data security or compliance capabilities.
 
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -27,7 +27,7 @@ Last updated: 2026-01-29
 - [Cost Optimization Strategies](#cost-optimization-strategies)
 
 
-## Purview + Fabric 
+## Purview + Fabric
 
 > Microsoft Purview and Microsoft Fabric are integrated to provide a comprehensive `data governance and analytics platform`.
 > Purview enables users to `discover, classify, and protect data within Fabric`, ensuring that `data governance policies are consistently applied across the entire data estate`.
@@ -65,8 +65,8 @@ graph TD
 ```
 
 > [!TIP]
-> `Compute resources` are used for `operations` such as scanning, ingestion, classification, enrichment, and report generation. These operations involve processing data and performing various tasks that require computational power.	<br/> 
-> `Storage resources` are used to `store metadata`, data maps, and other related information. This includes the storage of scanned metadata, enriched metadata, and generated reports.	
+> `Compute resources` are used for `operations` such as scanning, ingestion, classification, enrichment, and report generation. These operations involve processing data and performing various tasks that require computational power.	<br/>
+> `Storage resources` are used to `store metadata`, data maps, and other related information. This includes the storage of scanned metadata, enriched metadata, and generated reports.
 
 | Aspect | Description | Pricing |
 |--------|-------------|---------|
@@ -74,13 +74,13 @@ graph TD
 | **Information Protection** | **Sensitivity Labels**: Applying sensitivity labels to Fabric items. | Charges are based on the number of assets protected. |
 | **Data Governance** | **Data Map Operations**: Scanning and cataloging Fabric data assets in Purview. | Charged based on the number of operations performed. |
 
-> Pricing example: <br/> 
-> 1. **Automated Scanning, Ingestion & Classification**: **Other data sources**: 0.5 minutes of total scan duration using 16 vCores. <br/> 
-> 2. **Data Map Enrichment**: 365 hours of advanced resource set usage. <br/> 
+> Pricing example: <br/>
+> 1. **Automated Scanning, Ingestion & Classification**: **Other data sources**: 0.5 minutes of total scan duration using 16 vCores. <br/>
+> 2. **Data Map Enrichment**: 365 hours of advanced resource set usage. <br/>
 > 3. **Report Generation**: 365 hours of report generation. <br/>
-> 4. **Elastic Data Map**: 1 capacity units used for 365 hours. `1 Capacity Unit supports requests of up to 25 data map operations per second and includes storage of up to 10 GB of metadata about data assets` <br/>  
-> 5. **Data Catalog**: Included with the Data Map. <br/> 
-> 6. **Data Policy**: 0 DevOps policies applied. <br/> 
+> 4. **Elastic Data Map**: 1 capacity units used for 365 hours. `1 Capacity Unit supports requests of up to 25 data map operations per second and includes storage of up to 10 GB of metadata about data assets` <br/>
+> 5. **Data Catalog**: Included with the Data Map. <br/>
+> 6. **Data Policy**: 0 DevOps policies applied. <br/>
 > 7. **Insights Consumption**: 0 API calls.
 
 | Feature | Description | Usage | Rate | Cost |
@@ -93,7 +93,7 @@ graph TD
 | **Data Policy** | Applying DevOps policies to data assets. | 0 policies x 365 hours | $0.0027 per policy hour | $0.00 |
 | **Insights Consumption** | API calls for insights and data access. | 0 API calls | $0.21 per API call | $0.00 |
 
-> Total Optimized Monthly Cost: 
+> Total Optimized Monthly Cost:
 - **Automated Scanning and Classification**: $0.09
 - **Data Map Enrichment**: $76.65
 - **Report Generation**: $299.30

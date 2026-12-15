@@ -1,4 +1,4 @@
-# Azure Analytics Fabric Demos
+﻿# Azure Analytics Fabric Demos
 
 Costa Rica
 
@@ -17,7 +17,7 @@ Before you begin, ensure you have met the following requirements:
 - Basic knowledge of Azure services
 - Azure CLI installed
 
-## Setup 
+## Setup
 
 > Each demo includes detailed instructions on setup and requirements.
 

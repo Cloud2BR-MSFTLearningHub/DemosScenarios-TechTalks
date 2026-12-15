@@ -1,4 +1,4 @@
-# Azure Support Plans - Overview 
+﻿# Azure Support Plans - Overview
 
 Costa Rica
 
@@ -17,7 +17,7 @@ Last updated: 2026-01-29
 <summary><b> List of References </b> (Click to expand)</summary>
 
 - [Azure Support Plans](https://azure.microsoft.com/en-us/support/plans/)
-  
+
 </details>
 
 <details>
@@ -47,7 +47,7 @@ Last updated: 2026-01-29
 | **Professional Direct** | $1,000 per month  | Business-critical dependence       | Sev C: Within 4 hours, Sev B: Within 2 hours, Sev A: Within 1 hour | 24/7 technical support, architecture guidance from ProDirect delivery managers, webinars, proactive guidance |
 | **Enterprise**        | Custom pricing     | Organization-wide support          | Custom response times based on agreement   | Comprehensive support across Azure, Microsoft 365, and Dynamics 365, dedicated account management |
 
-## Example of how to create support ticket 
+## Example of how to create support ticket
 
 > To create a support ticket for Azure OpenAI (or any Azure service), follow these steps using the Azure Portal:
 
@@ -61,7 +61,7 @@ Last updated: 2026-01-29
 ### From the Azure Portal Global Header (Opt 1)
 
 1. Go to [https://portal.azure.com.](https://portal.azure.com/#home)
-2. Click the **“?” (Help)** icon in the top-right corner.
+2. Click the **â€œ?â€ (Help)** icon in the top-right corner.
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/4ebb8aa3-0ea4-41a5-b5fe-7c7b60f9d378" />
 
@@ -81,10 +81,10 @@ Last updated: 2026-01-29
 
 ###  From a Specific Resource  (Opt 2)
 
-> For example: 
+> For example:
 
 1. Go to the **Azure OpenAI resource** you're having issues with.
-2. In the left-hand menu, under `Help` scroll to **“Support + Troubleshooting”**.
+2. In the left-hand menu, under `Help` scroll to **â€œSupport + Troubleshootingâ€**.
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/7b893e70-81d6-4fbb-a782-9ae476e58b82" />
 
@@ -92,7 +92,7 @@ Last updated: 2026-01-29
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/8d85486d-000c-4f47-8ea9-d40d7386da24" />
 
-4. Fill in the required details and submit. Click **“New support request”**.
+4. Fill in the required details and submit. Click **â€œNew support requestâ€**.
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/a5724676-aff6-41bd-a50c-d7898729fde2">
 

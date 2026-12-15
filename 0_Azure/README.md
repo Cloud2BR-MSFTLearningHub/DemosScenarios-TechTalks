@@ -1,4 +1,4 @@
-# Microsoft Azure - Overview 
+﻿# Microsoft Azure - Overview
 
 Costa Rica
 
@@ -9,7 +9,7 @@ Last updated: 2026-01-29
 ------------------------------------------
 
 > [!NOTE]
-> A landing zone is a general `cloud framework that sets up the core structure for all workloads`. Each use case (like an app, data pipeline, or API) then builds on top of this framework, using the `same environments (Dev → Test → UAT → Prod) and CI/CD pipelines to move code safely into production.` It’s general by design, but `applied per use case.`
+> A landing zone is a general `cloud framework that sets up the core structure for all workloads`. Each use case (like an app, data pipeline, or API) then builds on top of this framework, using the `same environments (Dev â†’ Test â†’ UAT â†’ Prod) and CI/CD pipelines to move code safely into production.` Itâ€™s general by design, but `applied per use case.`
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -57,10 +57,10 @@ Last updated: 2026-01-29
 - SQL server/Databases - [Configure IP firewall rules](https://www.sqlshack.com/configure-ip-firewall-rules-for-azure-sql-databases/), [SQL Server Authentication](https://www.tutorialsteacher.com/sqlserver/sql-server-authentication#:~:text=In%20the%20object%20explorer%2C%20expand,node%20and%20select%20New%20Login.&text=In%20the%20Login%20%E2%80%93%20New%20window,password%20field%2C%20as%20shown%20below.)
 - SQL server - [Create an Azure SQL server and private endpoint](https://learn.microsoft.com/en-us/azure/private-link/tutorial-private-endpoint-sql-portal#create-an-azure-sql-server-and-private-endpoint)
 - SQL server/Grafana PE - [How to connect to Azure SQL sever from Azure AKS cluster via private endpoint](https://stackoverflow.com/questions/72438761/how-to-connect-to-azure-sql-sever-from-azure-aks-cluster-via-private-endpoint)
- 
+
 </details>
 
-## Content 
+## Content
 
 - [Azure Fundamentals](./0_AzureFundamentals/README.md)
 - [Azure Data](./1_AzureData/README.md)
@@ -127,7 +127,7 @@ Last updated: 2026-01-29
 
 <img width="800" alt="image" src="./img/migrated-assets/azure-overview-cloud.png">
 
-  
+
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

@@ -1,4 +1,4 @@
-# Connecting to Azure Fabric
+﻿# Connecting to Azure Fabric
 
 Costa Rica
 
@@ -25,7 +25,7 @@ Last updated: 2026-01-29
 <img width="600" alt="image" src="https://microsoft.github.io/TechBoost-Fabric-with-Databricks-for-Data-Analytics/docs/media/instructions240153/ArchitectureDiagramMFADBNew.png">
 
 - [Integrating Microsoft Fabric with Azure Databricks Delta Tables](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/integrating-microsoft-fabric-with-azure-databricks-delta-tables/ba-p/3916332)
-  
+
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/d1ad3eff-393c-4844-b59c-61c02b8b6bbd">
 
 - [Unlock real-time insights with AI-powered analytics in Microsoft Fabric](https://www.microsoft.com/en-us/microsoft-fabric/blog/2024/05/21/unlock-real-time-insights-with-ai-powered-analytics-in-microsoft-fabric/?msockid=3503e0f1146666d41e52f49515ff6798)
@@ -103,7 +103,7 @@ graph TD
       ```
 
 4. Visualize Data in Power BI
-   - **Connect Power BI**: 
+   - **Connect Power BI**:
       - Use Power BI in Microsoft Fabric to connect directly to your OneLake data.
-   - **Create Reports**: 
+   - **Create Reports**:
       - Build and share reports based on the data processed in Azure Databricks.

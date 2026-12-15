@@ -1,4 +1,4 @@
-# Fabric AI Skill (Preview) - Demo
+﻿# Fabric AI Skill (Preview) - Demo
 
 Costa Rica
 
@@ -8,14 +8,14 @@ Last updated: 2026-01-29
 
 ----------
 
-> Fabric AI Skills allow you to create custom conversational Q&A systems using generative AI. By setting up these skills, you can enable your colleagues to ask questions and receive reliable, data-driven answers. This involves providing instructions and examples to guide the AI, ensuring it understands your organization’s context and data before being widely shared.
+> Fabric AI Skills allow you to create custom conversational Q&A systems using generative AI. By setting up these skills, you can enable your colleagues to ask questions and receive reliable, data-driven answers. This involves providing instructions and examples to guide the AI, ensuring it understands your organizationâ€™s context and data before being widely shared.
 
 Key Features:
 - Customizable Q&A Systems: Tailor the AI to answer specific questions relevant to your organization.
 - Generative AI: Leverage advanced AI to interact with your data, enhancing data-driven decision-making.
 - Ease of Use: Once set up, users can simply ask questions and get accurate answers without needing deep technical knowledge.
 
-## Wiki 
+## Wiki
 
 - [How to create an AI skill (preview)](https://learn.microsoft.com/en-us/fabric/data-science/how-to-create-ai-skill)
 - [Introducing AI Skills in Microsoft Fabric](https://blog.fabric.microsoft.com/en-us/blog/introducing-ai-skills-in-microsoft-fabric-now-in-public-preview/)
@@ -36,11 +36,11 @@ Key Features:
 
 3. **Tenant switch enabled**: This feature must be activated.
     - Enable tenant configuration for AI Skills:
-    
+
       <img width="700" alt="image" src="https://github.com/user-attachments/assets/5930167b-39f1-4165-8876-3cac3bf52780">
-    
+
     - Enable tenant configuration for Copilot and AI:
-    
+
       <img width="700" alt="image" src="https://github.com/user-attachments/assets/e0aa19e9-e525-4c45-919a-3f6aeaa12b41">
 
 4. **Cross-Geo sharing for AI enabled**: If relevant to your setup, this should be enabled.
@@ -49,15 +49,15 @@ Key Features:
 ## How it works
 
 1. Go to Data Science space:
-   
+
     <img width="500" alt="image" src="https://github.com/user-attachments/assets/a8624ffd-314b-45f4-b8d0-c260655b3003">
 
 2. Choose the name for the AI Skill instance:
-   
+
     <img width="500" alt="image" src="https://github.com/user-attachments/assets/61b52cea-9124-4f51-9be6-d40b0e426b15">
 
 3. Add data:
-   
+
     <img width="500" alt="image" src="https://github.com/user-attachments/assets/d3d85411-f18a-4ad4-8c24-919a35d4239a">
 
 4. If new, choose the source/connection:
@@ -68,7 +68,7 @@ Key Features:
 
     <img width="500" alt="image" src="https://github.com/user-attachments/assets/bd105edc-6011-4cb9-bae7-f587486e0819">
 
-## Examples of what to ask 
+## Examples of what to ask
 
 
 | **Question**                                                                 | **Example of it looks**                                                                                       |

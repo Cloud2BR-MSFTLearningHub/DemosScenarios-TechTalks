@@ -1,4 +1,4 @@
-# Azure Red Hat OpenShift - Overview 
+﻿# Azure Red Hat OpenShift - Overview
 
 Costa Rica
 
@@ -56,9 +56,9 @@ Last updated: 2026-01-29
 - Enterprise security and compliance: Built-in `Entra ID (Azure Active Directory) integration, role-based access control, and compliance with standards like ISO, SOC, HIPAA, and GDPR.`
 - Hybrid cloud flexibility: Seamless `extension to on-premises or edge environments using Azure Arc, enabling consistent management across environments.`
 - Integrated monitoring and logging: Azure Monitor and Log Analytics `provide observability into workloads, clusters, and applications.`
-- Global availability: Azure’s worldwide `datacenter footprint ensures low latency, disaster recovery, and compliance with local regulations.`
+- Global availability: Azureâ€™s worldwide `datacenter footprint ensures low latency, disaster recovery, and compliance with local regulations.`
 
-> Integration Benefits with Azure: 
+> Integration Benefits with Azure:
 > - Identity and access management: ARO integrates with Azure  Entra ID (Azure Active Directory) for `single sign-on and secure role-based access.`
 > - DevOps and CI/CD pipelines: `Native integration with GitHub Actions, Azure DevOps, and Jenkins accelerates application delivery.`
 > - Networking and storage: `Azure Virtual Network, Load Balancer, and Blob Storage integrate directly with OpenShift workloads.`
@@ -67,36 +67,36 @@ Last updated: 2026-01-29
 
 ## Key Differences Between ARO and AKS
 
-> - **AKS** is cheaper and simpler if you want raw Kubernetes with Azure integrations. 
+> - **AKS** is cheaper and simpler if you want raw Kubernetes with Azure integrations.
 
   <img width="750" alt="image" src="https://github.com/user-attachments/assets/3da60e89-3ce3-4752-9b29-ac5802d8461c" />
-  
+
   > Cluster:
-  
+
   <img width="1947" height="662" alt="image" src="https://github.com/user-attachments/assets/6fd33c2b-47d1-4bb3-b021-2fa86e868383" />
 
-  > Nodes: 
+  > Nodes:
   <img width="1561" height="578" alt="image" src="https://github.com/user-attachments/assets/d9c22fb5-d8e7-4270-8bce-f7ef3b4b23b0" />
 
   > Namespaces:
   <img width="500" height="380" alt="image" src="https://github.com/user-attachments/assets/5e22e14e-3af3-475b-8f0d-abecee0d50b7" />
-  
->- **ARO** is more expensive but delivers **enterprise‑grade features, compliance, and reduced operational overhead**, ideal for regulated industries and large enterprises.  
+
+>- **ARO** is more expensive but delivers **enterpriseâ€‘grade features, compliance, and reduced operational overhead**, ideal for regulated industries and large enterprises.
 
 | **Aspect** | **Azure Red Hat OpenShift (ARO)** | **Azure Kubernetes Service (AKS)** |
 |------------|-----------------------------------|------------------------------------|
 | **Platform** | Kubernetes + OpenShift enterprise features | Vanilla Kubernetes |
 | **Management** | Fully managed by Microsoft + Red Hat (patching, upgrades, infra) | Control plane managed by Microsoft; worker nodes managed by you |
-| **Operating System** | Red Hat Enterprise Linux CoreOS (hardened, auto‑updated) | Azure Linux or Windows Server nodes |
-| **Developer Tools** | Built‑in CI/CD (Tekton), GitOps (ArgoCD), Source‑to‑Image (S2I), integrated registry | Requires separate setup (Azure DevOps, GitHub Actions, Jenkins, ACR) |
+| **Operating System** | Red Hat Enterprise Linux CoreOS (hardened, autoâ€‘updated) | Azure Linux or Windows Server nodes |
+| **Developer Tools** | Builtâ€‘in CI/CD (Tekton), GitOps (ArgoCD), Sourceâ€‘toâ€‘Image (S2I), integrated registry | Requires separate setup (Azure DevOps, GitHub Actions, Jenkins, ACR) |
 | **Security & Compliance** | Hardened defaults, enterprise certifications (ISO, SOC, HIPAA, GDPR) | Secure but requires manual configuration for compliance |
 | **Identity Integration** | Native Azure AD + OpenShift RBAC | Native Azure AD RBAC |
-| **Monitoring & Logging** | Prometheus, Grafana, EFK stack + Azure Monitor | Azure Monitor, Log Analytics (add‑ons for Prometheus/Grafana) |
-| **Networking** | Azure VNet + OpenShift Service Mesh (Istio‑based) | Azure VNet + Kubernetes ingress controllers |
+| **Monitoring & Logging** | Prometheus, Grafana, EFK stack + Azure Monitor | Azure Monitor, Log Analytics (addâ€‘ons for Prometheus/Grafana) |
+| **Networking** | Azure VNet + OpenShift Service Mesh (Istioâ€‘based) | Azure VNet + Kubernetes ingress controllers |
 | **Hybrid Cloud** | Seamless with Azure Arc + Red Hat ACM | Works with Azure Arc, but less opinionated |
 | **Support Model** | Joint Microsoft + Red Hat enterprise support | Microsoft support only |
 | **Pricing** | Higher (VMs + OpenShift license fee per node) | Lower (VMs only, control plane free) |
-| **Best Fit** | Enterprises needing turnkey, compliant, production‑ready Kubernetes | Teams comfortable managing Kubernetes themselves, cost‑sensitive workloads |
+| **Best Fit** | Enterprises needing turnkey, compliant, productionâ€‘ready Kubernetes | Teams comfortable managing Kubernetes themselves, costâ€‘sensitive workloads |
 
 
 <!-- START BADGE -->

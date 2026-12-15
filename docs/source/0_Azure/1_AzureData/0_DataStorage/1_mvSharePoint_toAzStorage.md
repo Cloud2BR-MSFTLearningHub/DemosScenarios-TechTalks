@@ -1,4 +1,4 @@
-# Move files from a SharePoint site to Azure File Storage
+﻿# Move files from a SharePoint site to Azure File Storage
 
 Costa Rica
 
@@ -15,12 +15,12 @@ There might be few ways to do it:
 - Using Data Factory
 - Using Logic App
 
-## Wiki 
+## Wiki
 
 - [Tutorial: Migrate on-premises data to cloud storage with AzCopy](https://learn.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-migrate-on-premises-data?tabs=windows)
 - [Move files from a SharePoint site to Azure File Storage](https://learn.microsoft.com/en-us/answers/questions/1382373/move-files-from-a-sharepoint-site-to-azure-file-st)
 - [Copy data from SharePoint Online List by using Azure Data Factory or Azure Synapse Analytics](https://learn.microsoft.com/en-us/azure/data-factory/connector-sharepoint-online-list?tabs=data-factory)
-  
+
 ## Using AzCopy
 
 1. **Set Up Azure Storage**:
@@ -53,7 +53,7 @@ Initial Setup:
    - Register a new application and note down the `Application ID` and `Client Secret`.
 2. **Configure Permissions in SharePoint**: Grant the registered application permissions to access SharePoint files.
 
-Create a Pipeline in Azure Data Factory: 
+Create a Pipeline in Azure Data Factory:
 
 1. **Create a Linked Service for SharePoint**:
    - In Azure Data Factory, go to the `Manage` section and select `Linked Services`.

@@ -1,4 +1,4 @@
-# Data Extraction & Storage
+﻿# Data Extraction & Storage
 
 Costa Rica
 
@@ -8,7 +8,7 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+## Wiki
 
 - [Security in Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/security/security-overview)
 - [Microsoft Fabric end-to-end security scenario](https://learn.microsoft.com/en-us/fabric/security/security-scenario)
@@ -26,7 +26,7 @@ Last updated: 2026-01-29
 ```mermaid
 graph LR
     A[Microsoft Fabric Capabilities]
-    
+
     subgraph Extraction
         direction TB
         B1[Relational Databases]
@@ -38,7 +38,7 @@ graph LR
         B7[Cloud Services]
         B8[Streaming Data]
     end
-    
+
     subgraph Storage
         direction TB
         C1[Data Lakes]
@@ -47,7 +47,7 @@ graph LR
         C4[File Systems]
         C5[Data Lakehouses]
     end
-    
+
     A --> Extraction
     A --> Storage
 ```

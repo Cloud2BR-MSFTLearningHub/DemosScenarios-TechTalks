@@ -1,4 +1,4 @@
-# Microsoft Forms 
+﻿# Microsoft Forms
 
 Costa Rica
 
@@ -10,7 +10,7 @@ Last updated: 2026-01-29
 
 ----------
 
-> Microsoft Forms is an online survey creator, part of Office 365. It was released by Microsoft in June 2016. 
+> Microsoft Forms is an online survey creator, part of Office 365. It was released by Microsoft in June 2016.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>

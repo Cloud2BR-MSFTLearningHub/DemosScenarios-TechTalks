@@ -1,4 +1,4 @@
-# Microsoft Power Apps
+﻿# Microsoft Power Apps
 
 Costa Rica
 
@@ -14,7 +14,7 @@ Microsoft Power Apps is a suite of apps, services, and connectors, as well as a 
 
 ## Wiki
 - [Learning Microsoft PowerApps (2019)](https://www.linkedin.com/learning/learning-microsoft-powerapps-2019/create-powerful-business-apps?u=2095204)
-  
+
 ## Key Features
 - **Rapid Application Development**: Power Apps allows you to quickly build custom business apps that connect to your data stored either in the underlying data platform (Microsoft Dataverse) or in various online and on-premises data sources.
 - **Business Logic and Workflow Capabilities**: Apps built using Power Apps provide rich business logic and workflow capabilities to transform your manual business operations into digital, automated processes.
@@ -28,11 +28,11 @@ Microsoft Power Apps is a suite of apps, services, and connectors, as well as a 
 - **Admins**: Power Apps administrators can use the Power Platform admin center to create and manage environments, view Dataverse analytics, and get real-time, self-help recommendations and support for Power Apps and Power Automate.
 - **Developers**: Developers are app makers who can write code to extend business app creation and customization.
 
-## Functions 
-### `→ Date`
+## Functions
+### `â†’ Date`
 
-```python 
-formatDateTime(utcNow(), 'MM-dd-yyyy')
+```python
+formatDateTime(utcNow(),Â 'MM-dd-yyyy')
 ```
 
 <!-- START BADGE -->

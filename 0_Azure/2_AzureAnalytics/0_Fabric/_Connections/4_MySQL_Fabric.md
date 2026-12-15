@@ -1,4 +1,4 @@
-# MySQL and Fabric connection
+﻿# MySQL and Fabric connection
 
 Costa Rica
 
@@ -8,17 +8,17 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-## Wiki 
+## Wiki
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>
-  
+
  - [Set up your MySQL database connection](https://learn.microsoft.com/en-us/fabric/data-factory/connector-mysql-database)
  - [MySQL Connection in Power Query](https://community.fabric.microsoft.com/t5/Desktop/Mysql-Connection/td-p/2650110)
-  
+
 </details>
 
-## Overview 
+## Overview
 
 | **Deployment Type**            | **Suggested Connection Method**                                                                 | **Security Considerations**                                                                 |
 |--------------------------------|--------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|

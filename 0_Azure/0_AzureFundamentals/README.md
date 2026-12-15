@@ -1,9 +1,9 @@
-# Azure Fundamentals 
+﻿# Azure Fundamentals
 
 Costa Rica
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -18,11 +18,11 @@ Last updated: 2026-01-29
 
 </details>
 
-## Types of Cloud Services 
+## Types of Cloud Services
 
 ![Alt text](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/img/AzureFundamentals/%5Bimg%5D_types_of_cloud_services.png)
 
-## Azure CLoud Models 
+## Azure CLoud Models
 
 ![Alt text](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/img/AzureFundamentals/%5Bimg%5D_azure_cloud_models.png)
 
@@ -30,11 +30,11 @@ Last updated: 2026-01-29
 
 ![Alt text](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/img/AzureFundamentals/%5Bimg%5D_azure_security_rules.png)
 
-## Azure Security Network 
+## Azure Security Network
 
 ![Alt text](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/img/AzureFundamentals/%5Bimg%5D_azure_security_network.png)
 
-## Azure DDoS Protection 
+## Azure DDoS Protection
 
 ![Alt text](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/img/AzureFundamentals/%5Bimg%5D_azure_network_DDos.png)
 
@@ -49,10 +49,10 @@ Last updated: 2026-01-29
 ### 1. Authentication & Authorization
 ![Alt text](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/img/AzureFundamentals/%5Bimg%5D_azure_security_features_Identity_AuthenticationAuthorization.png)
 
-### 2. Active Directory 
+### 2. Active Directory
 ![Alt text](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/img/AzureFundamentals/%5Bimg%5D_azure_security_features_AzureActiveDirectory.png)
 
-### 3. MFA 
+### 3. MFA
 ![Alt text](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/img/AzureFundamentals/%5Bimg%5D_azure_security_features-identity-MFA.png)
 
 <!-- START BADGE -->

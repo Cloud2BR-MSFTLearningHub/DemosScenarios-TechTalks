@@ -1,4 +1,4 @@
-# Microsoft Planner 
+﻿# Microsoft Planner
 
 Costa Rica
 
@@ -10,7 +10,7 @@ Last updated: 2026-01-29
 
 ----------
 
-> Microsoft Planner is a planning application available on the Microsoft 365 platform. It was initially released on June 6, 2016. 
+> Microsoft Planner is a planning application available on the Microsoft 365 platform. It was initially released on June 6, 2016.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>

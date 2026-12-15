@@ -1,4 +1,4 @@
-# Azure Synapse migrate to Microsoft Fabric - Overview 
+﻿# Azure Synapse migrate to Microsoft Fabric - Overview
 
  Costa Rica
 
@@ -27,8 +27,8 @@ Last updated: 2026-01-29
 > - Import existing notebooks, Spark jobs into the Fabric workspace. <br/>
 > - Update references to external tables or files using the OneLake syntax.
 
- ## Overview 
- 
+ ## Overview
+
 1. **Create a Fabric Workspace**
    - **Navigate to Microsoft Fabric**: Access the [Microsoft Fabric portal](https://app.fabric.microsoft.com/).
 

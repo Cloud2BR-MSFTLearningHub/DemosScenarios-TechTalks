@@ -1,4 +1,4 @@
-# Azure Apps - Overview
+﻿# Azure Apps - Overview
 
 Costa Rica
 
@@ -8,22 +8,22 @@ Last updated: 2026-01-29
 
 ----------
 
-> Azure provides a rich set of **platform services and tools** to help you build, deploy, modernize, and scale applications,  whether they’re cloud-native, containerized, or legacy apps being modernized.
+> Azure provides a rich set of **platform services and tools** to help you build, deploy, modernize, and scale applications,  whether theyâ€™re cloud-native, containerized, or legacy apps being modernized.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
-  
+
   - [App Service overview](https://learn.microsoft.com/en-us/azure/app-service/overview)
   - [Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/)
   - [What is Azure Functions?](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview)
-  
+
 </details>
 
 > [!TIP]
 > Why Azure? Benefits:
 > - Scalability: Auto-scale apps to meet demand.
 > - DevOps & CI/CD: Integrate with GitHub Actions, Azure DevOps, and pipelines.
-> - Global Reach: Deploy apps close to your users with Azure’s global regions.
+> - Global Reach: Deploy apps close to your users with Azureâ€™s global regions.
 > - Security & Compliance: Built-in identity, access control, and compliance certifications.
 > - Observability: Monitor performance and diagnose issues with Azure Monitor and Application Insights.
 

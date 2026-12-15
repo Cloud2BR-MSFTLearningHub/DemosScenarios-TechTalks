@@ -1,4 +1,4 @@
-# Microsoft Fabric: Power Bi View role - Overview
+﻿# Microsoft Fabric: Power Bi View role - Overview
 
 Costa Rica
 
@@ -11,7 +11,7 @@ Last updated: 2026-01-29
 > **Microsoft Fabric** is an all-in-one data analytics solution that integrates various Azure data workloads with Power BI, enabling comprehensive data management, analysis, and visualization within a single environment. Fabric consolidates data movement, data science, real-time analytics, and business intelligence, making it easier to derive meaningful insights from your data.
 > **Fabric F64** is a specific capacity SKU within Microsoft Fabric that provides enhanced features and capabilities for data analytics. `It allows users to view Power BI content without a per-user license, provided they are assigned the appropriate roles and added to the capacity`.
 
-## Wiki 
+## Wiki
 
 <details>
 <summary><b>Table of References </b> (Click to expand)</summary>
@@ -33,7 +33,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview 
+## Overview
 
  **Create a Fabric Capacity**: Follow the prompts to configure and create the capacity.
 

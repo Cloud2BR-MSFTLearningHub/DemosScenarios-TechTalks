@@ -1,4 +1,4 @@
-# Microsoft Fabric: Power Bi How to Manage Accesss - Overview 
+﻿# Microsoft Fabric: Power Bi How to Manage Accesss - Overview
 
 Costa Rica
 
@@ -8,7 +8,7 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-## References 
+## References
 
 <details>
 <summary><b>Table of References </b> (Click to expand)</summary>
@@ -16,11 +16,11 @@ Last updated: 2026-01-29
 - [Roles in workspaces in Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/get-started/roles-workspaces#-workspace-roles)
 - [Permission model](https://learn.microsoft.com/en-us/fabric/security/permission-model)
 - [Row-level security (RLS) with Power BI](https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security)
-  
+
 </details>
 
 
-## Overview 
+## Overview
 
 > Power BI offers a comprehensive suite of analytics tools for organizational insights. You can connect to hundreds of data sources, simplifies data preparation, and facilitates ad hoc analysis. Power BI allows you to produce beautiful reports, then publish them for your organization to consume on the web and across mobile devices.
 

@@ -1,4 +1,4 @@
-# Azure Databricks
+﻿# Azure Databricks
 
 Costa Rica
 
@@ -8,7 +8,7 @@ Last updated: 2026-01-29
 
 ----------
 
-## References 
+## References
 
 - [What is Azure Databricks?](https://learn.microsoft.com/en-us/azure/databricks/introduction/)
 - [Tutorial: Implement Azure Databricks with an Azure Cosmos DB endpoint](https://learn.microsoft.com/en-us/azure/databricks/scenarios/service-endpoint-cosmosdb)
@@ -34,8 +34,8 @@ alt="The beautiful MDN logo.">
 </figure>
 
 | Aspect | Details |
-| ----- | ---- | 
-| Pricing tier | - **Standard**: Includes core Apache Spark features and Microsoft Entra integration. <br/> - **Premium**: Offers role-based access controls and advanced enterprise features. <br/>  - **Trial**: Provides a 14-day free trial of our premium workspace. | 
+| ----- | ---- |
+| Pricing tier | - **Standard**: Includes core Apache Spark features and Microsoft Entra integration. <br/> - **Premium**: Offers role-based access controls and advanced enterprise features. <br/>  - **Trial**: Provides a 14-day free trial of our premium workspace. |
 
 
 ### **Key Features**
@@ -64,7 +64,7 @@ graph TD
 
 ## Architecture and Components
 
-Azure Databricks architecture is divided into two main components: 
+Azure Databricks architecture is divided into two main components:
 
 | **Component**            | **Description**                                                                 |
 |--------------------------|---------------------------------------------------------------------------------|
@@ -98,7 +98,7 @@ graph TD
     C --> D
     C --> E
 ```
-  
+
 ## Recommended Trainings
 - [Explore Azure Databricks](https://learn.microsoft.com/en-us/training/modules/explore-azure-databricks/)
 - [Perform data analysis with Azure Databricks](https://learn.microsoft.com/en-us/training/modules/perform-data-analysis-azure-databricks/)

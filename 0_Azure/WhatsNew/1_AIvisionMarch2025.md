@@ -1,4 +1,4 @@
-# ​What's new in Azure AI Vision?​ - March 2025 Overview 
+﻿# â€‹What's new in Azure AI Vision?â€‹ - March 2025 Overview
 
 Costa Rica
 
@@ -21,7 +21,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Services Overview 
+## Services Overview
 
 <details>
 <summary>Optical Character Recognition (OCR)</summary>
@@ -82,15 +82,15 @@ From [OCR official documentation](https://learn.microsoft.com/en-us/azure/ai-ser
 | **Multimodal embeddings**      | Combines visual and textual data to improve search, retrieval, and support complex queries. | Enhances search engines by integrating visual content with text-based queries to provide more accurate results. |
 | **Background removal**         | Removes backgrounds from images to isolate the main subject for enhanced focus and editing.  | Useful in graphic design and photo editing to create cleaner images by isolating subjects from their backgrounds. |
 
-| Generate image captions	| Tag visual features	| Background removal (v4.0 preview only) | 
-| ----- | ----- | ---- | 
+| Generate image captions	| Tag visual features	| Background removal (v4.0 preview only) |
+| ----- | ----- | ---- |
 | <img width="550" alt="img" src="https://github.com/user-attachments/assets/9150c064-9392-451a-9398-2b5a8428a0be"> | <img width="550" alt="img" src="https://github.com/user-attachments/assets/3530b5a8-b42d-47b7-87d6-3659271124e5"> | <img width="550" alt="img" src="https://github.com/user-attachments/assets/5f1ae7e5-1f7b-4bcc-9341-2ef8a781c7b1"> |
 
 From [official documentation](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis?tabs=4-0)
 
 <details>
 <summary>Face</summary>
-  
+
 > Provides AI algorithms that detect, recognize, and analyze human faces in images. Facial recognition software can be important in many different scenarios such as identifying people in photos or videos or finding a particular individual among a large group of people.
 
 - **API Endpoint**: `/face/v1.0/detect`
@@ -190,17 +190,17 @@ From [official documentation](https://learn.microsoft.com/en-us/azure/ai-service
 | **Line Crossing Detection**    | Detects when individuals cross a predefined line. <ul><li>**Boundary Monitoring**: Alerts when boundaries are crossed.</li><li>**Security Applications**: Enhances perimeter security.</li></ul> | <ul><li>Perimeter security</li><li>Access control</li><li>Intrusion detection</li></ul> |
 | **Custom Events**              | Allows the creation of custom events based on specific criteria. <ul><li>**Event Definition**: Define custom events based on movement, count, or zone activity.</li><li>**Alerting**: Set up alerts for custom events.</li></ul> | <ul><li>Tailored security solutions</li><li>Custom analytics</li><li>Event-driven applications</li></ul> |
 
-> E.g People counting: 
+> E.g People counting:
 
-https://github.com/user-attachments/assets/eb7be305-b61e-45b7-8a3c-4d9378b7d99f 
+https://github.com/user-attachments/assets/eb7be305-b61e-45b7-8a3c-4d9378b7d99f
 
-> E.g Social distancing and face mask detection: 
+> E.g Social distancing and face mask detection:
 
-https://github.com/user-attachments/assets/cd8f4f18-5cfe-43c6-865e-0480021d699e 
+https://github.com/user-attachments/assets/cd8f4f18-5cfe-43c6-865e-0480021d699e
 
 From [official documentation](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/intro-to-spatial-analysis-public-preview?tabs=sa)
 
-## ​What's new in Azure AI Vision?​
+## â€‹What's new in Azure AI Vision?â€‹
 
 | **Update**                                      | **Description**                                                                 | **Details**                                                                 |
 |-------------------------------------------------|---------------------------------------------------------------------------------|-----------------------------------------------------------------------------|

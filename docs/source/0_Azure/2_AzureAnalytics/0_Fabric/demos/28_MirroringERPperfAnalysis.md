@@ -1,4 +1,4 @@
-# Mirroring ERP into Fabric: Performance Analysis 
+﻿# Mirroring ERP into Fabric: Performance Analysis
 
 Costa Rica
 
@@ -27,7 +27,7 @@ Last updated: 2026-01-29
 - [What is the SQL analytics endpoint for a lakehouse? - Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/data-engineering/lakehouse-sql-analytics-endpoint)
 - [Query the SQL analytics endpoint of your SQL database in Fabric](https://learn.microsoft.com/en-us/fabric/database/sql/query-sql-analytics-endpoint)
 - [SQL database Overview (Preview) - Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/database/sql/overview)
-  
+
 </details>
 
 
@@ -37,7 +37,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview 
+## Overview
 
 | **Purpose and Benefits** | **Description** |
 |--------------------------|-----------------|

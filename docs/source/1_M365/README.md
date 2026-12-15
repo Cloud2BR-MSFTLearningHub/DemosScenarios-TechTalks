@@ -1,4 +1,4 @@
-# Microsoft 365 ecosystem - Overview
+﻿# Microsoft 365 ecosystem - Overview
 
 Costa Rica
 
@@ -15,10 +15,10 @@ Last updated: 2026-01-29
 
 ## Table of Contents
 
-- [Excel](./Excel/) 
+- [Excel](./Excel/)
 - [Microsoft Forms](./Forms/)
-- [Microsoft Planner](./Planner/) 
-- [SharePoint](./SharePoint/) 
+- [Microsoft Planner](./Planner/)
+- [SharePoint](./SharePoint/)
 
 ## Office Applications
 
@@ -40,7 +40,7 @@ Last updated: 2026-01-29
 
 - **Bookings**: An online and mobile app for small businesses who provide services to customers on an appointment basis. For example, a salon can use Bookings to allow customers to schedule appointments online.
 - **Forms**: A tool that allows users to create surveys, quizzes, and polls. You can use Forms to gather feedback from customers or employees.
-- **Planner**: A task management tool that allows teams to create new plans, organize and assign tasks, share files, chat about what they’re working on, and get updates on progress. For example, a project team can use Planner to manage their tasks and track their progress.
+- **Planner**: A task management tool that allows teams to create new plans, organize and assign tasks, share files, chat about what theyâ€™re working on, and get updates on progress. For example, a project team can use Planner to manage their tasks and track their progress.
 
 ## Security and Compliance
 

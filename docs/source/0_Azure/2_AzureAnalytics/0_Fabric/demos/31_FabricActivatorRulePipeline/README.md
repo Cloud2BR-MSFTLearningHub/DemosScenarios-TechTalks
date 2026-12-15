@@ -1,4 +1,4 @@
-# Microsoft Fabric: Automating Pipeline Execution with Activator
+﻿# Microsoft Fabric: Automating Pipeline Execution with Activator
 
 Costa Rica
 
@@ -70,7 +70,7 @@ https://github.com/user-attachments/assets/282fae9b-e1c6-490d-bd23-9ed9bdf6105d
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/94e5556b-5d56-4a42-9edd-83b514e7c953" />
 
    - Add a source:
-        
+
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/9709a690-f3b5-453b-b3d9-c67d4b1a9465" />
 
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/8dcadd23-4abb-47ee-82ca-f3868cb818e1" />

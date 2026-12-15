@@ -1,4 +1,4 @@
-# Accessing Semantic Model from Sharepoint 
+﻿# Accessing Semantic Model from Sharepoint
 
 Costa Rica
 
@@ -10,7 +10,7 @@ Last updated: 2026-01-29
 
 > A semantic index is an `advanced framework used to organize, interpret, and retrieve information based on its meaning` rather than just keyword matching.
 
-## Wiki 
+## Wiki
 - [Working with SharePoint sites in Microsoft Graph](https://learn.microsoft.com/en-us/graph/api/resources/sharepoint?view=graph-rest-beta)
 - [Microsoft Graph API for SharePoint Pages is now generally available](https://devblogs.microsoft.com/microsoft365dev/microsoft-graph-api-for-sharepoint-pages-is-now-generally-available/)
 - [Semantic Index for Copilot | Microsoft Learn](https://learn.microsoft.com/en-us/microsoftsearch/semantic-index-for-copilot)
@@ -38,15 +38,15 @@ Last updated: 2026-01-29
 > - **Vectorization**: It uses vectors (numerical representations of data points) to cluster semantically similar data points together. This allows for more advanced search capabilities beyond simple keyword matching. <br/>
 > - **Contextual Relevance**: By understanding the context and relationships between data points, the semantic index helps provide more relevant and personalized search results.
 
-## Overview 
+## Overview
 
 | Category       | Information                                                                                                                                                                                                 |
 |----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Benefits       | - **Improved Search Results**: Provides more accurate and contextually relevant search results.<br/> - **Personalization**: Tailors search results based on individual user interactions and preferences.<br/> - **Efficiency**: Helps users find the information they need more quickly and efficiently.<br/> - **Intelligent Summarization**: Can generate summaries of lengthy documents by understanding core themes and key points.<br/> - **Context-Aware Assistance**: Offers contextually relevant suggestions and recommendations when drafting documents, emails, or presentations. |
-| How it Works   | - **Content Categorization**: Categorizes and tags content based on themes, topics, and entities, creating a structured representation of the information.<br/> - **Relationship Mapping**: Maps relationships between different pieces of information, linking related documents, emails, and other data based on their content and context.<br/> - **Continuous Learning**: Utilizes machine learning algorithms to continuously learn from user interactions and feedback, improving its accuracy and relevance over time.<br/> - **Integration with Microsoft Graph**: Generated from content in Microsoft Graph, which includes data from SharePoint Online.<br/> - **Enhanced Search**: Supports enhanced search experiences by allowing users to find relevant content based on keywords, personal preferences, and social connections.<br/> - **Security and Compliance**: Respects organizational boundaries and is built on Microsoft’s comprehensive approach to security, compliance, and privacy. |
+| How it Works   | - **Content Categorization**: Categorizes and tags content based on themes, topics, and entities, creating a structured representation of the information.<br/> - **Relationship Mapping**: Maps relationships between different pieces of information, linking related documents, emails, and other data based on their content and context.<br/> - **Continuous Learning**: Utilizes machine learning algorithms to continuously learn from user interactions and feedback, improving its accuracy and relevance over time.<br/> - **Integration with Microsoft Graph**: Generated from content in Microsoft Graph, which includes data from SharePoint Online.<br/> - **Enhanced Search**: Supports enhanced search experiences by allowing users to find relevant content based on keywords, personal preferences, and social connections.<br/> - **Security and Compliance**: Respects organizational boundaries and is built on Microsoftâ€™s comprehensive approach to security, compliance, and privacy. |
 | Applications   | - **Enhanced Search Engines**: Used in search engines to provide more relevant results based on user queries.<br/> - **AI Assistants**: Powers AI assistants like Microsoft Copilot to understand and respond to user queries more effectively.<br/> - **Data Analysis**: Helps in organizing and analyzing large volumes of data by understanding the relationships and context within the data. |
 
-## How to build the Semantic Model from Sharepoint 
+## How to build the Semantic Model from Sharepoint
 
 > Review first:
 
@@ -58,7 +58,7 @@ Last updated: 2026-01-29
 
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/a9261c2f-1605-4656-af43-4e6da93ba289">
 
-## How to accessing the Semantic Index 
+## How to accessing the Semantic Index
 
 Find below more information about how to access the Semantic Index, like within your custom chatbots or through Copilot:
 
@@ -83,13 +83,13 @@ Find below more information about how to access the Semantic Index, like within 
         - Connect the bot to SharePoint using Power Automate flows.
         - Leverage the Semantic Index to provide more accurate and contextually relevant responses.
 4. `Using Microsoft Graph API` to access the Semantic Index for SharePoint: Set up a Microsoft Graph Connector for SharePoint to index your SharePoint content and bring the semantic index data into your custom applications. You can use methods like the Power Bi, SemPy library, data pipelines, or Power Automate
- 
-  > Conditions for Viability: 
-  > - API Availability: Ensure the Microsoft Graph API supports the specific functionality you need. While the API for accessing SharePoint Pages is generally available, specific features like querying the semantic index might still be in development or limited to certain environments. <br/> 
-  > - Permissions: Your application must have the necessary permissions to access SharePoint data. This involves registering your application in the Azure AD portal and configuring the appropriate permissions. <br/> 
-  > - Environment: The API's functionality can vary based on the environment (e.g., standard multi-tenant cloud, GCC, GCC High, DoD). Verify that the API features you need are supported in your specific environment. <br/> 
-  > - Authentication: Proper authentication using OAuth 2.0 is required to obtain an access token that grants permission to query the semantic index. <br/> 
-  > - Configuration: Ensure your SharePoint and Microsoft 365 setup allows access to the semantic index. This includes enabling and properly configuring the necessary indexing and search capabilities in your tenant. 
+
+  > Conditions for Viability:
+  > - API Availability: Ensure the Microsoft Graph API supports the specific functionality you need. While the API for accessing SharePoint Pages is generally available, specific features like querying the semantic index might still be in development or limited to certain environments. <br/>
+  > - Permissions: Your application must have the necessary permissions to access SharePoint data. This involves registering your application in the Azure AD portal and configuring the appropriate permissions. <br/>
+  > - Environment: The API's functionality can vary based on the environment (e.g., standard multi-tenant cloud, GCC, GCC High, DoD). Verify that the API features you need are supported in your specific environment. <br/>
+  > - Authentication: Proper authentication using OAuth 2.0 is required to obtain an access token that grants permission to query the semantic index. <br/>
+  > - Configuration: Ensure your SharePoint and Microsoft 365 setup allows access to the semantic index. This includes enabling and properly configuring the necessary indexing and search capabilities in your tenant.
 
 Steps:
 - Register an Application
@@ -112,18 +112,18 @@ Steps:
          - Install SemPy:
             - Open your Fabric notebook.
             - Install the SemPy library using the following command:
-    
+
             ```python
             !pip install sempy
             ```
         - Connect to Power BI Dataset: Import the SemPy library and connect to your Power BI dataset
-    
+
             ```python
             from sempy import SemPy
             sempy = SemPy('your_workspace_id', 'your_dataset_id')
             ```
         - Retrieve Data: Use SemPy to query and retrieve data from your semantic model
-    
+
             ```python
             query = "EVALUATE SUMMARIZECOLUMNS('Table'[Column])"
             data = sempy.execute_query(query)

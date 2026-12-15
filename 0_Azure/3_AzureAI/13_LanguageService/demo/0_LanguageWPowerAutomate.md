@@ -1,18 +1,18 @@
-# Integrating Azure Language Services with Power Automate - Demo
+﻿# Integrating Azure Language Services with Power Automate - Demo
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+## Wiki
 - [Use the Language service in Power Automate](https://learn.microsoft.com/en-us/azure/ai-services/language-service/tutorials/power-automate)
-  
-## How to 
+
+## How to
 
 -  Step 1: Create a Language Resource in Azure
     1. **Sign in to Azure Portal**:
@@ -67,7 +67,7 @@ Last updated: 2026-01-29
           <img width="550" alt="image" src="https://github.com/user-attachments/assets/94f8781a-75a8-4133-acaf-c1099b330d39">
 
     2. **Select an Action**: Choose the action you need, such as **Named Entity Recognition** or any other relevant action.
-      
+
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/4a2b6642-6954-44c7-97d3-6eea0acb23a7">
 
     3. **Authenticate the Connector**:
@@ -75,15 +75,15 @@ Last updated: 2026-01-29
        - Enter these details to authenticate.
 
           <img width="550" alt="image" src="https://github.com/user-attachments/assets/291bc6ea-c00a-4e05-b538-863de06749c8">
-  
+
           ```
           DUMMY TEXT
-  
-          In a small village, there was a young person who loved exploring the forest nearby. 
+
+          In a small village, there was a young person who loved exploring the forest nearby.
           One day, they found a hidden path that led to a beautiful meadow filled with colorful flowers and butterflies.
           They spent hours there, enjoying the beauty of nature. This place became their secret spot of peace and happiness.
           ```
-  
+
           <img width="550" alt="image" src="https://github.com/user-attachments/assets/6367aada-d379-40fd-9dc7-cb0ad5cd05d7">
 
 -  Step 4: Integrate with OCR Engine
@@ -114,15 +114,15 @@ Last updated: 2026-01-29
     2. **Test the Flow**:
        - Click **Test** from the top navigation menu.
        - Follow the prompts to test your flow and ensure it works as expected.
-        
+
         > Dummy image
-        
+
           <img width="550" alt="image" src="https://github.com/user-attachments/assets/c0457ecc-5819-47d0-b325-29e3dee35191">
-        
+
           <img width="550" alt="image" src="https://github.com/user-attachments/assets/8195f173-d871-4576-87a3-59cdc925e7bb">
-        
+
           <img width="550" alt="image" src="https://github.com/user-attachments/assets/377443ed-c343-40d6-ad46-12db4104e276">
-        
+
           <img width="550" alt="image" src="https://github.com/user-attachments/assets/3427dd72-2ca3-4d6b-b3cf-867b933c3c3e">
 
 <!-- START BADGE -->

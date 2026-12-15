@@ -1,4 +1,4 @@
-# Data Loss Prevention (DLP) in Azure Purview - Overview
+﻿# Data Loss Prevention (DLP) in Azure Purview - Overview
 
 Costa Rica
 
@@ -9,7 +9,7 @@ Last updated: 2026-01-29
 
 ----------
 
-## Wiki 
+## Wiki
 - [Learn about data loss prevention](https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp)
 - [Get started with collecting files that match data loss prevention policies from devices](https://learn.microsoft.com/en-us/purview/dlp-copy-matched-items-get-started?tabs=purview-portal%2Cpurview)
 - [Learn about Endpoint data loss prevention](https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about)
@@ -37,7 +37,7 @@ Last updated: 2026-01-29
 | Advanced Features         | Less robust features like Endpoint DLP and integration with non-Microsoft cloud apps.            |
 | Compliance and Reporting  | Fewer advanced compliance and reporting tools to help meet regulatory requirements and monitor data usage effectively. |
 
-## Limitation & Workarounds 
+## Limitation & Workarounds
 
 | **Limitation**                   | **Description**                                                                 | **Workaround**                                                                 |
 |----------------------------------|---------------------------------------------------------------------------------|-------------------------------------------------------------------------------|

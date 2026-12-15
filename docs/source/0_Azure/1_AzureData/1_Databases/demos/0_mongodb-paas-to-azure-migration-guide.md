@@ -1,15 +1,15 @@
-# MongoDB Migration from PaaS to Azure Overview
+﻿# MongoDB Migration from PaaS to Azure Overview
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
 
 ----------
 
-## Content 
+## Content
 
 - [MongoDB Migration from PaaS to Azure Overview](#mongodb-migration-from-PaaS-to-azure-overview)
     - [Content](#content)
@@ -44,7 +44,7 @@ Last updated: 2026-01-29
 - **MongoDB Licensing**:
   - Ensure compliance with the Server Side Public License (SSPL) for MongoDB Community Edition users.
   - MongoDB Atlas users have licensing handled by MongoDB Inc.
- 
+
 ### Pricing
 
 | Service Option          | Pricing Model                          | Description                                                                                     |
@@ -85,7 +85,7 @@ mongorestore --uri="mongodb://<username>:<password>@<azure_cosmos_db_uri>"
 
 ### Azure Database Migration Service
 
-For a more streamlined process, consider using Azure Database Migration Service (DMS). Here’s how to set it up:
+For a more streamlined process, consider using Azure Database Migration Service (DMS). Hereâ€™s how to set it up:
 
 1. **Create a Migration Project**:
      - Go to the Azure portal and search for "Azure Database Migration Service."

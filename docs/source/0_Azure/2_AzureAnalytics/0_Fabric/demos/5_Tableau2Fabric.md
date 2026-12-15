@@ -1,4 +1,4 @@
-# From Tableau to Microsoft Fabric - Overview 
+﻿# From Tableau to Microsoft Fabric - Overview
 
 Costa Rica
 
@@ -25,7 +25,7 @@ Last updated: 2026-01-29
 - [How i can find who is the admin? - Microsoft Fabric Community](https://community.fabric.microsoft.com/t5/Service/How-i-can-find-who-is-the-admin/m-p/184111)
 - [Announcing custom branding for your organization | Microsoft Power BI Blog](https://powerbi.microsoft.com/en-us/blog/announcing-custom-branding-for-your-organization/)
 - [Add custom branding to the Power BI service - Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/admin/service-admin-custom-branding)
-  
+
 </details>
 
 <details>
@@ -39,19 +39,19 @@ Last updated: 2026-01-29
     - [Data Connection Types](#data-connection-types)
 - [Data Transformation](#data-transformation)
 - [Data Modelling](#data-modelling)
-    - [Data Modelling – Dataflows](#data-modelling--dataflows)
-    - [Data Modelling – Date Tables and Time Intelligence](#data-modelling--date-tables-and-time-intelligence)
-    - [Data Modelling – Calculations](#data-modelling--calculations)
+    - [Data Modelling â€“ Dataflows](#data-modelling--dataflows)
+    - [Data Modelling â€“ Date Tables and Time Intelligence](#data-modelling--date-tables-and-time-intelligence)
+    - [Data Modelling â€“ Calculations](#data-modelling--calculations)
         - [Calculated Columns](#calculated-columns)
         - [Custom Calculations](#custom-calculations)
-    - [Data Modelling – Measures](#data-modelling--measures)
+    - [Data Modelling â€“ Measures](#data-modelling--measures)
         - [Practical Use Cases](#practical-use-cases)
-    - [Data Modelling – Conditionals](#data-modelling--conditionals)
+    - [Data Modelling â€“ Conditionals](#data-modelling--conditionals)
         - [IF Function](#if-function)
         - [Nested IF Statements](#nested-if-statements)
         - [SWITCH Function](#switch-function)
         - [Practical Use Cases](#practical-use-cases)
-    - [Data Modelling – Star Schemas](#data-modelling--star-schemas)
+    - [Data Modelling â€“ Star Schemas](#data-modelling--star-schemas)
         - [Key Components of a Star Schema](#key-components-of-a-star-schema)
         - [Benefits of Using Star Schemas](#benefits-of-using-star-schemas)
         - [Practical Example in Power BI](#practical-example-in-power-bi)
@@ -81,13 +81,13 @@ Last updated: 2026-01-29
 </details>
 
 
-## Overview 
+## Overview
 
 ```mermaid
 graph TD
     A[Data Analytics and Visualization Tools] --> B[Tableau]
     A --> C[Microsoft Fabric]
-    
+
     B --> D[Visualizations]
     B --> E[Dashboards]
     B --> F[Data Connectivity]
@@ -161,7 +161,7 @@ graph TD
 | **Definition**              | Delivers fast performance by importing the data, loading it into memory, and storing it to disk. Data is cached in Power BI, allowing for quick interactions and visualizations.| Allows analysts to query the data source on request to return results. Data is not stored in Power BI; instead, queries are sent to the data source in real-time, ensuring up-to-date information.|
 | `Tableau Equivalent`     | `Extracts`. Tableau extracts data from the source and stores it locally for fast performance.| `Live connection`. Tableau connects directly to the data source, querying it in real-time without storing the data locally.|
 | **Performance**             | Optimized with cached data for fast results. Suitable for datasets up to 1 GB (compressed).| Dependent on data source and query complexity. Performance can vary based on the data source's capabilities and network latency.|
-| **Data Storage**            | Data is fully loaded into Power BI’s memory and stored on disk. This allows for offline access and quick data retrieval.| Data remains in the source; only the schema is stored in Power BI. This reduces storage requirements but requires a constant connection to the data source.|
+| **Data Storage**            | Data is fully loaded into Power BIâ€™s memory and stored on disk. This allows for offline access and quick data retrieval.| Data remains in the source; only the schema is stored in Power BI. This reduces storage requirements but requires a constant connection to the data source.|
 | **Dataset Size**            | Up to 1 GB compressed (Power BI Pro). Larger datasets can be handled with Power BI Premium.| Unlimited (limited only by the source system). Suitable for very large datasets that exceed Power BI's import limits.|
 | **Row Limit**               | No limit for in-memory models.| 1 million rows per query, per visual. This limitation can impact the ability to display large datasets in a single visual.|
 | **Refresh Frequency**       | Scheduled refresh (hourly or daily). Data is refreshed at set intervals, ensuring the dataset is up-to-date.| Real-time querying on demand. Data is always current, as queries are executed against the live data source.|
@@ -196,16 +196,16 @@ graph TD
 | **Script (all transformations in one place)** | No. Does not provide a single script view for all transformations.| Yes. Provides a script view where all transformations are listed in one place, making it easier to review and modify the data preparation process.|
 | **Calculation language**    | Tableau calculation language. Uses a proprietary calculation language for creating calculated fields and transformations.| Power Query M language. Uses the M language for data transformations, which is powerful and flexible for complex data preparation tasks.|
 | **Output destination**      | Save as TDE, Hyper, CSV, preview in Desktop. Outputs data to Tableau's proprietary formats or CSV, with the option to preview in Tableau Desktop.| Directly into PBI data model, Excel sheet (Power Query in Excel only). Outputs data directly into the Power BI data model or Excel, providing seamless integration with these tools.                                                                 |
-| **Output options**          | One output from Tableau Prep file (Tableau model can’t handle multiple tables). Limited to a single output per Tableau Prep file, which can be a limitation for complex data models.| One table in the model per query (typically). Typically outputs one table per query, but allows for multiple queries to be combined in the Power BI data model, providing more flexibility for complex data models.|
+| **Output options**          | One output from Tableau Prep file (Tableau model canâ€™t handle multiple tables). Limited to a single output per Tableau Prep file, which can be a limitation for complex data models.| One table in the model per query (typically). Typically outputs one table per query, but allows for multiple queries to be combined in the Power BI data model, providing more flexibility for complex data models.|
 
-## Data Modelling 
+## Data Modelling
 
 > The **Power BI** Data Modelling tab is where you can create relationships between your tables, appropriate relationships will automatically be detected, but you also have the flexibility to change the definition. This is very similar to the Relationships experience in **Tableau**.
 
-### Data Modelling – Dataflows
-> Dataflows in **Power BI** allows you to centralize your Extract, Transform, Load process, it is like building a **Tableau** flow, `but making it reusable and easily accessible to other users.` You build Dataflows on **Power BI Service** through a no code/low code Power Query experience. After your Dataflow is built, you can share it with other users so that they don’t have to go through all the data cleaning and transformation steps again, instead allow them to connect directly to the Dataflow.
+### Data Modelling â€“ Dataflows
+> Dataflows in **Power BI** allows you to centralize your Extract, Transform, Load process, it is like building a **Tableau** flow, `but making it reusable and easily accessible to other users.` You build Dataflows on **Power BI Service** through a no code/low code Power Query experience. After your Dataflow is built, you can share it with other users so that they donâ€™t have to go through all the data cleaning and transformation steps again, instead allow them to connect directly to the Dataflow.
 
-### Data Modelling – Date Tables and Time Intelligence
+### Data Modelling â€“ Date Tables and Time Intelligence
 
 >  Like **Tableau**, whenever you have a date field in **Power BI**, a Date hierarchy will automatically be created to allow drilling. It is recommended to create a separate date table with all dates from the earliest date in your data to the latest day, mark it as a date table, and then join all the date fields to the date table.
 
@@ -228,7 +228,7 @@ graph TD
     ```
 
 - **Quarter to Date (QTD)**: The `DATESQTD` function returns a table containing the dates for the quarter to date. Calculates the cumulative total from the beginning of the quarter to the current date.
-    
+
     ```DAX
     Sales QTD = TOTALQTD(SUM(Sales[Amount]), 'Date'[Date])
     ```
@@ -241,7 +241,7 @@ graph TD
 - **Custom Date Ranges**: Functions like `DATESBETWEEN` and `DATEADD` allow for custom date range calculations, providing flexibility for various time-based analyses.
 
 
-### Data Modelling – Calculations
+### Data Modelling â€“ Calculations
 
 > **Calculated fields in Tableau** are the equivalent of **Calculated columns and measures in Power BI**. Power BI runs on **DAX (Data Analysis Expressions)** for all calculations. DAX is similar to the formulas you would write in Excel but is more powerful and flexible, allowing for complex data modeling and analysis.
 
@@ -274,7 +274,7 @@ DAX allows for custom calculations that can be tailored to specific business nee
   Sales Percentage = DIVIDE(SUM(Sales[Amount]), CALCULATE(SUM(Sales[Amount]), ALL(Sales)))
   ```
 
-### Data Modelling – Measures
+### Data Modelling â€“ Measures
 
 Measures are dynamic calculations that are computed on the fly, based on the context of the report. They are not stored in the model but are calculated as needed, making them more efficient for large datasets.
 
@@ -289,7 +289,7 @@ Measures are dynamic calculations that are computed on the fly, based on the con
   Average Sales = AVERAGE(Sales[Amount])
   ```
 > [!IMPORTANT]
-> - `Calculated columns` do increase your data model size because you are adding another physical column to your model. The alternative, or a better approach, is to use **Power BI measures**. You still write DAX formulas in your measures, but they don’t appear as another physical column and are calculated during run-time whenever they are referenced in your visual. <br/>
+> - `Calculated columns` do increase your data model size because you are adding another physical column to your model. The alternative, or a better approach, is to use **Power BI measures**. You still write DAX formulas in your measures, but they donâ€™t appear as another physical column and are calculated during run-time whenever they are referenced in your visual. <br/>
 > - `Measures` can be referenced from other measures, allowing for complex calculations and aggregations.
 
 | Calculated Columns | Measures |
@@ -332,8 +332,8 @@ Measures are dynamic calculations that are computed on the fly, based on the con
      Sales Percentage = DIVIDE([Total Sales], CALCULATE(SUM(Sales[Amount]), ALL(Sales)))
      ```
 
-  
-###  Data Modelling – Conditionals
+
+###  Data Modelling â€“ Conditionals
 
 > In Power BI, you can write logical functions using DAX (Data Analysis Expressions), such as **IF** and **SWITCH**. These functions allow you to create conditional logic in your data models, similar to how you would in Tableau.
 
@@ -356,12 +356,12 @@ IF(<logical_test>, <value_if_true>[, <value_if_false>])
 
 #### Nested IF Statements
 
-You can also nest multiple IF statements to handle more complex conditions. 
+You can also nest multiple IF statements to handle more complex conditions.
 
 > **Example:** Categorizing products into "Low", "Medium", and "High" price groups. This example first checks if the list price is less than 500. If true, it returns "Low". If false, it checks if the list price is less than 1500. If true, it returns "Medium". Otherwise, it returns "High".
 
   ```DAX
-  Price Group = IF('Product'[List Price] < 500, "Low", 
+  Price Group = IF('Product'[List Price] < 500, "Low",
                    IF('Product'[List Price] < 1500, "Medium", "High"))
   ```
 
@@ -398,7 +398,7 @@ SWITCH(<expression>, <value1>, <result1>, <value2>, <result2>, ..., <else>)
    ```DAX
    Custom Total = IF('Sales'[Region] = "North", SUM('Sales'[Amount]), 0)
    ```
-### Data Modelling – Star Schemas
+### Data Modelling â€“ Star Schemas
 
 Star Schemas are a way to organize your data, where there is one fact table that contains the transactional data, and smaller dimension tables that contain characteristics. The fact table and dimension tables are connected through one-to-many relationships via unique keys. This approach helps avoid data duplication by storing only the key in your fact table.
 
@@ -469,7 +469,7 @@ In Power BI, you would create relationships between the `Sales` fact table and e
   Sales by Segment = SUM(Sales[SalesAmount])
   ```
 
-## How to create visualizations 
+## How to create visualizations
 
 > `Think Dashboards`: In Power BI, you can create dashboards that combine multiple visuals on a single page. This allows you to tell a comprehensive data story by displaying related visuals together. For example, you can have a bar chart, line graph, and pie chart all on one page, and they can interact with each other. `When you select a data point in one visual, it can filter or highlight related data in the other visuals, providing a more dynamic and interactive experience.`
 
@@ -483,11 +483,11 @@ In Power BI, you would create relationships between the `Sales` fact table and e
 ### Recreate Simple Visuals
 When migrating from Tableau to Power BI, you can use Power BI's features to recreate your existing visuals. Power BI has similar functionalities to Tableau's `Show Me`, `Rows/Columns Shelf`, and `Marks Card`. You can drag and drop fields to create visuals, customize them with different chart types, and apply filters and formatting to match your original designs.
 
-| Functionality | Tableau | Power Bi | 
+| Functionality | Tableau | Power Bi |
 | --- | --- | --- |
 | - Show Me (Tableau) <br/> - Visualizations (PBi) | <img width="130" alt="image" src="https://github.com/user-attachments/assets/185e23c7-4a91-4726-a1c8-a3bfb1a7c0db" /> | <img width="160" alt="image" src="https://github.com/user-attachments/assets/4d70ec80-f006-49e1-a56e-abdd9e13d3d0"> |
 | Rows/Columns Shelf | <img width="330" alt="image" src="https://github.com/user-attachments/assets/9c47b71c-6ea8-48dd-9cfe-e286b43025ff" /> | <img width="410" alt="image" src="https://github.com/user-attachments/assets/f8e5243d-b043-49b0-88e9-1fcc304e229f" /> |
-| Marks Card |<img width="330" alt="image" src="https://github.com/user-attachments/assets/58302424-15e7-4269-a232-6aeeb8547515" /> | <img width="410" alt="image" src="https://github.com/user-attachments/assets/bf76de20-5308-4f2c-8dcd-e3b4fadb33f9" /> | 
+| Marks Card |<img width="330" alt="image" src="https://github.com/user-attachments/assets/58302424-15e7-4269-a232-6aeeb8547515" /> | <img width="410" alt="image" src="https://github.com/user-attachments/assets/bf76de20-5308-4f2c-8dcd-e3b4fadb33f9" /> |
 
 ### Explore Custom Visuals
 If Power BI's built-in visuals don't meet your needs, you can explore the extensive library of custom visuals available in the Power BI marketplace. These custom visuals are created by the community and third-party developers, offering a wide range of options to enhance your reports. You can find visuals for advanced charts, maps, and other specialized visualizations that might not be available out-of-the-box.
@@ -499,7 +499,7 @@ Power BI offers several unique tools that can enhance your visualizations. For e
 - **Tooltips:** Custom tooltips can be designed to show additional information when users hover over a data point. This can include charts, images, and text to provide more context without cluttering the main visual.
 Certainly! Here's the expanded table with more information:
 
-| Power BI Terminology | Slicer | ↓ (drill) | Tooltips | Insights | Q&A | Theme |
+| Power BI Terminology | Slicer | â†“ (drill) | Tooltips | Insights | Q&A | Theme |
 |---|---|---|---|---|---|---|
 | **Definition** | Add a filter on a visual or page that the report user can toggle. | Drill down into the hierarchy on a visual. | Adding in more fields as additional information on a visual when hovering. | Provides analysis of why the data is the way it is. | Use natural language to ask questions on your data. | Customize colors to use in your visuals. |
 | **Tableau equivalent** | Filter | + (drill) | Tooltips | Explain Data | Ask Data | Custom color palettes |
@@ -511,9 +511,9 @@ Certainly! Here's the expanded table with more information:
 
 Below you will see some examples, click [here to see more from Microsoft documentation](https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-conditional-table-formatting)
 
-| Color by rules for percentages | Add icons | 
+| Color by rules for percentages | Add icons |
 | --- | --- |
-| <img width="550" alt="image" src="https://github.com/user-attachments/assets/d44f70a4-dc16-48d1-ba96-264ecb7694d0" /> | <img width="550" alt="image" src="https://github.com/user-attachments/assets/c4395520-5e63-409d-adc7-ff71acf48f18" /> | 
+| <img width="550" alt="image" src="https://github.com/user-attachments/assets/d44f70a4-dc16-48d1-ba96-264ecb7694d0" /> | <img width="550" alt="image" src="https://github.com/user-attachments/assets/c4395520-5e63-409d-adc7-ff71acf48f18" /> |
 
 ### Visualization Terminology
 
@@ -526,9 +526,9 @@ Below you will see some examples, click [here to see more from Microsoft documen
 | **Customization** | Can be customized with themes, backgrounds, and layouts | Can be customized with different chart types, colors, and labels | Can include custom visuals, calculated fields, and measures | Can be customized with tiles, widgets, and live data feeds |
 | `Tableau equivalent` | Sheet | Visualization | Tableau Workbook/Dashboard | No Tableau equivalent |
 
-### Parameters 
+### Parameters
 
-> `Parameters` in Power BI are versatile tools that allow you to add interactivity and flexibility to your reports. They can be used to create dynamic filters, control visual elements, and enable users to interact with the data in meaningful ways. Here’s a more detailed look at how you can use parameters in Power BI:
+> `Parameters` in Power BI are versatile tools that allow you to add interactivity and flexibility to your reports. They can be used to create dynamic filters, control visual elements, and enable users to interact with the data in meaningful ways. Hereâ€™s a more detailed look at how you can use parameters in Power BI:
 
 #### Types of Parameters
 
@@ -547,7 +547,7 @@ Below you will see some examples, click [here to see more from Microsoft documen
    - Define the fields you want to include in the parameter.
    - Users can then switch between these fields in the report, providing a dynamic way to explore different dimensions of the data.
 
-#### Using Parameters in Calculations: 
+#### Using Parameters in Calculations:
 
 In Power BI, parameters can be referenced in DAX (Data Analysis Expressions) calculations to create dynamic measures and calculated columns. For example, you can create a measure that adjusts based on the value of a numeric parameter. For example, this measure will dynamically update based on the value selected in the discount parameter, allowing users to see the impact of different discount rates on sales.
 
@@ -557,15 +557,15 @@ SalesAfterDiscount = SUM(Sales[SalesAmount]) - (SUM(Sales[SalesAmount]) * 'Disco
 
 > [!IMPORTANT]
 > - **Single Value Parameters**: Unlike Tableau, Power BI does not support single value parameters directly. However, you can achieve similar functionality using measures. For instance, you can create a measure that holds a single value and use it in your calculations. <br/>
-> - **Dynamic Filtering**: Parameters can be used to create dynamic filters that adjust the data displayed in visuals. This is particularly useful for creating interactive reports where users can explore different scenarios and what-if analyses. 
+> - **Dynamic Filtering**: Parameters can be used to create dynamic filters that adjust the data displayed in visuals. This is particularly useful for creating interactive reports where users can explore different scenarios and what-if analyses.
 
-#### Practical Applications: 
+#### Practical Applications:
 
 1. **Scenario Analysis**: Use parameters to create what-if scenarios, such as adjusting sales targets or budget allocations, and see how these changes impact your key metrics.
 2. **Dynamic Reporting**: Allow users to switch between different metrics or dimensions, providing a more flexible and interactive reporting experience.
 3. **Customizable Visuals**: Enable users to customize visuals by selecting different parameters, such as changing the time period, geographic region, or product category.
 
-### Bookmarks 
+### Bookmarks
 
 > `Bookmarks` in Power BI are powerful tools that allow you to capture and save the current state of a report page, including filters, slicers, sort order, and the visibility of visuals. This feature is similar to **Tableau** actions and the concept of parameterizing sheets, enabling users to switch between different views or states within a report.
 
@@ -601,14 +601,14 @@ SalesAfterDiscount = SUM(Sales[SalesAmount]) - (SUM(Sales[SalesAmount]) * 'Disco
 2. **Interactive Dashboards**: Enhance dashboards with interactive elements that allow users to switch views, apply filters, and navigate between pages seamlessly.
 3. **Scenario Analysis**: Create bookmarks for different scenarios or what-if analyses, enabling users to explore various outcomes and impacts.
 
-## Optimization 
+## Optimization
 
 > Click here to read more about [Power BI: Incremental Refresh](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/2_AzureAnalytics/0_Fabric/demos/11_PBi_IncreRefresh.md), or [Strategies to Prevent Capacity Spikes - Overview](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/blob/main/0_Azure/2_AzureAnalytics/0_Fabric/demos/21_FabricPreventCapacitySpikes.md)
 
 | **Optimization Area** | **Technique** | **Details** |
 |---|---|---|
-| **Optimization – Data Load** | - Utilize query folding<br/>- Use a star schema<br/>- Avoid row-by-row calculations<br/>- Avoid high cardinality columns<br/>- Optimize column data types<br/>- Create custom columns in Power Query | Power BI utilizes the column-based Vertipaq Engine to enhance the performance of data load and executing your DAX code. To optimize your data model for faster loading, consider the following:<br/>- Push queries to the source to reduce load on Power BI.<br/>- Organize data into fact and dimension tables to avoid redundancy.<br/>- Perform calculations on columns rather than rows.<br/>- Exclude unnecessary columns with high cardinality, such as UUID fields.<br/>- Use appropriate data types, like Date instead of DateTime when time is not needed.<br/>- Perform data transformations in Power Query rather than in the Power BI data tab. |
-| **Optimization – Performance Analyzer** | - Turn on Performance Analyzer<br/>- Analyze DAX query time<br/>- Analyze visual display time<br/>- Analyze other processing time | If your reports are running slow and you want to debug, you can turn on Performance Analyzer in Power BI Desktop. This tool helps you identify bottlenecks and optimize report elements by examining:<br/>- **DAX query**: Time taken for Analysis Services to return results for a DAX query.<br/>- **Visual display**: Time required for visuals to render on the screen, including retrieving web images or geocoding.<br/>- **Other**: Time spent on preparing queries, waiting for other visuals, or background processing. |
+| **Optimization â€“ Data Load** | - Utilize query folding<br/>- Use a star schema<br/>- Avoid row-by-row calculations<br/>- Avoid high cardinality columns<br/>- Optimize column data types<br/>- Create custom columns in Power Query | Power BI utilizes the column-based Vertipaq Engine to enhance the performance of data load and executing your DAX code. To optimize your data model for faster loading, consider the following:<br/>- Push queries to the source to reduce load on Power BI.<br/>- Organize data into fact and dimension tables to avoid redundancy.<br/>- Perform calculations on columns rather than rows.<br/>- Exclude unnecessary columns with high cardinality, such as UUID fields.<br/>- Use appropriate data types, like Date instead of DateTime when time is not needed.<br/>- Perform data transformations in Power Query rather than in the Power BI data tab. |
+| **Optimization â€“ Performance Analyzer** | - Turn on Performance Analyzer<br/>- Analyze DAX query time<br/>- Analyze visual display time<br/>- Analyze other processing time | If your reports are running slow and you want to debug, you can turn on Performance Analyzer in Power BI Desktop. This tool helps you identify bottlenecks and optimize report elements by examining:<br/>- **DAX query**: Time taken for Analysis Services to return results for a DAX query.<br/>- **Visual display**: Time required for visuals to render on the screen, including retrieving web images or geocoding.<br/>- **Other**: Time spent on preparing queries, waiting for other visuals, or background processing. |
 
 ## Power Bi Sharing Platform
 
@@ -627,7 +627,7 @@ SalesAfterDiscount = SUM(Sales[SalesAmount]) - (SUM(Sales[SalesAmount]) * 'Disco
 | **Definition** | In Power BI Service, all artifacts like reports, datasets, dashboards, and apps are organized into workspaces. Workspaces act as containers for these artifacts, allowing for better organization, collaboration, and management. | Power BI has four different levels of access you can grant a user when sharing a workspace with them. These roles determine what actions users can perform within the workspace: <br/>- **Admin**: Full control over the workspace, including managing access, publishing content, and modifying settings. <br/>- **Member**: Can create, edit, and delete content within the workspace but cannot manage access. <br/>- **Contributor**: Can create and edit content but cannot delete it or manage access. <br/>- **Viewer**: Can view and interact with content but cannot create, edit, or delete anything. |
 | **Tableau equivalent** | Projects: In Tableau, projects are used to organize workbooks, data sources, and other content. They serve a similar purpose to Power BI workspaces by providing a structured way to manage and share content. | Tableau has three main roles for user access: <br/>- **Explorer**: Can interact with and modify existing content but cannot publish new content. <br/>- **Creator**: Can create, publish, and modify content. <br/>- **Viewer**: Can only view and interact with published content. |
 
-## Admin 
+## Admin
 
 For more information, please refer to the general guidance provided below:
 
@@ -642,7 +642,7 @@ For more information, please refer to the general guidance provided below:
 
 > How to migrate:
 
-1. Identify your administrators: If you have a Microsoft 365 user administrator, they will automatically have Power BI admin access and can grant users the Power BI Admin role. This role allows them to manage various aspects of the Power BI environment, including user permissions, workspace settings, and data governance. If you don’t have a Microsoft 365, Dynamics 365, or Azure tenant, you will need to first create a Microsoft Entra tenant. This is essential for managing user identities and access within your organization.
+1. Identify your administrators: If you have a Microsoft 365 user administrator, they will automatically have Power BI admin access and can grant users the Power BI Admin role. This role allows them to manage various aspects of the Power BI environment, including user permissions, workspace settings, and data governance. If you donâ€™t have a Microsoft 365, Dynamics 365, or Azure tenant, you will need to first create a Microsoft Entra tenant. This is essential for managing user identities and access within your organization.
 2. Upskill your Power BI administrators: Ensure that your Power BI Admins are well-prepared and knowledgeable about using the Admin Portal to manage your Power BI environment. Consider enrolling them in training courses such as "Power BI: Administrator in a Day" or other relevant workshops. These courses cover essential topics like configuring access settings, monitoring platform usage, managing licenses, and using PowerShell cmdlets for automation. This training will help your admins effectively manage and optimize your Power BI deployment.
 3. Determine your org settings: Collaborate with your team to agree upon and configure organization-wide settings in Power BI. These settings include:
       - **Custom visuals**: Decide whether to allow the use of custom visuals created by third-party developers.
@@ -659,7 +659,7 @@ For more information, please refer to the general guidance provided below:
       - **Theme color**: Choose a theme color for the top navigation bar that complements your logo and corporate colors.
       - **Cover image**: Add a cover image to the Home page to create a welcoming and branded experience for users
 
-## Governance 
+## Governance
 
 > Below are some recommendations for implementing governance in Power BI:
 
@@ -684,7 +684,7 @@ For more information, please refer to the general guidance provided below:
 - **Standardized Master Data**: Use standardized master data and common data definitions to improve consistency across data assets. This promotes data integrity and facilitates better data analysis and reporting. For more details, refer to the [Power BI implementation planning: Content lifecycle management](https://learn.microsoft.com/en-us/power-bi/guidance/powerbi-implementation-planning-content-lifecycle-management-overview).
 - **External Tools**: Provide recommendations and requirements for the use of external tools by advanced content creators. This includes tools for data modeling, visualization, and analysis that complement Power BI's capabilities. For more information, see the [Power BI implementation planning: Content lifecycle management](https://learn.microsoft.com/en-us/power-bi/guidance/powerbi-implementation-planning-content-lifecycle-management-overview).
 
-## Migration Approach 
+## Migration Approach
 
 > [!IMPORTANT]
 > `No automated tool for migration`: There is `no` tool for migrating from **Tableau** to **Power BI**. The migration process requires manually rebuilding all data connections and reports from scratch (using your Tableau reports as a reference).
@@ -694,7 +694,7 @@ For more information, please refer to the general guidance provided below:
 - **Plan for your migration**: Multiple Tableau visuals can be grouped within a single report. Look through the visuals in each of your Tableau projects to see if it makes sense to group them in one Power BI report. Also, assess the priority of the reports to determine what should be migrated first. This planning phase helps in organizing the migration process and setting clear priorities.
 - **Conduct a Proof of Concept (PoC)**: Validate key concepts such as testing out gateway connections and validating unsure assumptions. This allows you to mitigate risks earlier on and pass on the learning to others. A PoC helps in identifying potential challenges and ensuring that the migration approach is feasible.
 - **Conduct phased migration**: It is not ideal to perform all migration at once and move your users to another BI platform all at the same time. Pick some projects to migrate first, gather the learnings from performing the migration, allow content creators and users to adapt, then proceed with the next one with your newfound expertise. This phased approach helps in managing the transition smoothly and minimizing disruptions.
-- **Migrate your key reports first**: Consider migrating your most visible and frequently used reports first. In this way, you’re likely to gain more early adopters and gain momentum as your users become familiar with the new BI platform. Early success with key reports can build confidence and support for the migration.
+- **Migrate your key reports first**: Consider migrating your most visible and frequently used reports first. In this way, youâ€™re likely to gain more early adopters and gain momentum as your users become familiar with the new BI platform. Early success with key reports can build confidence and support for the migration.
 - **Have a subject matter expert around for support**: After the key reports have been migrated, you can start asking content creators and authors to prepare for their formal migration. During this process, make sure you have a community where questions can be answered and hiccups can be addressed. Having experts available for support ensures a smoother transition and helps in resolving issues quickly.
 - **Focus on the big picture**: It is never possible to exactly replicate your original visuals. Instead of trying to create a replica, focus on the big picture and create something that is fit-for-purpose. It will be helpful to have subject matter experts around to help and consult during this process. Emphasize the overall goals and objectives of the reports rather than exact visual replication.
 - **Consider reusability of datasets**: After you migrate your key reports, consider making the data sources reusable for others using a dataflow. Dataflows allow you to create reusable data preparation logic that can be shared across multiple reports and datasets, promoting consistency and efficiency.
@@ -711,7 +711,7 @@ For more information, please refer to the general guidance provided below:
 - **Set up Row-Level Security (RLS)**: If needed, configure RLS in Power BI Desktop to control access to data based on user roles. This ensures that users only see the data they are authorized to view.
 - **Iterate for each solution**: Repeat the above steps for each Tableau report or dashboard being migrated to Power BI. This iterative process helps in systematically transitioning all your content to the new platform.
 
-### Migrate End Users 
+### Migrate End Users
 
 - **Conduct a Proof of Concept (PoC)**: Before fully migrating, conduct a PoC to validate key concepts such as data connectivity, performance, and user experience. This helps identify potential issues early and allows you to refine your migration approach.
 - **Phased Migration Approach**: Implement a phased migration approach where you migrate a few reports at a time. This allows users to adapt gradually and provides opportunities to gather feedback and make improvements.

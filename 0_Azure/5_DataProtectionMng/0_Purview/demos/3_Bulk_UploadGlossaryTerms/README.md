@@ -1,10 +1,10 @@
-# Purview: Bulk Upload of Glossary Terms into new Unified Catalog
+﻿# Purview: Bulk Upload of Glossary Terms into new Unified Catalog
 > **Data governance transition:** Microsoft is retiring Purview Unified Catalog and classic Purview data governance capabilities. New Purview data governance accounts can no longer be created; existing capabilities remain in maintenance mode through November 12, 2027. Microsoft is consolidating data governance in Fabric. Evaluate your requirements and [Microsoft's transition guidance](https://aka.ms/DG-Deprecation); do not assume feature-for-feature equivalence. This notice does **not** retire Microsoft Purview data security or compliance capabilities.
 
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -25,7 +25,7 @@ Last updated: 2026-01-29
 - If you're a `new Microsoft Purview customer`, [read about the new governance experience here](https://learn.microsoft.com/en-us/purview/purview-portal#new-experience-for-new-customers).
 - If you're an `existing Microsoft Purview customer`, [read about the new governance experience here](https://learn.microsoft.com/en-us/purview/purview-portal#new-experience-for-existing-data-governance-customers).
 - [Purview Roadmap](https://learn.microsoft.com/en-us/purview/whats-new)
-  
+
 </details>
 
 
@@ -56,7 +56,7 @@ New Purview data governance accounts can no longer be created.
 
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/cdbd1296-2ab4-4bac-a1f3-029b1080ac56" />
 
-3. Select `Import terms`, and upload your filled CSV file. 
+3. Select `Import terms`, and upload your filled CSV file.
 
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/df5dbe5b-b3f1-46e4-ac91-381fa39e242f" />
 
@@ -87,7 +87,7 @@ New Purview data governance accounts can no longer be created.
 
 3. **Export Terms**:
    - Once you've selected the terms, the `Export terms` button will be enabled.
-     
+
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/01757369-d79c-4a3d-954d-6eebc91f45b6" />
 
    - Click on it to download the terms in a CSV file.
@@ -114,7 +114,7 @@ New Purview data governance accounts can no longer be created.
 4. Search for `glossary`:
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/9f9fc5b2-13af-4531-a421-5f0ae5d16c1d" />
-      
+
 5. Inspect the terms and verify their definitions and metadata. Follow Microsoft's current governance transition guidance to assess the separate migration to Fabric.
 
       <img width="550" alt="image" src="https://github.com/user-attachments/assets/1a037ed1-e10a-4f78-97c4-0d55836f1b3e" />

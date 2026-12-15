@@ -1,4 +1,4 @@
-# Document Intelligences
+﻿# Document Intelligences
 
 Costa Rica
 
@@ -16,7 +16,7 @@ Key Features:
 
 <details>
 <summary><b>Table of Content</b> (Click to expand)</summary>
-  
+
 - [Document Classification - Document Intelligence:](#document-classification---document-intelligence)
 - [Information Extraction - Document Intelligence:](#information-extraction---document-intelligence)
 - [Content Search - Document Intelligence:](#content-search---document-intelligence)
@@ -34,26 +34,26 @@ Key Features:
 Azure Document Intelligence can be used to automatically classify documents into predefined categories. This can be particularly useful in industries like legal, finance, and healthcare where large volumes of documents need to be categorized.
 
 > [!IMPORTANT]
-> Here’s an example of an end-to-end solution using Azure resources and Azure Document Intelligence: Azure Document Intelligence can be used to automatically classify documents into predefined categories. This can be particularly useful in industries like legal, finance, and healthcare where large volumes of documents need to be categorized.
+> Hereâ€™s an example of an end-to-end solution using Azure resources and Azure Document Intelligence: Azure Document Intelligence can be used to automatically classify documents into predefined categories. This can be particularly useful in industries like legal, finance, and healthcare where large volumes of documents need to be categorized.
 
 > Prerequisites
 > - An Azure account with an active subscription.
 > - Azure Document Intelligence resource.
-> 
+>
 > Steps
-> 1. Create a new Azure Document Intelligence resource: 
+> 1. Create a new Azure Document Intelligence resource:
 > - Create a new resource in the Azure portal. You'll need to provide details such as your subscription, resource group, region, and the name of your resource.
-> 2. Upload your documents: 
+> 2. Upload your documents:
 > - Upload the documents you want to classify to an Azure Blob Storage container. Make sure the documents are in a format that Azure Document Intelligence can process (such as .pdf, .docx, .pptx, .xlsx, .jpg, .png, .tiff).
-> 3. Configure your classification model: 
+> 3. Configure your classification model:
 > - In the Azure portal, navigate to your Document Intelligence resource. Under "Model Management", create a new classification model. You'll need to specify the categories you want your documents to be classified into.
-> 4. Train your model: 
+> 4. Train your model:
 > - Once your model is configured, you can train it using your uploaded documents. The training process involves the model learning from your documents and their associated categories.
-> 5. Classify your documents: 
+> 5. Classify your documents:
 > - After your model is trained, you can use it to classify your documents. The classification process involves the model predicting the category of each document.
-> 6. Review your results: 
+> 6. Review your results:
 > - After your documents have been classified, you can review the results in the Azure portal. You'll be able to see the predicted category for each document, along with a confidence score.
-> 
+>
 
 ```mermaid
 graph TD
@@ -77,37 +77,37 @@ graph TD
 Azure Document Intelligence can extract key information from unstructured documents. This can automate data entry tasks and improve data accuracy.
 
 > [!IMPORTANT]
-> Here’s an example of an end-to-end solution using Azure resources and Azure Document Intelligence: Azure Document Intelligence can extract key information from unstructured documents. For example, it can pull out specific details like dates, names, and financial figures from contracts or invoices. This can automate data entry tasks and improve data accuracy.
+> Hereâ€™s an example of an end-to-end solution using Azure resources and Azure Document Intelligence: Azure Document Intelligence can extract key information from unstructured documents. For example, it can pull out specific details like dates, names, and financial figures from contracts or invoices. This can automate data entry tasks and improve data accuracy.
 
 > Prerequisites
 > - An Azure account
 > - Azure Document Intelligence resource
-> 
+>
 > Steps
 > 1. Create an Azure Document Intelligence resource: First, you need to create an Azure Document Intelligence resource in the Azure portal.
 > 2. Upload the documents: Upload the unstructured documents (like contracts or invoices) to a blob storage in Azure.
 > 3. Use Azure Document Intelligence to analyze the documents: Use the Azure Document Intelligence SDK to analyze the documents. You can specify what kind of information you want to extract (like dates, names, and financial figures).
-> 
+>
 > ```python
 > from azure.ai.formrecognizer import FormRecognizerClient
 > from azure.core.credentials import AzureKeyCredential
-> 
+>
 > endpoint = "<your-resource-endpoint>"
 > key = "<your-resource-key>"
-> 
+>
 > form_recognizer_client = FormRecognizerClient(endpoint, AzureKeyCredential(key))
-> 
+>
 > with open("<your-document-path>", "rb") as fd:
 >     form = fd.read()
-> 
+>
 > poller = form_recognizer_client.begin_recognize_content(form)
 > result = poller.result()
-> 
+>
 > for page in result:
 >     for line in page.lines:
 >         print(line.text)
 > ```
-> 
+>
 > 4. Process the results: The result will be a structured output of the information extracted from the documents. You can then use this data as needed, for example, to automate data entry tasks.
 
 ```mermaid
@@ -127,7 +127,7 @@ graph TD
 Azure Document Intelligence can enable full text search across millions of documents. This can help users find specific documents or information within documents quickly and accurately.
 
 > [!IMPORTANT]
-> Here’s an example of an end-to-end solution using Azure resources and Azure Document Intelligence:
+> Hereâ€™s an example of an end-to-end solution using Azure resources and Azure Document Intelligence:
 
 > Steps
 > 1. **Upload Documents to Azure Blob Storage**: First, you need to upload your documents to Azure Blob Storage. This can be done using the Azure portal, Azure Storage Explorer, or programmatically using Azure SDKs.
@@ -158,14 +158,14 @@ graph TD
 Azure Document Intelligence can help organizations maintain compliance and manage risk by identifying sensitive information in documents. It can detect and redact information like social security numbers, credit card numbers, and other personally identifiable information (PII).
 
 > [!IMPORTANT]
-> Here’s an example of an end-to-end solution using Azure resources and Azure Document Intelligence:
+> Hereâ€™s an example of an end-to-end solution using Azure resources and Azure Document Intelligence:
 
 > Architecture
 > 1. **Data Storage**: Store your documents in **Azure Blob Storage**. This provides a scalable and secure place for all your files.
 > 2. **Document Processing**: Use **Azure Document Intelligence** to process the documents stored in Blob Storage. This service can identify and redact sensitive information.
 > 3. **Data Cataloging**: Catalog processed data using **Azure Purview**. This allows you to keep track of what data you have and where it is.
 > 4. **Monitoring**: Monitor the health of your services and the processing of your data using **Azure Monitor** and **Log Analytics**.
-> 
+>
 > Implementation Steps
 > 1. **Set up Azure Blob Storage**: Create a new storage account in Azure and upload your documents.
 > 2. **Configure Azure Document Intelligence**: Set up a new Document Intelligence resource in Azure. Configure it to redact sensitive information from the documents in your Blob Storage.
@@ -190,7 +190,7 @@ graph TD
 Azure Document Intelligence can be used to improve customer service by providing quick and accurate responses to customer inquiries. By analyzing customer emails, chat transcripts, and other documents, it can provide relevant information to customer service representatives or even automate responses.
 
 > [!IMPORTANT]
-> Here’s an example of an end-to-end solution using Azure resources and Azure Document Intelligence: This solution aims to improve customer service by providing quick and accurate responses to customer inquiries. By analyzing customer emails, chat transcripts, and other documents, it can provide relevant information to customer service representatives or even automate responses.
+> Hereâ€™s an example of an end-to-end solution using Azure resources and Azure Document Intelligence: This solution aims to improve customer service by providing quick and accurate responses to customer inquiries. By analyzing customer emails, chat transcripts, and other documents, it can provide relevant information to customer service representatives or even automate responses.
 
 > Architecture: The following Azure services are used in this solution
 > 1. **Azure Document Intelligence**: To extract, identify, and understand data from customer emails, chat transcripts, and other documents.
@@ -198,7 +198,7 @@ Azure Document Intelligence can be used to improve customer service by providing
 > 3. **Azure Functions**: To run code snippets in response to triggers.
 > 4. **Azure Storage**: To store customer emails, chat transcripts, and other documents.
 > 5. **Azure Cognitive Services (Language Understanding)**: To understand customer inquiries and determine the best responses.
-> 
+>
 > Workflow
 > 1. Customer emails and chat transcripts are stored in Azure Storage.
 > 2. Azure Logic Apps triggers an Azure Function when a new document is added.

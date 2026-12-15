@@ -1,8 +1,8 @@
-# Fabric: Data Virtualization Capabilities
+﻿# Fabric: Data Virtualization Capabilities
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -32,7 +32,7 @@ Data Virtualization can be leveraged either through a dedicated tool or an integ
 - [Getting from Azure Data Factory to Data Factory in Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/data-factory/compare-fabric-data-factory-and-azure-data-factory)
 - [Data virtualization with Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/data-virtualization-overview?view=azuresql&tabs=managed-identity)
 - [Data virtualization now generally available in Azure SQL Managed Instance](https://techcommunity.microsoft.com/blog/azuresqlblog/data-virtualization-now-generally-available-in-azure-sql-managed-instance/3624292)
-- [Announcing Data virtualization with Azure SQL Managed Instance – preview](https://techcommunity.microsoft.com/blog/azuresqlblog/announcing-data-virtualization-with-azure-sql-managed-instance-%E2%80%93-preview/3250347)
+- [Announcing Data virtualization with Azure SQL Managed Instance â€“ preview](https://techcommunity.microsoft.com/blog/azuresqlblog/announcing-data-virtualization-with-azure-sql-managed-instance-%E2%80%93-preview/3250347)
 - [What are shortcuts?](https://learn.microsoft.com/en-us/fabric/onelake/onelake-shortcuts#what-are-shortcuts)
 - [Create an Azure Data Lake Storage Gen2 shortcut](https://learn.microsoft.com/en-us/fabric/onelake/create-adls-shortcut)
 - [Azure Data Lake Storage hierarchical namespace](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-namespace)
@@ -145,7 +145,7 @@ Data Virtualization can be leveraged either through a dedicated tool or an integ
 
 <img width="450" alt="image" src="https://github.com/user-attachments/assets/af5a4c16-170c-4670-a6ca-b34df9312b76" />
 
-## Demo 
+## Demo
 
 > This setup demo how to use Microsoft Fabric and its integrated services to provide a comprehensive data management and analytics solution, achieving data virtualization.
 
@@ -173,7 +173,7 @@ Data Virtualization can be leveraged either through a dedicated tool or an integ
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/ccc18717-98a8-41ff-b6f0-53b99ab3c2aa" />
 
    - Similarly, select `New Item` > `Lakehouse` to create a Lakehouse `-> both structured + unstructured`.
-  
+
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/5ab352bb-1f94-404a-880d-d2c8c2a9ef1d" />
 
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/5967d5cb-09e2-4190-bc66-e08354235279" />
@@ -184,7 +184,7 @@ Data Virtualization can be leveraged either through a dedicated tool or an integ
 
 ### Step 2: Ingest Data & Data Integration
 
-> Data ingestion (getting data into your system): <br/> 
+> Data ingestion (getting data into your system): <br/>
 > - Uploading CSV files to Azure Data Lake Storage (ADLS). <br/>
 > - Using Azure Data Factory to copy data from on-premises databases to a cloud data warehouse. <br/>
 > - Streaming data from IoT devices into a data lake. <br/>
@@ -261,7 +261,7 @@ graph LR
 
 1. **Create a Data Pipeline in Azure Data Factory**:
    - Please create a subfolder in the lakehouse to store the information extracted from the ADLS:
-   
+
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/df62af48-c3a4-4398-86b4-4d56d2f13c0b" />
 
    - Navigate to **Data Factory** in your Microsoft Fabric workspace.
@@ -276,7 +276,7 @@ graph LR
 
      | Source | Destination |
      | --- | --- |
-     | <img width="750" alt="image" src="https://github.com/user-attachments/assets/8b5c66e0-5e51-4927-ae7d-40374be9855a" /> | <img width="750" alt="image" src="https://github.com/user-attachments/assets/9f52c7c9-6c77-474b-9422-b7309f4d96a4" /> | 
+     | <img width="750" alt="image" src="https://github.com/user-attachments/assets/8b5c66e0-5e51-4927-ae7d-40374be9855a" /> | <img width="750" alt="image" src="https://github.com/user-attachments/assets/9f52c7c9-6c77-474b-9422-b7309f4d96a4" /> |
 
    - Remember to `Save`, and `Validate, Run`:
 
@@ -295,14 +295,14 @@ graph LR
    <img width="550" alt="image" src="https://github.com/user-attachments/assets/6271e569-ed04-4c67-a332-d2d7ad614fe4">
 
     > At this point, you will find the following objects in your workspace:
-    
+
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/c213242b-2cda-4ecc-92dd-1b3acdf153ea" />
 
 2. **Create Interactive Reports with Power BI**:
    - To create interactive dashboards and reports for data visualization, connect Power BI to your semantic model. Click on `...` on your semantic model.
 
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/fdc1de90-1d9a-4021-9c47-1eacae2fe2a0" />
-   
+
    - We can leverage `Copilot` capabilities to automatically generate a report based on our semantic model and further edit it.
 
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/df36962c-b8c2-40e3-b549-74cb067624ec" />

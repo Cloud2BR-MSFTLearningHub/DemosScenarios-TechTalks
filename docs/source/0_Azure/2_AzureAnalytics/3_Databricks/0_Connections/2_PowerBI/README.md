@@ -1,4 +1,4 @@
-# Connecting to Azure Power BI
+﻿# Connecting to Azure Power BI
 
 Costa Rica
 
@@ -54,7 +54,7 @@ graph TD
     - **Build Visualizations**:
        - Use the imported data to create interactive reports and dashboards in Power BI.
        - You can use various visualization tools to analyze and present your data.
-    
+
     - **Publish to Power BI Service**:
        - Once your report is ready, you can publish it to the Power BI Service.
        - This allows you to share your reports and dashboards with others in your organization.

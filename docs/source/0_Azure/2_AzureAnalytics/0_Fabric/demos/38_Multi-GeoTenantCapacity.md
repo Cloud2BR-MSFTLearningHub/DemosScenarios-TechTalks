@@ -1,8 +1,8 @@
-# Multi-Geo support for Fabric - Overview
+﻿# Multi-Geo support for Fabric - Overview
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -13,7 +13,7 @@ Last updated: 2026-01-29
 
 <details>
 <summary><b>List of References </b> (Click to expand)</summary>
-  
+
 - [How to request a tenant remap to another region](https://learn.microsoft.com/en-us/power-bi/support/service-admin-region-move#can-i-migrate-or-merge-my-power-bi-tenant-into-a-different-tenant-for-example-because-of-a-company-merger)
 - [Overview of managed private endpoints for Fabric](https://learn.microsoft.com/en-us/fabric/security/security-managed-private-endpoints-overview)
 - [Managed private endpoints](https://learn.microsoft.com/en-us/fabric/security/security-managed-private-endpoints-overview#limitations-and-considerations) - limitations and considerations
@@ -38,7 +38,7 @@ Last updated: 2026-01-29
 https://github.com/user-attachments/assets/16fd8e90-22cc-48d3-8dce-e79e4ee9789b
 
 > [!NOTE]
-> When you deploy a workspace in a region different from your tenant’s home region, the `workspace’s data resides` in the region of the `capacity`. But, some `metadata and control-plane operations still interact with the tenant’s home region`. This setup supports data residency compliance while maintaining centralized governance. `Egress charges between regions like West US and West US 2 are minimal, especially since they are part of the same Azure geography (United States).`
+> When you deploy a workspace in a region different from your tenantâ€™s home region, the `workspaceâ€™s data resides` in the region of the `capacity`. But, some `metadata and control-plane operations still interact with the tenantâ€™s home region`. This setup supports data residency compliance while maintaining centralized governance. `Egress charges between regions like West US and West US 2 are minimal, especially since they are part of the same Azure geography (United States).`
 
 ## Fabric Object Residency
 
@@ -61,7 +61,7 @@ https://github.com/user-attachments/assets/16fd8e90-22cc-48d3-8dce-e79e4ee9789b
 
 > **Private Endpoints** are configured at the **capacity level**. They provide a secure, private IP-based connection to Fabric services, ensuring that traffic between your network and Fabric remains isolated from the public internet. Each private endpoint is tied to a specific Fabric capacity and is region-specific.
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > The private endpoint is bound to the **region where the capacity is provisioned**. All data and traffic routed through the endpoint remain within that region, supporting strict data residency and compliance requirements.
 
 <details>
@@ -89,15 +89,15 @@ https://github.com/user-attachments/assets/16fd8e90-22cc-48d3-8dce-e79e4ee9789b
 
 ### Private Link (PL)
 
-> **Private Link** is a **tenant-wide setting** that enforces secure, private access to Microsoft Fabric services across all capacities and regions. Once enabled, it ensures that all traffic to Fabric endpoints is routed through Azure’s private backbone network, bypassing the public internet.
+> **Private Link** is a **tenant-wide setting** that enforces secure, private access to Microsoft Fabric services across all capacities and regions. Once enabled, it ensures that all traffic to Fabric endpoints is routed through Azureâ€™s private backbone network, bypassing the public internet.
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > Private Link applies **globally across the tenant**. It does not move or store data but governs how services are accessed, enforcing private connectivity across all regions and capacities.
 
 <details>
 <summary><b>Use Cases</b> (Click to expand)</summary>
 
-- **Enforcing a zero-trust network model across the organization**: Private Link ensures that all access to Microsoft Fabric services is routed through Azure’s private backbone, eliminating exposure to the public internet. This aligns with zero-trust principles by minimizing the attack surface and enforcing strict access boundaries.
+- **Enforcing a zero-trust network model across the organization**: Private Link ensures that all access to Microsoft Fabric services is routed through Azureâ€™s private backbone, eliminating exposure to the public internet. This aligns with zero-trust principles by minimizing the attack surface and enforcing strict access boundaries.
 - **Blocking public internet access to Fabric services for all users and workloads**: Once Private Link is enabled at the tenant level, it overrides public endpoint access across all capacities and workspaces. This is ideal for organizations that require strict network isolation for compliance or security reasons.
 - **Simplifying compliance audits by demonstrating that all traffic is private and encrypted**: With Private Link, organizations can show auditors that all data-in-transit is routed through private, encrypted channels. This supports compliance with standards like ISO 27001, SOC 2, and industry-specific regulations.
 - **Centralized network governance**: Because Private Link is tenant-wide, it allows IT and security teams to enforce consistent network access policies across all regions and business units, reducing the risk of misconfiguration or policy drift.
@@ -121,26 +121,26 @@ https://github.com/user-attachments/assets/16fd8e90-22cc-48d3-8dce-e79e4ee9789b
 
 > **Managed Private Endpoints** are configured at the **workspace level**. They allow Fabric workspaces to securely connect to **external Azure resources** (e.g., Azure SQL, Azure Data Lake Storage) over a private network. These endpoints are created and managed within Fabric and are **not visible in the Azure portal**.
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > The region of a managed private endpoint is determined by the **region of the capacity** backing the workspace. This ensures that **data access remains within the same regional boundary**, which is essential for maintaining compliance and minimizing latency.
 
 <details>
 <summary><b>Use Cases</b> (Click to expand)</summary>
 
-- Securely ingesting data from external sources into Fabric without exposing endpoints to the public internet.  
-- Enabling fine-grained, workspace-specific access to Azure services.  
-- Supporting hybrid data integration scenarios where Fabric connects to existing Azure-based data estates.  
+- Securely ingesting data from external sources into Fabric without exposing endpoints to the public internet.
+- Enabling fine-grained, workspace-specific access to Azure services.
+- Supporting hybrid data integration scenarios where Fabric connects to existing Azure-based data estates.
 
 </details>
 
 <details>
 <summary><b>Limitations</b> (Click to expand)</summary>
 
-- **Region-locked**: Managed private endpoints are tied to the region of the workspace’s capacity. If you need to move the workspace to another region, you must **recreate the workspace and reconfigure all endpoints**.  
-- **No workspace migration**: Fabric does not support native workspace migration across regions. Customers must use deployment pipelines, backups, or manual recreation.  
-- **Manual approval required**: The owner of the target Azure resource must manually approve the connection request, which can delay setup.  
-- **Limited visibility and tooling**: Managed private endpoints are not exposed in Azure Resource Manager or the Azure portal, making them harder to monitor and audit.  
-- **Service compatibility**: Only certain Azure services are supported as targets for managed private endpoints. Unsupported services require alternative integration methods.  
+- **Region-locked**: Managed private endpoints are tied to the region of the workspaceâ€™s capacity. If you need to move the workspace to another region, you must **recreate the workspace and reconfigure all endpoints**.
+- **No workspace migration**: Fabric does not support native workspace migration across regions. Customers must use deployment pipelines, backups, or manual recreation.
+- **Manual approval required**: The owner of the target Azure resource must manually approve the connection request, which can delay setup.
+- **Limited visibility and tooling**: Managed private endpoints are not exposed in Azure Resource Manager or the Azure portal, making them harder to monitor and audit.
+- **Service compatibility**: Only certain Azure services are supported as targets for managed private endpoints. Unsupported services require alternative integration methods.
 
 </details>
 

@@ -1,8 +1,8 @@
-# SQL Management Tools - Overview 
+﻿# SQL Management Tools - Overview
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -29,7 +29,7 @@ Last updated: 2026-01-29
 
 > [!NOTE]
 > Make sure you have configured the network access, adding your IP as part of the whitelist.
-     
+
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/68429f6f-9793-4f2d-9e7f-8c5db6f0621d">
 
 ## On-Premises Tools
@@ -42,10 +42,10 @@ Last updated: 2026-01-29
    - Go to the [SQL Server Management Studio download page](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms).
    - Click on the download link and run the installer.
    - Follow the installation prompts to complete the setup.
-  
+
    <img width="700" height="370" alt="image" src="https://github.com/user-attachments/assets/c5908fc0-30d7-4146-ae20-ab62d8694d1f">
-  
-2. **Connect to a Server:**   
+
+2. **Connect to a Server:**
    - Open SSMS and click on`Connect` in the Object Explorer.
    - Enter your server name and authentication details.
 
@@ -112,7 +112,7 @@ Last updated: 2026-01-29
 2. **Connect to a Database:**
    - Open Azure Data Studio and click on `New Connection.`
    - Enter your database connection details.
-  
+
       <img width="700" height="370" alt="image" src="https://github.com/user-attachments/assets/f8bc7b1e-890c-44b0-a7ee-197dc390130b">
 
 3. **Use the Editor:**
@@ -130,7 +130,7 @@ Last updated: 2026-01-29
 2. **Create a SQL Managed Instance:**
    - Go to the Azure portal and navigate to `SQL Managed Instances.`
    - Click on `Create` and follow the prompts to set up your instance.
-     
+
       <img width="550"  alt="image" src="https://github.com/user-attachments/assets/c7e60ee0-b0e4-4f23-9aa7-c10349071474">
 
 3. **Connect and Manage:**

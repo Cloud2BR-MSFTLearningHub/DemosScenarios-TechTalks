@@ -1,4 +1,4 @@
-# Azure Databases Overview 
+﻿# Azure Databases Overview
 
 Costa Rica
 
@@ -25,7 +25,7 @@ Last updated: 2026-01-29
 | Tools and technologies   | RDBMS, OLAP, CRM, OLTP                           | NoSQL DBMS, Data mining, Data visualization tools |
 | Specialists to handle    | Business analysts, Software engineers, Marketing Analysts     | AI architects, Data scientists, Analysts with deep expertise  |
 
-## Products 
+## Products
 
 ```mermaid
 graph LR
@@ -36,16 +36,16 @@ graph LR
     A --> B
     A --> C
     A --> D
-    B -->|Azure SQL <br>Database Hyperscale​| 1
+    B -->|Azure SQL <br>Database Hyperscaleâ€‹| 1
     B -->|Azure SQL Database| 2
     B -->|Azure SQL MI| 3
     B -->|SQL Server <br>on Azure VM| 4
     C -->|Azure Cosmos DB <br>for NoSQL| 5
-    C -->|Azure MI <br>for Apache Cassandra​| 6
+    C -->|Azure MI <br>for Apache Cassandraâ€‹| 6
     C -->|vCore-based Azure <br>Cosmos DB for MongoDB| 7
     C -->|MongoDB <br>Atlas on Azure| 8
     D -->|Azure Database <br>for PostgreSQL| 9
-    D -->|Azure Database <br>for MySQL​| 10
+    D -->|Azure Database <br>for MySQLâ€‹| 10
     D -->|Oracle <br>Database  in Azure| 11
     D -->|Azure Cache <br>for Redis| 12
 ```

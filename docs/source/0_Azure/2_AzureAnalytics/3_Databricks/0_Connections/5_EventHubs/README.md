@@ -1,4 +1,4 @@
-# Connecting to Azure Event Hubs
+﻿# Connecting to Azure Event Hubs
 
 Costa Rica
 
@@ -85,7 +85,7 @@ graph TD
       processedDF = df.withColumn("processed_message", upper(col("message")))
       ```
 
-6. Write Data to a Sink: 
+6. Write Data to a Sink:
    **Write to Storage**: Write the processed data to a storage location, such as Azure Data Lake Storage or a database.
 
       ```python

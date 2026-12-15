@@ -1,4 +1,4 @@
-# Embedding Power BI Reports
+﻿# Embedding Power BI Reports
 
 Costa Rica
 
@@ -10,7 +10,7 @@ Last updated: 2026-01-29
 
 > To allow users of a system to access Power BI reports without needing individual Power BI licenses, you can use **Power BI Embedded** or **Power BI Premium**. Find below a guide of the requirements, licensing options, and steps to achieve this integration.
 
-## Wiki 
+## Wiki
 
 - [Power BI Embedded Documentation](https://docs.microsoft.com/en-us/power-bi/developer/embedded/embedding)
 - [Power BI Premium Documentation](https://docs.microsoft.com/en-us/power-bi/admin/service-premium-what-is)
@@ -39,7 +39,7 @@ Last updated: 2026-01-29
 - **No Individual Licenses Needed**: With Power BI Embedded or Premium, users accessing the reports through application do not need individual Power BI licenses.
 - **Secure Access**: Ensure that your application system handles authentication securely to prevent unauthorized access.
 
-## Recommended Trainings 
+## Recommended Trainings
 
 - [Embed Power BI Analytics](https://learn.microsoft.com/en-us/training/paths/power-bi-embedded/): This learning path teaches you how to embed Power BI content in apps, develop programmatic solutions using the Power BI REST API and the Power BI Client APIs, enforce row-level security (RLS) for embedded content, automate common Power BI setup tasks, configure a development environment, and determine appropriate licensing.
 - [Introduction to Power BI Embedded Analytics](https://learn.microsoft.com/en-us/training/modules/power-bi-embedded-intro/): This module covers planning for Power BI embedded analytics, determining the Power BI content types that you can embed, adopting a development methodology to embed Power BI content, preparing Power BI content for embedding, and using no-code embedding techniques.

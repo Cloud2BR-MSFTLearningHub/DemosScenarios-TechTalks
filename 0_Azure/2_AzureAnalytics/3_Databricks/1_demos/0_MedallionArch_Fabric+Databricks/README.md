@@ -1,4 +1,4 @@
-# Fabric + Databricks: Medallion Architecture 
+﻿# Fabric + Databricks: Medallion Architecture
 
 Costa Rica
 
@@ -20,7 +20,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview 
+## Overview
 
 | Resource   | Key Components           | Details                                                                 |
 |------------|--------------------------|-------------------------------------------------------------------------|

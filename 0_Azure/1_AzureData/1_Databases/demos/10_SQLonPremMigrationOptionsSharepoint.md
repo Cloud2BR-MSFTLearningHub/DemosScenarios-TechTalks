@@ -1,4 +1,4 @@
-# Migrating On-Premises SQL Server to Azure - Overview 
+﻿# Migrating On-Premises SQL Server to Azure - Overview
 
 Costa Rica
 
@@ -38,7 +38,7 @@ Last updated: 2026-01-29
 > 1. **Determine the version of the on-premises SQL Server**: This will guide the migration path. For example, SQL Server 2016 or newer has more migration options compared to older versions. <br/>
 > 2. **Linked Servers**: Check if there are any linked servers <br/>
 >     - **Azure SQL Database** does not support linked servers. <br/>
->     - **Azure SQL Managed Instance** supports linked servers. <br/> 
+>     - **Azure SQL Managed Instance** supports linked servers. <br/>
 >     - **SQL Server on Azure Virtual Machines (IaaS)** supports linked servers.
 > 3. **Plan Integration**: Use Azure Logic Apps, Power Automate, or custom APIs for integration with SharePoint Online.
 
@@ -195,8 +195,8 @@ Last updated: 2026-01-29
 
 ## Integration with SharePoint Online
 
-> - Azure Logic Apps: Automate workflows to facilitate data exchange between Azure SQL Database and SharePoint Online using built-in connectors and triggers. <br/> 
-> - Power Automate: Create flows to connect Azure SQL Database with SharePoint Online using pre-built templates and connectors. <br/> 
+> - Azure Logic Apps: Automate workflows to facilitate data exchange between Azure SQL Database and SharePoint Online using built-in connectors and triggers. <br/>
+> - Power Automate: Create flows to connect Azure SQL Database with SharePoint Online using pre-built templates and connectors. <br/>
 > - Custom APIs: Develop custom APIs for tailored data exchange solutions, providing flexibility and control over the integration process.
 
 <details>
@@ -245,7 +245,7 @@ Last updated: 2026-01-29
 </details>
 
 > [!TIP]
-> Summary of Options: 
+> Summary of Options:
 
 | Option | Description | Key Features | Integration with SharePoint Online |
 | --- | --- | --- | --- |

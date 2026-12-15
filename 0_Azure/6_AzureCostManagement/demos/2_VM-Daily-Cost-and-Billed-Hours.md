@@ -1,4 +1,4 @@
-# Azure Virtual Machines: Daily Cost and Billed Usage
+﻿# Azure Virtual Machines: Daily Cost and Billed Usage
 
 Atlanta, USA
 
@@ -319,7 +319,7 @@ See Microsoft's [customize Cost Analysis views](https://learn.microsoft.com/en-u
 
 ![Microsoft Learn example of export run history with Run now, Export selected dates, and succeeded runs](./media/learn-export-run-history.png)
 
->  Inspect **Run history** and the execution status; use **Run now** or **Export selected dates** only when needed. Public Microsoft Learn example from [Manage exports](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-improved-exports#manage-exports). 
+>  Inspect **Run history** and the execution status; use **Run now** or **Export selected dates** only when needed. Public Microsoft Learn example from [Manage exports](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-improved-exports#manage-exports).
 
 ![Microsoft Learn example of the storage account page with Open in Explorer](./media/learn-export-storage-explorer.png)
 
@@ -329,7 +329,7 @@ See Microsoft's [customize Cost Analysis views](https://learn.microsoft.com/en-u
 
 1. Obtain the actual cost and usage file using one of the options above. For an export, use all partitions from one completed run, not overlapping snapshots.
 2. In Excel, choose **Data > From Text/CSV**, select the file, and use **Transform Data** to inspect and filter it in Power Query. For multiple partitions, combine the files from the same run. Confirm the date range and headers; column names vary with agreement and file version.
-3. Filter **ResourceId** (or **InstanceId** in some older files) to the exact VM, **Date** to the days of interest, and **ChargeType** to usage where available. Inspect **MeterCategory**, **MeterSubCategory**, **MeterName**, **MeterId**, and **AdditionalInfo** to identify the underlying VM compute meter. `ComputeHR` identifies underlying compute in Microsoft’s VM usage examples; `ComputeHR_SW` is a separate premium-software meter.
+3. Filter **ResourceId** (or **InstanceId** in some older files) to the exact VM, **Date** to the days of interest, and **ChargeType** to usage where available. Inspect **MeterCategory**, **MeterSubCategory**, **MeterName**, **MeterId**, and **AdditionalInfo** to identify the underlying VM compute meter. `ComputeHR` identifies underlying compute in Microsoftâ€™s VM usage examples; `ComputeHR_SW` is a separate premium-software meter.
 4. Verify **UnitOfMeasure** is an hour unit for the selected compute meter, and use **Quantity** (or **UsageQuantity** in some files). Do not combine quantities from disks, software, non-hour units, purchases, refunds, different VMs, or unrelated meters. Distinguish pricing models and investigate allocation or adjustment rows before summing.
 5. Load the filtered data into an Excel table and choose **Insert > PivotTable**. Put **Date** (or **UsageDateTime**), **ResourceId** (or **InstanceId**), **MeterId**, **UnitOfMeasure**, and, when present, **PricingModel** and **BillingCurrency** (or **Currency**) in **Rows**. Put **Quantity** (or **UsageQuantity**) and one available pre-credit, pre-tax cost field such as **CostInBillingCurrency**, **Cost**, or **PreTaxCost** in **Values**. In **Value Field Settings**, select **Sum** for both numeric fields. Do not mix currencies, meters, or pricing models.
 6. To display the resulting decimal hours as hours and minutes, if a PivotTable quantity is in cell `B2`, enter `=ROUND(B2*60,0)/1440` outside the PivotTable and format it using **Format Cells > Custom > [h]:mm**. For example, `1.5` billed hours displays as `1:30`. Rounding here is for presentation; keep the original decimal quantity for reconciliation.

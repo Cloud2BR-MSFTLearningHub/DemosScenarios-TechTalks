@@ -1,4 +1,4 @@
-# Custom Vision
+﻿# Custom Vision
 
 > **Upcoming retirement:** Microsoft states that Custom Vision retires on September 25, 2028. Existing customers should plan their transition using Microsoft's [migration guidance](https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/migration-options); alternatives depend on the scenario.
 
@@ -14,7 +14,7 @@ Last updated: 2026-01-29
 > 1. **Customization to your scenario**: Users could set their model to perceive a particular object for their use case.
 > 2. **Intuitive model creation**: Users could easily build their image identifier model using the simple interface.
 > 3. **Flexible deployment**: Users could run AI Custom Vision in the cloud or on the edge in containers.
-> 4. **Built-in security**: Users could rely on enterprise-grade security and privacy for their data and any trained models. 
+> 4. **Built-in security**: Users could rely on enterprise-grade security and privacy for their data and any trained models.
 
 <details>
 <summary><b>Table of Contents</b> (Click to expand)</summary>

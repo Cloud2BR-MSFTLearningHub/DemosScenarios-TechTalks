@@ -1,4 +1,4 @@
-# Microsoft Ignite 2024: Overview of AI Innovations
+﻿# Microsoft Ignite 2024: Overview of AI Innovations
 
 Costa Rica
 
@@ -89,29 +89,29 @@ graph TD
 
 ```mermaid
 graph TD
-    subgraph Fine_Tuning_in_Azure_OpenAI_Service 
-       H1[Fine-Tuning in Azure OpenAI Service] 
-       H2[Model Customization] 
-       H3[Efficiency] 
-    
-       H1-->H2 
-       H1-->H3 
+    subgraph Fine_Tuning_in_Azure_OpenAI_Service
+       H1[Fine-Tuning in Azure OpenAI Service]
+       H2[Model Customization]
+       H3[Efficiency]
+
+       H1-->H2
+       H1-->H3
     end
-    
+
     subgraph Azure_AI_Content_Understanding
        G1[Azure AI Content Understanding]
        G2[Multimodal Data Ingestion]
        G3[Customizable Output]
-    
-       G1 --> G2 
-       G1 --> G3 
+
+       G1 --> G2
+       G1 --> G3
     end
 
     subgraph Azure_AI_Search
         F1[Azure AI Search]
         F2[Generative Query Engine]
         F3[GitHub Integration]
-    
+
         F1 --> F2
         F1 --> F3
     end
@@ -129,31 +129,31 @@ graph TD
 ```mermaid
 graph TD
 
-    subgraph Generative_AI_GenAI  
-        J[Generative AI]  
-        J2[Content Creation]  
-        J3[Enhanced Creativity]  
-        J4[Industry Applications]  
+    subgraph Generative_AI_GenAI
+        J[Generative AI]
+        J2[Content Creation]
+        J3[Enhanced Creativity]
+        J4[Industry Applications]
 
-        J --> J2  
-        J --> J3  
-        J --> J4  
+        J --> J2
+        J --> J3
+        J --> J4
     end
 
-    subgraph Copilot_Agents 
-        I1[Copilot Agents] 
-        I2[Task Automation] 
-        I3[Integration] 
-        I4[Customization] 
+    subgraph Copilot_Agents
+        I1[Copilot Agents]
+        I2[Task Automation]
+        I3[Integration]
+        I4[Customization]
 
-        I1 --> I2 
-        I1 --> I3 
-        I1 --> I4 
+        I1 --> I2
+        I1 --> I3
+        I1 --> I4
     end
 ```
 | Feature | Description | Key Features | Configuration Steps |
 |---------|--------------|--------------|---------------------|
-| **Copilot Agents** | Specialized AI assistants for Microsoft 365 Copilot | - `Task Automation`: Automate repetitive tasks and provide intelligent insights<br/>- `Integration`: Connect to data sources like SharePoint, Microsoft Dynamics 365, and other line-of-business systems<br/>- `Customization`: Create and manage agents using Copilot Studio, allowing for tailored solutions to specific business needs | 1. `Access Copilot Studio`: Sign in to the Microsoft 365 portal and navigate to Copilot Studio<br/>2. `Create an Agent`: Use the tools in Copilot Studio to design and customize your agent<br/>3. `Integrate Data Sources`: Connect the agent to your organization’s data sources<br/>4. `Deploy and Monitor`: Deploy the agent and use the monitoring tools to track its performance and make adjustments as needed |
+| **Copilot Agents** | Specialized AI assistants for Microsoft 365 Copilot | - `Task Automation`: Automate repetitive tasks and provide intelligent insights<br/>- `Integration`: Connect to data sources like SharePoint, Microsoft Dynamics 365, and other line-of-business systems<br/>- `Customization`: Create and manage agents using Copilot Studio, allowing for tailored solutions to specific business needs | 1. `Access Copilot Studio`: Sign in to the Microsoft 365 portal and navigate to Copilot Studio<br/>2. `Create an Agent`: Use the tools in Copilot Studio to design and customize your agent<br/>3. `Integrate Data Sources`: Connect the agent to your organizationâ€™s data sources<br/>4. `Deploy and Monitor`: Deploy the agent and use the monitoring tools to track its performance and make adjustments as needed |
 | **Generative AI (GenAI)** | Uses generative models to produce content | - `Content Creation`: Generate new content such as text, images, and videos<br/>- `Enhanced Creativity`: Boost creativity and innovation by automating content generation<br/>- `Industry Applications`: Used across various industries including software development, healthcare, finance, and entertainment | 1. `Select a GenAI Model`: Choose a generative AI model that fits your needs, such as those available in Azure OpenAI Service<br/>2. `Prepare Training Data`: Gather and prepare the data needed to train the model<br/>3. `Fine-Tune the Model`: Customize the model using your specific datasets to improve its performance for your use case<br/>4. `Deploy and Use`: Deploy the model and integrate it into your applications to start generating content |
 
 

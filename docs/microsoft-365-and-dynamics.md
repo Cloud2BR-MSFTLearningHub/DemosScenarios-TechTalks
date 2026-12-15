@@ -1,4 +1,4 @@
-# Microsoft 365 and Dynamics 365
+﻿# Microsoft 365 and Dynamics 365
 
 Microsoft 365 and Dynamics 365 scenarios connect productivity, collaboration, business processes, data, security, and automation. These landing pages point to the source material for Excel, Forms, Planner, SharePoint, and Dynamics 365 exploration.
 
@@ -19,11 +19,11 @@ flowchart TB
 
 ## Source guides
 
-- [Microsoft 365 overview](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_MS365)
-- [Excel](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_MS365/Excel)
-- [Microsoft Forms](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_MS365/Forms)
-- [Microsoft Planner](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_MS365/Planner)
-- [SharePoint](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_MS365/SharePoint)
+- [Microsoft 365 overview](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_M365)
+- [Excel](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_M365/Excel)
+- [Microsoft Forms](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_M365/Forms)
+- [Microsoft Planner](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_M365/Planner)
+- [SharePoint](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_M365/SharePoint)
 - [Dynamics 365](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/2_Dynamics365)
 
 !!! tip

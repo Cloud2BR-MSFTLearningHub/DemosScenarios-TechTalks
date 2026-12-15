@@ -1,4 +1,4 @@
-# AI Foundry: Develop generative AI apps - Overview 
+﻿# AI Foundry: Develop generative AI apps - Overview
 
 Costa Rica
 
@@ -9,7 +9,7 @@ Last updated: 2026-01-29
 ------------------------------------------
 
 > [!NOTE]
-> A landing zone is a general `cloud framework that sets up the core structure for all workloads`. Each use case (like an app, data pipeline, or API) then builds on top of this framework, using the `same environments (Dev → Test → UAT → Prod) and CI/CD pipelines to move code safely into production.` It’s general by design, but `applied per use case.`
+> A landing zone is a general `cloud framework that sets up the core structure for all workloads`. Each use case (like an app, data pipeline, or API) then builds on top of this framework, using the `same environments (Dev â†’ Test â†’ UAT â†’ Prod) and CI/CD pipelines to move code safely into production.` Itâ€™s general by design, but `applied per use case.`
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -35,7 +35,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview 
+## Overview
 
 <details>
 <summary><strong>Artificial Intelligence (AI)</strong></summary>
@@ -384,9 +384,9 @@ graph TB
     D --> I[Intermediate Data 3]
 ```
 
-These workflows typically consist of three main components: 
-- Inputs: These are the data elements that are fed into the flow. Inputs can be of various types, such as strings, integers, or boolean values. They represent the initial data required to start the flow. 
-- Nodes: These are the core components of the flow that perform data processing, task execution, or algorithmic operations. Nodes can represent different tools or functions that manipulate the input data to produce intermediate or final results. 
+These workflows typically consist of three main components:
+- Inputs: These are the data elements that are fed into the flow. Inputs can be of various types, such as strings, integers, or boolean values. They represent the initial data required to start the flow.
+- Nodes: These are the core components of the flow that perform data processing, task execution, or algorithmic operations. Nodes can represent different tools or functions that manipulate the input data to produce intermediate or final results.
 - Outputs: These are the results or data produced by the flow after processing the inputs through the nodes. Outputs represent the final outcome of the flow, which can be used for further analysis or actions.
 
 | **Flow Type**      | **Purpose**                                                                 | **Features**                                                                                       | **Use Cases**                                                                                     |

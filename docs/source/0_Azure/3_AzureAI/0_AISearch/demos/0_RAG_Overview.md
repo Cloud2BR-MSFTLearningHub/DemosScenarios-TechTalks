@@ -1,8 +1,8 @@
-#  RAG (Retrieval-Augmented Generation) pattern - Overview 
+﻿#  RAG (Retrieval-Augmented Generation) pattern - Overview
 
 Costa Rica
 
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com) 
+[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2026-01-29
@@ -11,7 +11,7 @@ Last updated: 2026-01-29
 
 <details>
 <summary><b> List of References </b> (Click to expand)</summary>
-   
+
 - [What's Azure AI Search?](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)
 - [Indexer overview - Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-indexer-overview)
 - [Field mappings and transformations using Azure AI Search indexers](https://learn.microsoft.com/en-us/azure/search/search-indexer-field-mappings)
@@ -33,13 +33,13 @@ Last updated: 2026-01-29
 - [Image Analysis cognitive skill - Azure AI Search](https://learn.microsoft.com/en-us/azure/search/cognitive-search-skill-image-analysis)
 - [Text split skill - Azure AI Search](https://learn.microsoft.com/en-us/azure/search/cognitive-search-skill-textsplit)
 - [AI Search by sku limits/quota](https://learn.microsoft.com/en-us/azure/search/search-limits-quotas-capacity)
-  
+
 </details>
 
 
 <details>
 <summary><b> Table of Content </b> (Click to expand)</summary>
-   
+
 - [Overview](#overview)
 - [Search Service](#search-service)
 - [Indexer](#indexer)
@@ -55,7 +55,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview 
+## Overview
 
 > RAG can improve grounding, but it does not guarantee current, correct, or authorized answers. Freshness depends on ingestion and source updates; evaluate retrieval, citations, security, and generated responses for your workload.
 
@@ -96,7 +96,7 @@ graph LR
 | **Cost Efficiency**       | Cost varies by model and workload. | Retrieval, indexing, storage, and model inference add costs; compare alternatives for the workload. |
 | **Applications**          | Suitable for basic search and static content generation.                                | Ideal for complex applications such as healthcare, customer support, and content creation, where up-to-date and contextually relevant information is crucial. |
 
-## Search Service 
+## Search Service
 
 > Azure AI Search (formerly known as Azure Cognitive Search) is a powerful, enterprise-ready search and retrieval system designed for high-performance applications. It integrates advanced search technologies to support both traditional and generative AI scenarios
 
@@ -118,10 +118,10 @@ graph LR
     - Resource Group: Use the same resource group as your Azure OpenAI resource.
     - Location: Use the same region for reduced latency.
     - Pricing Tier: Select a pricing tier based on your needs.
-      
+
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/9420a863-f22c-4236-9687-9e3799af15c8">
 
-## Indexer 
+## Indexer
 
 > Indexers in Azure AI Search are tools that automatically gather and organize data from various sources into a searchable index. <br/> Indexers can be scheduled to run at regular intervals or triggered on-demand, making them flexible for various data ingestion needs
 
@@ -149,7 +149,7 @@ graph LR
 > Steps:
 
 - Add `Overview`, click on `Import Data`:
-  
+
   <img width="1565" height="622" alt="image" src="https://github.com/user-attachments/assets/3d40a3b4-d8ff-4536-9051-9c619e8985cd" />
 
 - In this example, let's choose `Azure Blob Storage`, and fill the required information:
@@ -160,7 +160,7 @@ graph LR
 
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/f8cf2048-1a9f-4e89-940d-c4683061eab4">
 
-## Semantic Ranker 
+## Semantic Ranker
 
 > Semantic rankers in Azure AI Search are advanced features that improve search relevance by using Microsoft's language understanding models to re-rank search results based on their semantic meaning. `This technology is particularly useful for content-rich and descriptive data, such as knowledge bases and online documentation`.
 
@@ -191,8 +191,8 @@ In summary, Semantic rankers analyze the context and meaning of both the query a
 
    <img width="953" alt="image" src="https://github.com/user-attachments/assets/e87f7fbf-1282-4a31-b68b-937f9ae90e98">
 
-Normal Search: `historic hotel with good food`  <br/> 
-Search with Semantic Ranker: <br/> 
+Normal Search: `historic hotel with good food`  <br/>
+Search with Semantic Ranker: <br/>
 ```json
 {
   "search": "historic hotel with good food",
@@ -208,13 +208,13 @@ Search with Semantic Ranker: <br/>
 }
 ```
 
-| Normal Search | With Semantic Ranker | 
-| --- | --- | 
+| Normal Search | With Semantic Ranker |
+| --- | --- |
 | <img width="550" alt="image" src="https://github.com/user-attachments/assets/0e7ef3e5-ae9a-4891-a2e4-fa4c79127b82"> | <img width="700" alt="image" src="https://github.com/user-attachments/assets/bcf40166-01d9-493d-b109-e5c3bad4d639">|
 
 ## Scoring profiles (fine tune)
 
-> Scoring profiles in Azure AI Search are `configurations that determine how search results are ranked based on relevance`. They allow you to customize the ranking algorithm to better suit your specific search requirements. BM25, or `Best Matching 25`, is a `ranking function used by search engines to estimate the relevance of documents to a given search query`. It’s an evolution of the TF-IDF (Term Frequency-Inverse Document Frequency) model and is part of the family of probabilistic information retrieval models.
+> Scoring profiles in Azure AI Search are `configurations that determine how search results are ranked based on relevance`. They allow you to customize the ranking algorithm to better suit your specific search requirements. BM25, or `Best Matching 25`, is a `ranking function used by search engines to estimate the relevance of documents to a given search query`. Itâ€™s an evolution of the TF-IDF (Term Frequency-Inverse Document Frequency) model and is part of the family of probabilistic information retrieval models.
 
 > [!NOTE]
 > By using scoring profiles, you can fine-tune the search experience to ensure that the most relevant and useful results are presented to users.
@@ -226,7 +226,7 @@ Search with Semantic Ranker: <br/>
 | **Freshness Scoring**   | Prioritizes newer content by boosting documents based on date fields.           |
 | **Distance Scoring**    | Enhances results based on geographical proximity, useful for location-based searches. |
 
-> How Scoring Profiles Work: 
+> How Scoring Profiles Work:
 - **Field Weights**: Assign different weights to fields to influence the ranking of search results.
 - **Boost Functions**: Apply functions to boost scores based on field values, such as boosting newer documents or those with higher ratings.
 - **Custom Scoring**: Combine multiple scoring functions to create a tailored ranking strategy that meets your specific needs.
@@ -252,12 +252,12 @@ Search with Semantic Ranker: <br/>
 - Just make sure to add all the required information:
 
   <img width="550" alt="image" src="https://github.com/user-attachments/assets/53b3d20e-8bc9-4e19-9007-8b0f3743ae33">
-  
+
 - At the end you will have something like this:
 
    <img width="550" alt="image" src="https://github.com/user-attachments/assets/551970b5-95c1-4f45-84d3-e96d8fb8d198">
 
-## Skillsets 
+## Skillsets
 
 > Skillsets in Azure AI Search are collections of AI-powered skills that enhance and transform data during the indexing process. They are designed to enrich documents by extracting meaningful information, which can then be used to improve search relevance and user experience.
 
@@ -308,7 +308,7 @@ Search with Semantic Ranker: <br/>
 
 1. **Define Skillset**:
    - Create a skillset with the necessary skills, such as OCR and entity recognition. Under `Skillsets`, click on `+ Add skillset`:
-     
+
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/e64f6ee6-f342-4493-8fe9-03daabab2ce8">
 
    - Example JSON configuration:
@@ -368,7 +368,7 @@ Search with Semantic Ranker: <br/>
 
 ### OCR in Azure AI Search
 
-> `Optical Character Recognition (OCR)` is a skill in Azure AI Search that extracts text from images. 
+> `Optical Character Recognition (OCR)` is a skill in Azure AI Search that extracts text from images.
 
 Here's how it works:
 1. **Skill Parameters**:
@@ -382,7 +382,7 @@ Here's how it works:
    - The OCR skill recognizes printed and handwritten text in supported image formats. Microsoft is transitioning processing from Azure Vision to Document Intelligence; availability and billing depend on when the update reaches the service.
    - The extracted text is added to the enrichment tree and can be used for further processing or directly indexed.
 
-## Schedulers 
+## Schedulers
 
 > Used to automate the execution of indexers at specified intervals. This is particularly useful when your source data changes over time or when dealing with large datasets that need to be indexed regularly.
 
@@ -394,11 +394,11 @@ Here's how it works:
 | **Configuration**   | You can configure schedules through the Azure portal, REST APIs, or Azure SDKs. In the portal, you can set the schedule by navigating to the indexer's settings and choosing the desired interval and start time. |
 | **Behavior**        | If an indexer is still running at a scheduled start, that occurrence is normally skipped and the next run waits for a later scheduled occurrence. Runs may also be delayed or queued in exceptional conditions. See [scheduling behavior](https://learn.microsoft.com/en-us/azure/search/search-howto-schedule-indexers). |
 
-## Cost examples 
+## Cost examples
 
 > Pricing and limits vary by region, tier, service configuration, and feature. Use the current [Search pricing page](https://azure.microsoft.com/en-us/pricing/details/search/), [service limits](https://learn.microsoft.com/en-us/azure/search/search-limits-quotas-capacity), and [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/). Include search units, semantic ranker, enrichment, storage, networking, and model usage as applicable.
 
-## Zero Trust 
+## Zero Trust
 
 > Zero Trust AI architecture in Microsoft Azure is a `security framework designed to protect data, applications, and infrastructure by assuming that threats can come from both inside and outside the network`. This model operates on the principle of "never trust, always verify", meaning `every access request is thoroughly authenticated and authorized based on all available data points, regardless of its origin. The architecture integrates multiple layers of security, including strong identity verification, device compliance checks, and least privilege access, ensuring that only authorized users and devices can access sensitive resources`. By continuously monitoring and validating each request, Zero Trust AI architecture helps organizations minimize risks and enhance their overall security posture
 

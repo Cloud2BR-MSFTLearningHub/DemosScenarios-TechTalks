@@ -1,4 +1,4 @@
-#  Microsoft Fabric for Power BI and Azure Data Factory (ADF) with a focus on Snowflake integration 
+﻿#  Microsoft Fabric for Power BI and Azure Data Factory (ADF) with a focus on Snowflake integration
 
 Costa Rica
 
@@ -8,15 +8,15 @@ Last updated: 2026-01-29
 
 ------------------------------------------
 
-## Wiki 
+## Wiki
 
 - [Frequently asked questions for Mirroring Snowflake in Microsoft Fabric (Preview)](https://learn.microsoft.com/en-us/fabric/database/mirrored-database/snowflake-mirroring-faq#can-snowflake-mirroring-be-accessed-through-the-power-bi-gateway-or-behind-a-firewall--)
 
-## Content 
+## Content
 
 <details>
 <summary><b>Table of Content </b> (Click to expand)</summary>
-    
+
 - [Wiki](#wiki)
 - [Content](#content)
 - [Overview](#overview)
@@ -75,27 +75,27 @@ Here are some key points and new features you can highlight:
 
 ### Hands-On Activities
 
-#### **Data Integration Exercise**: 
+#### **Data Integration Exercise**:
 
 > Set up a data pipeline using Data Factory in Fabric to integrate data from multiple sources, including Snowflake
 
 1. **Access Data Factory within Fabric**:
     - Log in to the Microsoft Fabric portal.
     - Navigate to the Data Factory service within Fabric.
-      
+
     <img width="200" alt="image" src="https://github.com/user-attachments/assets/3b57f63c-bb09-4f11-9012-06f59dfa4893">
 
 2. **Create a New Data Pipeline**:
-    - Click on the “Create pipeline” button.
-    
+    - Click on the â€œCreate pipelineâ€ button.
+
     <img width="400" alt="image" src="https://github.com/user-attachments/assets/52cfe364-9022-47b0-a76d-33f78d85144e">
 
 3. **Add Data Sources**:
-    - Click on the “Activity” tab.
+    - Click on the â€œActivityâ€ tab.
     - Add a Copy Data activity to the pipeline.
     - Select the type of data source (e.g., Snowflake, Oracle, MySQL).
     - Configure the connection settings for each data source (e.g., server name, database name, credentials).
-    
+
     <img width="400" alt="image" src="https://github.com/user-attachments/assets/8032577f-b415-40a9-9610-9046dbae7870">
 
 4. **Configure Data Integration**:
@@ -106,15 +106,15 @@ Here are some key points and new features you can highlight:
     - Save and publish the pipeline.
     - Trigger the pipeline to run.
     - Monitor the pipeline execution for any errors or issues.
-    
 
-#### **Report Creation with Copilot**: 
+
+#### **Report Creation with Copilot**:
 
 > Use Copilot in Power BI to generate reports and visualizations based on specific business questions.
 
 1. **Access Power BI within Fabric:**
     - Open Power BI within the Microsoft Fabric portal.
-    
+
     <img width="200" alt="image" src="https://github.com/user-attachments/assets/6145fce7-7e4d-4ada-882f-5d842d617ca8">
 
 2. **Enable Copilot:**
@@ -123,30 +123,30 @@ Here are some key points and new features you can highlight:
       2. **Navigate to the Admin Portal**:
          - Select **Fabric settings** from the menu.
          - Choose **Admin portal**.
-      
+
       3. **Enable Copilot**:
          - In the Admin portal, select **Tenant settings**.
          - Use the search feature to locate the **Copilot and Azure OpenAI Service (preview)** settings.
          - Toggle the switch to **Enable Copilot in Fabric**.
          - Click **Apply** to save your changes.
-      
+
       4. **Verify Access**:
          - Ensure that your workspace is in either **Premium Power BI (P1 and above)** or **paid Fabric (F64 and above)** capacity.
 
 3. **Create a New Report:**
-    - Click on “Create” and select “Report”.
-    
+    - Click on â€œCreateâ€ and select â€œReportâ€.
+
     <img width="300" alt="image" src="https://github.com/user-attachments/assets/572bfb26-9154-4ae9-99f7-24221fb9559e">
 
-    - Choose the source 
-    
+    - Choose the source
+
     <img width="400" alt="image" src="https://github.com/user-attachments/assets/88fb050c-3919-4fb9-b27e-df590d546ab9">
 
 4. **Use Copilot for Insights:**
     - In the report canvas, click on the Copilot icon.
-    - Describe the insights or visualizations you need (e.g., “Show me sales trends over the last year”).
+    - Describe the insights or visualizations you need (e.g., â€œShow me sales trends over the last yearâ€).
     - Copilot will generate the appropriate visuals and insights based on your description.
-      
+
     <img width="600" alt="image" src="https://github.com/user-attachments/assets/809558d4-e78b-45c8-9c46-e658c77b1ce8">
 
 5. **Customize the Report:**
@@ -156,7 +156,7 @@ Here are some key points and new features you can highlight:
    - Save the report to your workspace.
    - Share the report with stakeholders or publish it to the Power BI Service.
 
-#### **Mirroring Setup**: 
+#### **Mirroring Setup**:
 
 > Demonstrate how to set up Mirroring for a Snowflake database and explore the replicated data in OneLake.
 
@@ -174,11 +174,11 @@ Here are some key points and new features you can highlight:
         4. Enable Mirroring: Toggle the **Mirroring (Preview)** switch to **On**.
         5. Optional: Specific Security Groups: If you want to enable Mirroring for specific users, use the **Specific Security Groups** option to select the users or groups.
         6. Save Settings: After enabling Mirroring, make sure to **Save** your settings.
-     
+
         <img width="600" alt="image" src="https://github.com/user-attachments/assets/e721b814-245b-4d07-9774-aec125e821dd">
 
         <img width="600" alt="image" src="https://github.com/user-attachments/assets/f8a71081-02c0-48aa-a675-5c2ebff03040">
-        
+
         <p float="left">
           <img src="https://github.com/user-attachments/assets/63376753-d650-4b1c-a6dc-6f2cbdcf6ff7" width="200" height="300" />
           <img src="https://github.com/user-attachments/assets/102c2542-6ac7-4df4-a028-8876bbdc2190" width="300" height="300" />
@@ -212,7 +212,7 @@ Here are some key points and new features you can highlight:
    - Once mirroring is complete, access OneLake.
    - Use tools like Power BI or Azure Synapse to explore and analyze the replicated data.
 
-## Recommended Trainings 
+## Recommended Trainings
 - [Use Data Factory pipelines in Microsoft Fabric](https://learn.microsoft.com/en-us/training/modules/use-data-factory-pipelines-fabric/): This module covers how to describe pipeline capabilities, use the Copy Data activity, create pipelines based on predefined templates, and run and monitor pipelines.
 - [Extend data insights with Copilot in Power BI](https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/): This module teaches you how to create reports and summaries using Copilot in Power BI, enhancing your data interaction and report creation experience.
 - [Configure a Microsoft Fabric mirrored database from Snowflake](https://learn.microsoft.com/en-us/fabric/database/mirrored-database/snowflake-tutorial): This tutorial guides you through configuring a mirrored database from Snowflake, including setting up a secure connection, starting the mirroring process, and exploring the mirrored data in OneLake.

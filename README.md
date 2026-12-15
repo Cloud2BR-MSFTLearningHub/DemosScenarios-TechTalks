@@ -1,4 +1,4 @@
-# Microsoft Cloud: <br> Demos Scenarios and Tech Talks 
+﻿# Microsoft Cloud: <br> Demos Scenarios and Tech Talks
 
 Costa Rica
 
@@ -28,11 +28,11 @@ Last updated: 2026-01-29
     - [Azure Analytics](./0_Azure/2_AzureAnalytics/README.md)
     - [Azure AI](./0_Azure/3_AzureAI/README.md)
     - [Azure DevOps](./0_Azure/4_AzureDevOps/README.md)
-2. [Microsoft 365](./1_MS365/) <br/>
-    - [Excel](./1_MS365/Excel/) <br/>
-    - [Microsoft Forms](./1_MS365/Forms) <br/>
-    - [Microsoft Planner](./1_MS365/Planner/) <br/>
-    - [SharePoint](./1_MS365/SharePoint/) <br/>
+2. [Microsoft 365](./1_M365/) <br/>
+    - [Excel](./1_M365/Excel/) <br/>
+    - [Microsoft Forms](./1_M365/Forms) <br/>
+    - [Microsoft Planner](./1_M365/Planner/) <br/>
+    - [SharePoint](./1_M365/SharePoint/) <br/>
 3. [Dynamics 365](./2_Dynamics365/) <br/>
 4. [Power Platform](./3_PowerPlatform/) <br/>
     - [Power Apps](./3_PowerPlatform/0_PowerApps/) <br/>
@@ -48,7 +48,7 @@ Last updated: 2026-01-29
 > This repository contains the basic knowledge that I believe is required to work within Microsoft Cloud Technologies. The Microsoft Cloud ecosystem encompasses a range of products and solutions designed to work together to provide comprehensive cloud services. Here are the key components:
 
 | Service Category | Services |
-| ------- | ------- | 
+| ------- | ------- |
 | **Azure**: Microsoft's cloud computing platform offering services such as computing, analytics, storage, and networking. |    - **AI + Machine Learning**: Azure AI, Azure Machine Learning <br/> - **Computing**: Virtual Machines, Azure Functions <br/> - **Analytics**: Azure Synapse Analytics, HDInsight <br/> - **Storage**: Blob Storage, Queue Storage <br/> - **Networking**: Virtual Network, Azure DNS <br/> - **IoT**: IoT Central, IoT Hub <br/> - **Databases**: Azure SQL Database, Cosmos DB <br/> - **Developer Tools**: Visual Studio, Azure DevOps <br/> - **Security**: Azure Sentinel, Azure Key Vault <br/> - And many more services across different categories.        |
 | **Microsoft 365**: A suite of productivity offerings that includes Office 365, Windows 10 and 11, and enterprise mobility services. |     - **Office applications**: Word, Excel, PowerPoint <br/> - **Collaboration tools**: Teams, SharePoint Online <br/> - **Security and compliance**: Microsoft Defender, Compliance Manager <br/> - **Mobility and management**: Intune, Azure Active Directory <br/> - And other productivity tools and services.       |
 | **Dynamics 365**: A set of business applications for customer relationship management (CRM) and enterprise resource planning (ERP). | - **Sales** <br/> - **Customer Service** <br/> - **Field Service** <br/> - **Finance** <br/> - **Supply Chain Management** <br/> - **Commerce** <br/> - **Human Resources** <br/> - And other business applications.|

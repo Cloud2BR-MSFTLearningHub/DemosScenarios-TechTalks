@@ -1,4 +1,4 @@
-# Strategies to Prevent Capacity Spikes - Overview 
+﻿# Strategies to Prevent Capacity Spikes - Overview
 
 Costa Rica
 
@@ -17,7 +17,7 @@ Last updated: 2026-01-29
 
 > [!NOTE]
 > In Microsoft Fabric, `smoothing is automatically applied to help manage and optimize capacity usage by spreading the compute demand over time`. This helps prevent sudden spikes and ensures more consistent performance.
-> However, `there is no automatic autoscale feature available. Instead, you can configure the autoscale a P capacity or you can manually adjust your capacity based on your usage patterns and needs`. 
+> However, `there is no automatic autoscale feature available. Instead, you can configure the autoscale a P capacity or you can manually adjust your capacity based on your usage patterns and needs`.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -36,7 +36,7 @@ Last updated: 2026-01-29
 
 <details>
 <summary><b>Table of Content </b> (Click to expand)</summary>
-    
+
 - [Overview](#overview)
     - [Bursting and Smoothing](#bursting-and-smoothing)
     - [Throttling](#throttling)
@@ -46,7 +46,7 @@ Last updated: 2026-01-29
 
 </details>
 
-## Overview 
+## Overview
 
 Key mechanisms for resource optimization and system stability, this include Bursting, Smoothing, and Throttling:
 
@@ -66,7 +66,7 @@ Key mechanisms for resource optimization and system stability, this include Burs
 
 ### Throttling
 
-> Mechanism used to manage resource consumption by delaying or rejecting operations when the capacity experiences sustained high demand. 
+> Mechanism used to manage resource consumption by delaying or rejecting operations when the capacity experiences sustained high demand.
 
 
 | **Aspect**             | **Details**                                                                 |
@@ -92,23 +92,23 @@ Key mechanisms for resource optimization and system stability, this include Burs
 
     | Pause | Resume |
     | --- | --- |
-    | <img width="300" alt="image" src="https://github.com/user-attachments/assets/8085c163-b3bc-446d-a7ae-24a3e5d6ec77"> | <img width="300" alt="image" src="https://github.com/user-attachments/assets/215eb0d0-81a9-40af-96ad-90a1234352a0"> | 
+    | <img width="300" alt="image" src="https://github.com/user-attachments/assets/8085c163-b3bc-446d-a7ae-24a3e5d6ec77"> | <img width="300" alt="image" src="https://github.com/user-attachments/assets/215eb0d0-81a9-40af-96ad-90a1234352a0"> |
 
 - Move lower priority or overconsuming workspaces out of the capacity.
 
     > It can be done via `workspace settings`:
-    
+
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/004615e7-1f4c-4ac0-9d04-cda816508d3f">
-    
+
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/d377dce7-6ecf-4173-8bfb-69663f06faee">
-    
+
     > Or go to `settings`, click on `admin portal`, then under `workspaces`, pick the ones you want to reassign and click on `reassign workspace`:
-    
+
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/02a0f0d7-c86d-4c6e-a3f4-6caf2d3f3a4d">
 
 - [Autoscale](https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-auto-scale) a P capacity.
 
-## Monitor Usage 
+## Monitor Usage
 
 Below, you will find a quick overview of ways to monitor your usage with tools:
 
