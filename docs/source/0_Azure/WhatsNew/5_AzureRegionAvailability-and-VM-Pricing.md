@@ -16,6 +16,7 @@ Last updated: 2026-01-29
 - [Azure Pricing Calculator](https://azure.microsoft.com/pricing/calculator/?service=virtual-machines)
 - [Azure Regions and Geographies](https://learn.microsoft.com/en-us/azure/reliability/regions-overview)
 - [Azure Virtual Machine Sizes](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview)
+- [Request a quota increase in the Azure portal](https://learn.microsoft.com/en-us/azure/quotas/quickstart-increase-quota-portal)
 
 </details>
 
@@ -121,6 +122,84 @@ After selecting a candidate region, validate:
 
 If a preferred VM SKU is unavailable, compare another size, another region, a capacity reservation, or a capacity/region support route.
 
+## Requesting a VM quota increase
+
+An Azure region or VM-size availability issue can be separate from a subscription quota. The Product Availability by Region table may show that a service exists, and the VM pricing page may show a size, but the subscription can still lack enough quota or support for that VM family.
+
+Use the Azure **Quotas** service for adjustable quota requests:
+
+### Prerequisites
+
+- Use a paid Azure subscription.
+- Use an account with Contributor access or another role that includes Contributor permissions.
+- Know the target subscription, region, VM family or quota name, and required cores.
+- Confirm whether the request is for compute cores, a VM family, networking, or another provider.
+- Separate a quota issue from a regional SKU-capacity issue before opening the request.
+
+### Request an adjustable quota
+
+1. Sign in to the Azure portal.
+2. Search for **Quotas** and open the **Quotas** service.
+3. Select **Overview**.
+4. Choose the relevant provider, such as **Compute**.
+5. Open **My quotas**.
+6. Filter or locate the required region and quota name.
+7. Find the pencil icon or **Yes** in the adjustable column.
+8. Select **Request increase** or the pencil icon.
+9. Enter the requested new quota value.
+10. Submit the request.
+11. Review the notification and request status.
+
+Requests that are automatically fulfilled can complete within a few minutes. The customer should verify that the new quota, region, and VM family are reflected before scaling deployments.
+
+### Request a non-adjustable quota
+
+If the quota has a support-request icon or **No** in the adjustable column, it is not eligible for the direct **New Quota Request** flow.
+
+Create a support request and include:
+
+- Subscription ID
+- Region
+- VM family or quota name
+- Current quota
+- Requested quota
+- Intended VM count and cores
+- Deployment date
+- Business or workload justification
+- Related architecture, capacity, or support case context
+
+Do not submit the same quota request repeatedly. Track the support case and wait for a documented decision or follow-up.
+
+### Adjust the request to the real deployment
+
+For Windows VM cores, calculate the required cores by VM size rather than using a simple VM count:
+
+```text
+required cores = VM count × cores per selected VM size
+```
+
+Example:
+
+```text
+12 VMs × 4 cores per VM = 48 requested vCPUs
+```
+
+Use the quota family that Azure applies to the selected VM series. One VM family can represent several SKUs with different core, memory, and GPU characteristics.
+
+### Evidence checklist
+
+- [ ] Confirm the subscription is paid.
+- [ ] Confirm the requester has Contributor or equivalent access.
+- [ ] Identify the exact provider and quota name.
+- [ ] Confirm the target region.
+- [ ] Record current quota and requested quota.
+- [ ] Convert VM count to required cores.
+- [ ] Verify whether the quota is adjustable.
+- [ ] Save the request submission or support case number.
+- [ ] Recheck the My quotas view after approval.
+- [ ] Test a small deployment before scaling.
+- [ ] Document owner, approval, and review date.
+
 ## VM billing states
 
 Pricing behavior depends on the VM state:
@@ -145,7 +224,9 @@ Stop and deallocate from the Azure portal or management tools rather than assumi
 6. Select region, VM size, Windows license, disks, network, and savings options.
 7. Build a monthly estimate in the Azure Pricing Calculator.
 8. Confirm quota and VM SKU availability in the subscription.
-9. Record assumptions and reprice after the architecture is finalized.
+9. Open Azure Quotas and request an adjustable increase when required.
+10. For a non-adjustable quota, open a support request with the evidence checklist.
+11. Record assumptions and reprice after the architecture is finalized.
 
 ## Demonstration checklist
 
@@ -162,6 +243,8 @@ Stop and deallocate from the Azure portal or management tools rather than assumi
 - [ ] Compare Reservation, Spot, and Dev/Test choices.
 - [ ] Create a pricing calculator estimate.
 - [ ] Confirm subscription quota and availability.
+- [ ] Submit an adjustable quota request or support case if required.
+- [ ] Verify approval and recheck My quotas before deployment.
 
 <!-- START BADGE -->
 <div align="center">
