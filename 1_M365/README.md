@@ -20,6 +20,7 @@ Last updated: 2026-01-29
 - [Microsoft Planner](./Planner/)
 - [SharePoint](./SharePoint/)
 - [Microsoft 365 Developer Program](./DeveloperProgram/)
+- [Microsoft 365 G5 Subscription Overview](./Microsoft365-G5-Overview.md)
 
 ## Office Applications
 
