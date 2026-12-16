@@ -1,6 +1,14 @@
 # Microsoft 365 G5 - Subscription Overview
 
+Atlanta, USA
+
+[GitHub](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
+
 Last updated: 2026-12-15
+
+----------
+
+
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -116,3 +124,10 @@ This is an illustrative operating model, not an implementation prescription or a
 **Bottom line:** Microsoft 365 G5 is an integrated government productivity and protection suite. Select the right cloud and validate the exact entitlements before treating it as a fit for your organization's requirements.
 
 [Back to the Microsoft 365 overview](./README.md)
+
+<!-- START BADGE -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">
+  <p>Refresh Date: 2026-04-07</p>
+</div>
+<!-- END BADGE -->

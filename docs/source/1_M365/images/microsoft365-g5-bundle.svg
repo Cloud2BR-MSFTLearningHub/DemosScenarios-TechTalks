@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title description">
+  <title id="title">Microsoft 365 G5 subscription bundle</title>
+  <desc id="description">Conceptual diagram of Office 365 G5, Windows Enterprise, and Enterprise Mobility plus Security, with advanced security and compliance across the suite. Availability depends on the purchased SKU and government cloud.</desc>
+  <rect width="1200" height="650" fill="#f5f7fa"/>
+  <g font-family="Segoe UI, sans-serif" fill="#17212b">
+    <text x="60" y="72" font-size="36" font-weight="700">Microsoft 365 G5</text>
+    <text x="60" y="112" font-size="21">Productivity + Windows + identity and device management</text>
+    <path d="M600 142V174M235 174H965M235 174V199M600 174V199M965 174V199" fill="none" stroke="#5d6b78" stroke-width="3"/>
+    <rect x="60" y="200" width="350" height="235" rx="8" fill="#ffffff" stroke="#087e8b" stroke-width="2"/>
+    <rect x="425" y="200" width="350" height="235" rx="8" fill="#ffffff" stroke="#2867b2" stroke-width="2"/>
+    <rect x="790" y="200" width="350" height="235" rx="8" fill="#ffffff" stroke="#368044" stroke-width="2"/>
+    <text x="84" y="245" font-size="27" font-weight="700" fill="#086b76">Office 365 G5</text>
+    <text x="84" y="289" font-size="21">Office applications</text>
+    <text x="84" y="323" font-size="21">Email and collaboration</text>
+    <text x="84" y="357" font-size="21">Power BI Pro</text>
+    <text x="84" y="401" font-size="18">Productivity services</text>
+    <text x="449" y="245" font-size="27" font-weight="700" fill="#245d9f">Windows Enterprise</text>
+    <text x="449" y="289" font-size="21">Enterprise OS rights</text>
+    <text x="449" y="323" font-size="21">Endpoint capabilities</text>
+    <text x="449" y="357" font-size="21">Qualifying OS required</text>
+    <text x="449" y="401" font-size="18">Enterprise endpoints</text>
+    <text x="814" y="241" font-size="24" font-weight="700" fill="#286a35">Enterprise Mobility</text>
+    <text x="814" y="271" font-size="24" font-weight="700" fill="#286a35">+ Security</text>
+    <text x="814" y="312" font-size="21">Microsoft Entra ID P2</text>
+    <text x="814" y="346" font-size="21">Microsoft Intune</text>
+    <text x="814" y="401" font-size="18">Identity and management</text>
+    <rect x="60" y="465" width="1080" height="92" rx="8" fill="#17212b"/>
+    <text x="600" y="502" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">Advanced security and compliance across the suite</text>
+    <text x="600" y="535" text-anchor="middle" font-size="20" fill="#ffffff">Supported Microsoft Defender and Microsoft Purview capabilities</text>
+    <text x="60" y="597" font-size="18">Conceptual illustration, not a licensing chart. Validate the exact SKU and government-cloud availability.</text>
+    <text x="60" y="625" font-size="17">Office 365 G5 alone is not the complete Microsoft 365 G5 bundle.</text>
+  </g>
+</svg>

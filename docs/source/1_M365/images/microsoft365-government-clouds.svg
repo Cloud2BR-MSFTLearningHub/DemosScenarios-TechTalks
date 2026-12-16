@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title description">
+  <title id="title">G5 license tier and government cloud are separate decisions</title>
+  <desc id="description">The G5 license tier describes suite capabilities. GCC, GCC High, and DoD are distinct government environments selected according to eligibility, data, and contractual requirements, not automatic upgrade steps.</desc>
+  <rect width="1200" height="680" fill="#f5f7fa"/>
+  <g font-family="Segoe UI, sans-serif" fill="#17212b">
+    <text x="60" y="70" font-size="34" font-weight="700">License tier is not the cloud environment</text>
+    <rect x="60" y="112" width="1080" height="105" rx="8" fill="#17212b"/>
+    <text x="86" y="153" font-size="25" font-weight="700" fill="#ffffff">G5: which suite capabilities are licensed?</text>
+    <text x="86" y="191" font-size="21" fill="#ffffff">Validate the purchased SKU, service plans, dependencies, and add-ons.</text>
+    <text x="60" y="272" font-size="25" font-weight="700">Government cloud: which environment meets the requirements?</text>
+    <rect x="60" y="304" width="350" height="231" rx="8" fill="#ffffff" stroke="#087e8b" stroke-width="2"/>
+    <rect x="425" y="304" width="350" height="231" rx="8" fill="#ffffff" stroke="#2867b2" stroke-width="2"/>
+    <rect x="790" y="304" width="350" height="231" rx="8" fill="#ffffff" stroke="#368044" stroke-width="2"/>
+    <text x="84" y="353" font-size="32" font-weight="700" fill="#086b76">GCC</text>
+    <text x="84" y="397" font-size="21">Eligible government and</text>
+    <text x="84" y="429" font-size="21">qualifying organizations</text>
+    <text x="84" y="481" font-size="19">Government-specific</text>
+    <text x="84" y="510" font-size="19">service commitments</text>
+    <text x="449" y="353" font-size="32" font-weight="700" fill="#245d9f">GCC High</text>
+    <text x="449" y="397" font-size="21">Eligible organizations with</text>
+    <text x="449" y="429" font-size="21">specific controlled-data needs</text>
+    <text x="449" y="481" font-size="19">Assess ITAR and applicable</text>
+    <text x="449" y="510" font-size="19">defense contract requirements</text>
+    <text x="814" y="353" font-size="32" font-weight="700" fill="#286a35">DoD</text>
+    <text x="814" y="397" font-size="21">US Department of Defense</text>
+    <text x="814" y="429" font-size="21">entities only</text>
+    <text x="814" y="481" font-size="19">Not a general contractor</text>
+    <text x="814" y="510" font-size="19">environment</text>
+    <text x="60" y="584" font-size="22" font-weight="700">Separate environments, not automatic upgrade steps.</text>
+    <text x="60" y="621" font-size="19">A G5 license does not migrate a tenant or guarantee regulatory compliance.</text>
+    <text x="60" y="651" font-size="18">Conceptual illustration. Confirm eligibility, terms, service boundaries, and feature availability.</text>
+  </g>
+</svg>
