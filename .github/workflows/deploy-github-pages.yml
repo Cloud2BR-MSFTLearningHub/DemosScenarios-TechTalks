@@ -9,6 +9,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  deployments: write
 
 concurrency:
   group: pages
@@ -43,3 +44,64 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  cleanup-deployments:
+    name: Keep latest and rollback deployments
+    needs: deploy
+    if: success()
+    runs-on: ubuntu-latest
+    permissions:
+      deployments: write
+    steps:
+      - name: Delete older GitHub Pages deployments
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const environment = 'github-pages';
+
+            const deployments = await github.paginate(
+              github.rest.repos.listDeployments,
+              { owner, repo, environment, per_page: 100 }
+            );
+
+            const successful = [];
+            for (const deployment of deployments) {
+              const statuses = await github.paginate(
+                github.rest.repos.listDeploymentStatuses,
+                { owner, repo, deployment_id: deployment.id, per_page: 100 }
+              );
+
+              if (statuses.some(status => status.state === 'success')) {
+                successful.push(deployment);
+              }
+            }
+
+            successful.sort((a, b) =>
+              new Date(b.created_at).getTime() - new Date(a.created_at).getTime()
+            );
+
+            const remove = successful.slice(2);
+            core.info(`Successful deployments: ${successful.length}; removing: ${remove.length}`);
+
+            for (const deployment of remove) {
+              try {
+                await github.rest.repos.createDeploymentStatus({
+                  owner,
+                  repo,
+                  deployment_id: deployment.id,
+                  state: 'inactive'
+                });
+
+                await github.rest.repos.deleteDeployment({
+                  owner,
+                  repo,
+                  deployment_id: deployment.id
+                });
+
+                core.info(`Removed deployment ${deployment.id} for ${deployment.sha}`);
+              } catch (error) {
+                core.warning(`Could not remove deployment ${deployment.id}: ${error.message}`);
+              }
+            }
