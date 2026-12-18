@@ -52,6 +52,11 @@ Last updated: 2026-01-29
 | **Rearchitect** | Break monoliths into microservices using AKS, Functions, and Event Grid. |
 | **Rebuild** | Build cloud-native apps from scratch using serverless and PaaS offerings. |
 
+## Featured demos
+
+- [Windows Remote Desktop Services licensing through Microsoft partners](./demos/1_Compute/4_RDS_Licensing_Partners.md)
+- [Azure SRE Agent: AI-assisted incident investigation and operations](./demos/4_Azure-SRE-Agent/README.md)
+
 <!-- START BADGE -->
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20views-1465-limegreen" alt="Total views">

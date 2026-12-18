@@ -31,6 +31,8 @@ Last updated: 2026-01-29
     - [Azure Analytics](./0_Azure/2_AzureAnalytics/README.md)
     - [Azure AI](./0_Azure/3_AzureAI/README.md)
     - [Azure DevOps](./0_Azure/4_AzureDevOps/README.md)
+    - [Azure Apps](./0_Azure/8_AzureApps/README.md)
+        - [Windows Remote Desktop Services licensing through Microsoft partners](./0_Azure/8_AzureApps/demos/1_Compute/4_RDS_Licensing_Partners.md)
 2. [Microsoft 365](./1_M365/) <br/>
     - [Excel](./1_M365/Excel/) <br/>
     - [Microsoft Forms](./1_M365/Forms) <br/>

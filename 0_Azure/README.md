@@ -73,6 +73,7 @@ Last updated: 2026-01-29
 - [Data Protection and Management](./5_DataProtectionMng)
 - [Cost Management](./6_AzureCostManagement)
 - [Azure Support](./7_AzureSupport)
+- [Azure Apps](./8_AzureApps/README.md)
 - [What's New on Azure?](./WhatsNew)
 
 > Microsoft Azure is a cloud computing platform that provides a wide range of services for building, deploying, and managing applications and infrastructure. It offers scalability, flexibility, and global reach.
