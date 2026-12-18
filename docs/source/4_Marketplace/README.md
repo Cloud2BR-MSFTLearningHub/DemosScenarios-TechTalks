@@ -36,6 +36,7 @@ Microsoft Marketplace brings together Microsoft and partner offers that customer
 ## Demos
 
 1. [How to purchase Claude through Azure Marketplace](./demos/0_How-to-purchase-Claude-through-Marketplace.md)
+2. [Microsoft Commercial Licensing Agreements](./demos/1_Microsoft-Licensing-Agreement-Types.md)
 
 ## Conversation Topics
 

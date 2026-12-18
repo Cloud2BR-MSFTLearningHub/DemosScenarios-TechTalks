@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft commercial agreement selection map</title>
+  <desc id="desc">A decision diagram separating direct digital, partner, classic volume, academic, public sector, and specialized Microsoft commercial agreements.</desc>
+  <rect width="1100" height="620" fill="#F7F9FC"/>
+  <text x="55" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#17233C">Choose a commercial purchasing relationship</text>
+  <text x="55" y="88" font-family="Arial, sans-serif" font-size="16" fill="#52637A">Confirm the actual channel, billing account, product, and enrolled terms</text>
+
+  <rect x="420" y="120" width="260" height="90" rx="10" fill="#17233C"/>
+  <text x="550" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">What are you buying?</text>
+  <text x="550" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#DCE6F2">Cloud, subscriptions, software, or services</text>
+
+  <rect x="55" y="280" width="235" height="150" rx="10" fill="#FFFFFF" stroke="#355E9B" stroke-width="3"/>
+  <text x="172" y="318" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#244F87">Direct from Microsoft</text>
+  <text x="172" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">MCA or MCA-E</text>
+  <text x="172" y="376" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">Azure or cloud billing</text>
+  <text x="172" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">Microsoft Online Services</text>
+
+  <rect x="315" y="280" width="235" height="150" rx="10" fill="#FFFFFF" stroke="#C58A2B" stroke-width="3"/>
+  <text x="432" y="318" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#754B12">Partner or CSP</text>
+  <text x="432" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">CSP agreement</text>
+  <text x="432" y="376" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">Partner relationship and billing</text>
+  <text x="432" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">Customer acceptance</text>
+
+  <rect x="575" y="280" width="235" height="150" rx="10" fill="#FFFFFF" stroke="#4F6F52" stroke-width="3"/>
+  <text x="692" y="318" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#243B2A">Classic volume</text>
+  <text x="692" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">EA, MPSA, Open, Select</text>
+  <text x="692" y="376" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">True-up or annual order</text>
+  <text x="692" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">Volume licensing administration</text>
+
+  <rect x="835" y="280" width="210" height="150" rx="10" fill="#FFFFFF" stroke="#6E4C86" stroke-width="3"/>
+  <text x="940" y="318" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#59416B">Specialized</text>
+  <text x="940" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">Academic, public sector</text>
+  <text x="940" y="376" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">SPLA or provider use</text>
+  <text x="940" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#52637A">Program-specific terms</text>
+
+  <g stroke="#91A0B4" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <line x1="550" y1="210" x2="172" y2="280"/>
+    <line x1="550" y1="210" x2="432" y2="280"/>
+    <line x1="550" y1="210" x2="692" y2="280"/>
+    <line x1="550" y1="210" x2="940" y2="280"/>
+  </g>
+
+  <rect x="55" y="500" width="990" height="80" rx="10" fill="#17233C"/>
+  <text x="550" y="531" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Verify three layers before purchase</text>
+  <text x="550" y="558" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#DCE6F2">Agreement + Product Terms + offer or product-specific terms</text>
+
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#91A0B4"/></marker></defs>
+</svg>

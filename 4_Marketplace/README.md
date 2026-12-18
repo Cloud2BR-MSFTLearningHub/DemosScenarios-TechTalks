@@ -34,6 +34,7 @@ Last updated: 2026-11-16
 ## Demos
 
 1. [How to purchase Claude through Azure Marketplace](./demos/0_How-to-purchase-Claude-through-Marketplace.md)
+2. [Microsoft Commercial Licensing Agreements](./demos/1_Microsoft-Licensing-Agreement-Types.md)
 
 ## Conversation Topics
 
