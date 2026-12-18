@@ -55,7 +55,6 @@ Last updated: 2026-01-29
 ## Featured demos
 
 - [Windows Remote Desktop Services licensing through Microsoft partners](./demos/1_Compute/4_RDS_Licensing_Partners.md)
-- [Azure SRE Agent: AI-assisted incident investigation and operations](./demos/4_Azure-SRE-Agent/README.md)
 
 <!-- START BADGE -->
 <div align="center">
