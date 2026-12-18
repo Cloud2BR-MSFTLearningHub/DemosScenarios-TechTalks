@@ -28,6 +28,7 @@ This guide summarizes the normal RDS licensing model for Windows Server Remote D
 - [Licensing model](#licensing-model)
 - [How to purchase through a partner](#how-to-purchase-through-a-partner)
 - [Partner workflow](#partner-workflow)
+- [Partner examples](#partner-examples)
 - [Deployment checklist](#deployment-checklist)
 
 </details>
@@ -76,13 +77,16 @@ Use the following process for any named partner:
 
 <img src="./images/rds-partner-workflow.svg" alt="RDS licensing partner purchase and deployment workflow" width="800">
 
-Example partner paths:
+## Partner examples
+
+Organizations can work with Microsoft partners that sell, implement, and support Windows Server, Remote Desktop Services, Azure Virtual Desktop, and Microsoft licensing. Use the **[Microsoft partner finder](https://partner.microsoft.com/en-us/partnership/find-a-partner)** to search for partners based on location, capability, industry, and the solution you need.
+
+Examples to evaluate include:
 
 - **CDW:** [Microsoft partner profile](https://marketplace.microsoft.com/en-us/partners/de9231de-45f4-4325-ae07-8ae72052517e/Overview)
-- **Microsoft Marketplace search:** [Search for CoreTek](https://marketplace.microsoft.com/en-us/partners?freetext=CoreTek)
-- **Microsoft partner finder:** [Find a Microsoft partner](https://partner.microsoft.com/en-us/partnership/find-a-partner)
+- **CoreTek:** [Search the Microsoft Marketplace](https://marketplace.microsoft.com/en-us/partners?freetext=CoreTek)
 
-Do not use this repository as evidence that a partner can sell or service a particular entitlement. Confirm current capability and authorization directly through Microsoft's directory and the partner's named Microsoft account team.
+Before engaging a partner, confirm its current Microsoft relationship, licensing channel, supported region, and ability to provide the required RDS or Azure Virtual Desktop services. Partner status and capabilities can change, so verify them through Microsoft's directory and the partner's named Microsoft account team.
 
 ## Deployment checklist
 
