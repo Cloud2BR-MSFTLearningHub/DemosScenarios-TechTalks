@@ -46,6 +46,7 @@ Last updated: 2026-01-29
 - [Budgets and alerts](./demos/1_Budget_Alerts.md)
 - [Daily VM cost and billed hours](./demos/2_VM-Daily-Cost-and-Billed-Hours.md)
 - [Benefits of buying through Microsoft Marketplace](./demos/3_Microsoft-Marketplace-Benefits.md)
+- [Zero True-Up for Azure and Enterprise Agreement licensing](./demos/4_Zero-True-Up.md)
 
 <!-- START BADGE -->
 <div align="center">
