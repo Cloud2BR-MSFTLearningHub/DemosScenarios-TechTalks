@@ -17,6 +17,7 @@ Last updated: 2026-01-29
 <summary><b> List of References </b> (Click to expand)</summary>
 
 - [Azure Support Plans](https://azure.microsoft.com/en-us/support/plans/)
+- [How to create an Azure support request - Azure portal](https://learn.microsoft.com/en-us/azure/azure-portal/supportability/how-to-create-azure-support-request)
   
 </details>
 
@@ -24,9 +25,9 @@ Last updated: 2026-01-29
 <summary><b> Table of Content </b> (Click to expand)</summary>
 
 - [Azure Support Plans Comparison](#azure-support-plans-comparison)
-- [Example of how to create support ticket](#example-of-how-to-create-support-ticket)
-    - [From the Azure Portal Global Header Opt 1](#from-the-azure-portal-global-header-opt-1)
-    - [From a Specific Resource  Opt 2](#from-a-specific-resource--opt-2)
+- [Create an Azure support request](#create-an-azure-support-request)
+    - [Open from the Azure portal global header](#open-from-the-azure-portal-global-header)
+    - [Open from a specific resource](#open-from-a-specific-resource)
 
 
 </details>
@@ -47,57 +48,39 @@ Last updated: 2026-01-29
 | **Professional Direct** | $1,000 per month  | Business-critical dependence       | Sev C: Within 4 hours, Sev B: Within 2 hours, Sev A: Within 1 hour | 24/7 technical support, architecture guidance from ProDirect delivery managers, webinars, proactive guidance |
 | **Enterprise**        | Custom pricing     | Organization-wide support          | Custom response times based on agreement   | Comprehensive support across Azure, Microsoft 365, and Dynamics 365, dedicated account management |
 
-## Example of how to create support ticket 
+## Create an Azure support request
 
-> To create a support ticket for Azure OpenAI (or any Azure service), follow these steps using the Azure Portal:
+Azure support requests can be opened in the Azure portal from the global header or from the Help menu on a resource. Subscription management support is unlimited, while technical support requires an applicable support plan.
 
 > [!IMPORTANT]
-> You must have one of the following roles on the subscription: <br/>
-> - Owner <br/>
-> - Contributor <br/>
-> - Support Request Contributor (Or a custom role with Microsoft.Support/* permissions)
+> To create a support request for a subscription, you must have Owner, Contributor, or Support Request Contributor access at subscription scope. A custom role can also be used if it grants Microsoft.Support/* permissions. Account-specific changes may require the account billing administrator.
 
+<img src="./media/azure-support-request-workflow.svg" alt="Workflow for checking access, choosing an entry point, describing a problem, reviewing solutions, and submitting an Azure support request" width="900">
 
-### From the Azure Portal Global Header (Opt 1)
+### Open from the Azure portal global header
 
-1. Go to [https://portal.azure.com.](https://portal.azure.com/#home)
-2. Click the **“?” (Help)** icon in the top-right corner.
+1. Open [the Azure portal](https://portal.azure.com).
+2. Select **?** in the global header and briefly describe the issue.
+3. Review the suggested solutions and any automated diagnostic checks.
+4. If no solution resolves the issue, select **Create a support request**.
 
-      <img width="550" alt="image" src="https://github.com/user-attachments/assets/4ebb8aa3-0ea4-41a5-b5fe-7c7b60f9d378" />
+### Open from a specific resource
 
-3. A new view with `Support + Troubleshooting` will appear. Talk about the issue and click on `Go`.
+1. Open the affected Azure resource.
+2. In the resource menu, expand **Help** and select **Support + Troubleshooting**.
+3. Describe the issue and review the available solutions.
+4. Select **Create a support request** or **New support request** when the case should be escalated.
 
-      <img width="550" alt="image" src="https://github.com/user-attachments/assets/9242ceff-6188-4371-b402-3032b0498b2a" />
+### Complete the support request
 
-4. Complete the information requested. For example:
-   - **Issue type** (e.g., technical, billing, quota)
-   - **Subscription**
-   - **Service** (e.g., Azure OpenAI)
-   - **Problem type and details**
-6. Review suggested solutions (if any).
-7. If unresolved, continue to **submit the ticket**.
+- **Problem description:** Select the issue type, affected subscription, service, problem type, and problem subtype. Use the category that most closely matches the issue.
+- **Recommended solutions:** Review Microsoft-generated recommendations and diagnostics. Return to the request if the issue remains unresolved.
+- **Additional details:** Explain when the issue started, reproduction steps, affected resources, expected behavior, and actual behavior. Upload logs or browser traces when useful.
+- **Advanced diagnostics:** Choose whether Microsoft Support may collect advanced diagnostic information or, for supported VM cases, a memory dump.
+- **Severity and contact:** Select the support plan and severity based on business impact, then provide a preferred contact method and support language.
+- **Review and create:** Verify the subscription, service, details, diagnostics consent, severity, and contact information before selecting **Create**.
 
-      https://github.com/user-attachments/assets/80e39ea4-8384-4d8e-b9a8-b5acf2e94add
-
-###  From a Specific Resource  (Opt 2)
-
-> For example: 
-
-1. Go to the **Azure OpenAI resource** you're having issues with.
-2. In the left-hand menu, under `Help` scroll to **“Support + Troubleshooting”**.
-
-      <img width="550" alt="image" src="https://github.com/user-attachments/assets/7b893e70-81d6-4fbb-a782-9ae476e58b82" />
-
-3. A new view with `Support + Troubleshooting` will appear. Talk about the issue and click on `Go`.
-
-      <img width="550" alt="image" src="https://github.com/user-attachments/assets/8d85486d-000c-4f47-8ea9-d40d7386da24" />
-
-4. Fill in the required details and submit. Click **“New support request”**.
-
-      <img width="550" alt="image" src="https://github.com/user-attachments/assets/a5724676-aff6-41bd-a50c-d7898729fde2">
-
-
-      https://github.com/user-attachments/assets/0ca21263-79a5-45e9-80f2-9a39908d9631
+Do not include passwords, secrets, or confidential customer data in the support request. Use Microsoft Learn's [support request guidance](https://learn.microsoft.com/en-us/azure/azure-portal/supportability/how-to-create-azure-support-request) for current portal steps and access requirements.
 
 <!-- START BADGE -->
 <div align="center">

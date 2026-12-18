@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+  <title id="title">Azure support request workflow</title>
+  <desc id="desc">A five-step diagram showing permission, entry point, issue details, recommendations, and review or submission.</desc>
+  <rect width="1100" height="520" fill="#F7F9FC"/>
+  <text x="55" y="55" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#17233C">Create and manage an Azure support request</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="55" y="125" width="180" height="125" rx="10" fill="#FFFFFF" stroke="#355E9B" stroke-width="3"/>
+    <circle cx="145" cy="153" r="16" fill="#355E9B"/><text x="145" y="159" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="145" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#17233C">Check access</text>
+    <text x="145" y="218" text-anchor="middle" font-size="13" fill="#52637A">Owner, Contributor</text>
+    <text x="145" y="238" text-anchor="middle" font-size="13" fill="#52637A">or Support Request Contributor</text>
+
+    <rect x="260" y="125" width="180" height="125" rx="10" fill="#FFFFFF" stroke="#355E9B" stroke-width="3"/>
+    <circle cx="350" cy="153" r="16" fill="#355E9B"/><text x="350" y="159" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="350" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#17233C">Choose entry point</text>
+    <text x="350" y="218" text-anchor="middle" font-size="13" fill="#52637A">Global header or</text>
+    <text x="350" y="238" text-anchor="middle" font-size="13" fill="#52637A">resource Help menu</text>
+
+    <rect x="465" y="125" width="180" height="125" rx="10" fill="#FFFFFF" stroke="#C58A2B" stroke-width="3"/>
+    <circle cx="555" cy="153" r="16" fill="#C58A2B"/><text x="555" y="159" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="555" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#17233C">Describe problem</text>
+    <text x="555" y="218" text-anchor="middle" font-size="13" fill="#52637A">Subscription, service,</text>
+    <text x="555" y="238" text-anchor="middle" font-size="13" fill="#52637A">type, and reproduction</text>
+
+    <rect x="670" y="125" width="180" height="125" rx="10" fill="#FFFFFF" stroke="#C58A2B" stroke-width="3"/>
+    <circle cx="760" cy="153" r="16" fill="#C58A2B"/><text x="760" y="159" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="760" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#17233C">Review solutions</text>
+    <text x="760" y="218" text-anchor="middle" font-size="13" fill="#52637A">Apply recommendations</text>
+    <text x="760" y="238" text-anchor="middle" font-size="13" fill="#52637A">or continue the case</text>
+
+    <rect x="875" y="125" width="170" height="125" rx="10" fill="#FFFFFF" stroke="#4F6F52" stroke-width="3"/>
+    <circle cx="960" cy="153" r="16" fill="#4F6F52"/><text x="960" y="159" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">5</text>
+    <text x="960" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#17233C">Submit case</text>
+    <text x="960" y="218" text-anchor="middle" font-size="13" fill="#52637A">Add diagnostics,</text>
+    <text x="960" y="238" text-anchor="middle" font-size="13" fill="#52637A">severity, and contact</text>
+  </g>
+
+  <g stroke="#91A0B4" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <line x1="235" y1="187" x2="260" y2="187"/>
+    <line x1="440" y1="187" x2="465" y2="187"/>
+    <line x1="645" y1="187" x2="670" y2="187"/>
+    <line x1="850" y1="187" x2="875" y2="187"/>
+  </g>
+
+  <rect x="55" y="320" width="990" height="145" rx="12" fill="#17233C"/>
+  <text x="550" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Before you submit</text>
+  <text x="550" y="397" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#DCE6F2">Select the affected subscription, service, problem category, and business impact.</text>
+  <text x="550" y="424" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#DCE6F2">Provide reproduction steps, timestamps, logs, diagnostics consent, and contact details.</text>
+  <text x="550" y="451" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#AFC0D5">Do not include passwords or confidential customer data.</text>
+
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#91A0B4"/></marker></defs>
+</svg>
