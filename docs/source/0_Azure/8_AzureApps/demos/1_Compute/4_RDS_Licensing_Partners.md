@@ -26,7 +26,6 @@ This guide summarizes the normal RDS licensing model for Windows Server Remote D
 <summary><b>Table of Content</b> (Click to expand)</summary>
 
 - [Licensing model](#licensing-model)
-- [Visual references](#visual-references)
 - [How to purchase through a partner](#how-to-purchase-through-a-partner)
 - [Partner workflow](#partner-workflow)
 - [Deployment checklist](#deployment-checklist)
@@ -45,8 +44,6 @@ Each user or device that connects to a Remote Desktop Services session host or A
 RDS CAL version compatibility matters. Later RDS CAL versions may be used with earlier Windows Server session hosts, but earlier CAL versions cannot access later Windows Server versions.
 
 A Remote Desktop Licensing server installs, issues, and tracks RDS CALs. A Windows Server session host then checks with the license server before permitting a remote session. Microsoft documents a 120-day initial grace period, after which a valid RDS CAL is required.
-
-## Visual references
 
 <img src="./images/rds-partner-licensing-overview.svg" alt="RDS licensing and Microsoft partner decision overview" width="800">
 
