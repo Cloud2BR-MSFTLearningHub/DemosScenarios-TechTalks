@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+  <title id="title">Zero true-up versus Azure EA monthly billing</title>
+  <desc id="desc">A diagram separating annual enterprise licensing reconciliation from monthly Azure usage and billing.</desc>
+  <rect width="1100" height="560" fill="#F7F9FC"/>
+  <text x="55" y="58" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#17233C">Enterprise licensing and Azure billing are separate processes</text>
+
+  <rect x="55" y="110" width="440" height="350" rx="12" fill="#FFFFFF" stroke="#355E9B" stroke-width="3"/>
+  <rect x="55" y="110" width="440" height="68" rx="12" fill="#355E9B"/>
+  <rect x="55" y="160" width="440" height="18" fill="#355E9B"/>
+  <text x="275" y="151" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Annual Enterprise Agreement true-up</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="85" y="205" width="380" height="58" rx="8" fill="#EDF3FA"/>
+    <text x="275" y="230" text-anchor="middle" font-size="16" font-weight="700" fill="#244F87">Compare with prior reported quantities</text>
+    <text x="275" y="252" text-anchor="middle" font-size="13" fill="#52637A">Users, devices, servers, processors, and CALs</text>
+
+    <rect x="85" y="282" width="380" height="58" rx="8" fill="#EDF3FA"/>
+    <text x="275" y="307" text-anchor="middle" font-size="16" font-weight="700" fill="#244F87">Reconcile changes and licenses</text>
+    <text x="275" y="329" text-anchor="middle" font-size="13" fill="#52637A">Reservations, transitions, reductions, and subscriptions</text>
+
+    <rect x="85" y="359" width="380" height="58" rx="8" fill="#EDF3FA"/>
+  </g>
+
+  <rect x="605" y="110" width="440" height="350" rx="12" fill="#FFFFFF" stroke="#C58A2B" stroke-width="3"/>
+  <rect x="605" y="110" width="440" height="68" rx="12" fill="#C58A2B"/>
+  <rect x="605" y="160" width="440" height="18" fill="#C58A2B"/>
+  <text x="825" y="151" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Monthly Azure EA billing review</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="635" y="205" width="380" height="58" rx="8" fill="#FFF7E8"/>
+    <text x="825" y="230" text-anchor="middle" font-size="16" font-weight="700" fill="#754B12">Review usage and charges</text>
+    <text x="825" y="252" text-anchor="middle" font-size="13" fill="#52637A">Azure consumption and Marketplace purchases</text>
+
+    <rect x="635" y="282" width="380" height="58" rx="8" fill="#FFF7E8"/>
+    <text x="825" y="307" text-anchor="middle" font-size="16" font-weight="700" fill="#754B12">Apply or reconcile credit</text>
+    <text x="825" y="329" text-anchor="middle" font-size="13" fill="#52637A">Azure Prepayment, overage, and separately billed services</text>
+
+    <rect x="635" y="359" width="380" height="58" rx="8" fill="#FFF7E8"/>
+    <text x="825" y="384" text-anchor="middle" font-size="16" font-weight="700" fill="#754B12">Download and compare reports</text>
+    <text x="825" y="406" text-anchor="middle" font-size="13" fill="#52637A">Usage Details, price sheet, balance, and invoice</text>
+  </g>
+
+  <line x1="495" y1="285" x2="605" y2="285" stroke="#91A0B4" stroke-width="4" marker-end="url(#arrow)"/>
+  <g font-family="Arial, sans-serif">
+    <rect x="380" y="485" width="340" height="52" rx="8" fill="#17233C"/>
+    <text x="550" y="518" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">A zero licensing true-up does not stop Azure charges</text>
+  </g>
+
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#91A0B4"/></marker></defs>
+</svg>

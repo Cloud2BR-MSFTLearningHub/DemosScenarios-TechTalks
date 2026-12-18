@@ -61,6 +61,8 @@ It is also possible to submit a zero true-up even if assets changed. A replaceme
 | Azure consumption | Azure usage, Azure Prepayment credit, overage, and Marketplace charges | Monthly billing and Azure EA usage review |
 | Subscription enrollments | Total subscription counts, growth, and eligible reductions | Annual order rather than traditional true-up |
 
+<img src="./media/zero-true-up-reconciliation.svg" alt="Diagram comparing annual Enterprise Agreement true-up reconciliation with monthly Azure EA billing review" width="900">
+
 Azure consumption can continue to produce a monthly EA invoice even when there is no new software entitlement to true-up. For an EA, Azure Prepayment credits can cover usage. Usage beyond the credit or Marketplace charges that are not covered by the credit may create a charge or overage on the invoice.
 
 Do not treat the Azure monthly usage report as the complete Enterprise Agreement software true-up inventory. The EA true-up can include on-premises products and license transitions that do not appear as ordinary Azure usage charges.

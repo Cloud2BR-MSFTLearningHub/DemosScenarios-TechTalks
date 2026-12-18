@@ -65,6 +65,9 @@ Do not create a standalone `Pasted Image`, `Attachment`, or `#attachment` sectio
 ## Link and image rules
 
 - Prefer official Microsoft Learn, Microsoft product, or Microsoft 365 Developer documentation.
+- Where a page can benefit from an explanation, add a purpose-built diagram or image in the relevant section instead of relying only on prose or screenshots.
+- Do not add a dedicated `Visual references`, `Images`, `Badges`, or `Pasted Image` heading. Integrate the image beside the content it explains.
+- Use a repository-local image or SVG when the visual is custom. Add a short alt text and optional source line.
 - Verify relative image paths in both the repository copy and `docs/source/` copy.
 - Do not store secrets, real keys, tenant names, or customer data.
 - Keep review and licensing information clearly labeled as guidance rather than a legal determination.
