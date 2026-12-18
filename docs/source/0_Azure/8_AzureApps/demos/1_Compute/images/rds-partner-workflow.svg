@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img" aria-labelledby="title desc">
+  <title id="title">RDS partner purchase and deployment workflow</title>
+  <desc id="desc">A seven-stage workflow from customer requirements to partner entitlement review, purchase, installation, configuration, and tracking.</desc>
+  <rect width="1100" height="480" fill="#F7F9FC"/>
+  <text x="55" y="55" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#17233C">Microsoft partner RDS licensing workflow</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="55" y="105" width="132" height="112" rx="8" fill="#FFFFFF" stroke="#355E9B" stroke-width="3"/>
+    <circle cx="121" cy="132" r="15" fill="#355E9B"/><text x="121" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="121" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#17233C">Requirements</text>
+    <text x="121" y="194" text-anchor="middle" font-size="13" fill="#52637A">Host, users, model</text>
+
+    <rect x="220" y="105" width="132" height="112" rx="8" fill="#FFFFFF" stroke="#355E9B" stroke-width="3"/>
+    <circle cx="286" cy="132" r="15" fill="#355E9B"/><text x="286" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="286" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#17233C">Partner review</text>
+    <text x="286" y="194" text-anchor="middle" font-size="13" fill="#52637A">Capability and quote</text>
+
+    <rect x="385" y="105" width="132" height="112" rx="8" fill="#FFFFFF" stroke="#C58A2B" stroke-width="3"/>
+    <circle cx="451" cy="132" r="15" fill="#C58A2B"/><text x="451" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="451" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#17233C">Agreement</text>
+    <text x="451" y="194" text-anchor="middle" font-size="13" fill="#52637A">Purchase entitlement</text>
+
+    <rect x="550" y="105" width="132" height="112" rx="8" fill="#FFFFFF" stroke="#C58A2B" stroke-width="3"/>
+    <circle cx="616" cy="132" r="15" fill="#C58A2B"/><text x="616" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="616" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#17233C">Receive licenses</text>
+    <text x="616" y="194" text-anchor="middle" font-size="13" fill="#52637A">Partner support</text>
+
+    <rect x="715" y="105" width="132" height="112" rx="8" fill="#FFFFFF" stroke="#4F6F52" stroke-width="3"/>
+    <circle cx="781" cy="132" r="15" fill="#4F6F52"/><text x="781" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">5</text>
+    <text x="781" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#17233C">Install CALs</text>
+    <text x="781" y="194" text-anchor="middle" font-size="13" fill="#52637A">License server</text>
+
+    <rect x="880" y="105" width="165" height="112" rx="8" fill="#FFFFFF" stroke="#4F6F52" stroke-width="3"/>
+    <circle cx="962" cy="132" r="15" fill="#4F6F52"/><text x="962" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">6</text>
+    <text x="962" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#17233C">Configure hosts</text>
+    <text x="962" y="194" text-anchor="middle" font-size="13" fill="#52637A">Verify compatibility</text>
+
+    <rect x="384" y="300" width="332" height="118" rx="10" fill="#17233C"/>
+    <circle cx="430" cy="332" r="15" fill="#FFFFFF"/><text x="430" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#17233C">7</text>
+    <text x="580" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Operate and track</text>
+    <text x="580" y="372" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#DCE6F2">License reporting, reassignment, and renewal</text>
+    <text x="580" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#AFC0D5">Retain purchase records and entitlement details</text>
+  </g>
+
+  <g stroke="#91A0B4" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <line x1="187" y1="161" x2="220" y2="161"/><line x1="352" y1="161" x2="385" y2="161"/>
+    <line x1="517" y1="161" x2="550" y2="161"/><line x1="682" y1="161" x2="715" y2="161"/>
+    <line x1="847" y1="161" x2="880" y2="161"/><line x1="962" y1="217" x2="650" y2="300"/>
+  </g>
+
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#91A0B4"/></marker></defs>
+</svg>

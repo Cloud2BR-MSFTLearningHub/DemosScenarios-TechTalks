@@ -48,13 +48,11 @@ A Remote Desktop Licensing server installs, issues, and tracks RDS CALs. A Windo
 
 ## Visual references
 
-<img src="./images/rds-cal-model.png" alt="Microsoft Learn RDS CAL licensing reference page" width="800">
+<img src="./images/rds-partner-licensing-overview.svg" alt="RDS licensing and Microsoft partner decision overview" width="800">
 
 Source: [Microsoft Learn, License Remote Desktop Services with Client Access Licenses (CALs)](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-client-access-license)
 
-<img src="./images/microsoft-partner-cdw.png" alt="Microsoft Marketplace partner directory search results for CDW" width="800">
-
-Source: [Microsoft Marketplace, CDW partner search](https://marketplace.microsoft.com/en-us/partners?filter=sort%3D0%3BpageSize%3D18%3BonlyThisCountry%3Dfalse%3Bradius%3D100%3Bfreetext%3DCDW%3Bsuggestion%3Dtrue%3BlocationNotRequired%3Dtrue)
+Source: [Microsoft partner directory](https://partner.microsoft.com/en-us/partnership/find-a-partner)
 
 ## How to purchase through a partner
 
@@ -79,27 +77,7 @@ Use the following process for any named partner:
 
 ## Partner workflow
 
-```text
-Customer requirements
-        |
-        v
-Microsoft partner quote and entitlement review
-        |
-        v
-Agreement, subscription, or license purchase
-        |
-        v
-Partner provides licenses or transaction support
-        |
-        v
-Customer installs CALs on a Remote Desktop Licensing server
-        |
-        v
-Customer configures and verifies session hosts
-        |
-        v
-Customer tracks CAL allocation and reassignment
-```
+<img src="./images/rds-partner-workflow.svg" alt="RDS licensing partner purchase and deployment workflow" width="800">
 
 Example partner paths:
 
