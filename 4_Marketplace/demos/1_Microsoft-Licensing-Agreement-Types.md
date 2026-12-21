@@ -8,6 +8,7 @@ Last updated: 2026-12-18
 
 ----------
 
+> Microsoft commercial agreements define who is purchasing, how products and Online Services are licensed, how billing and invoicing work, and where the customer manages the relationship. This guide is a learning map, not legal advice or a statement of eligibility.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -22,8 +23,6 @@ Last updated: 2026-12-18
 - [Azure Enterprise Agreement bill review](https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/review-enterprise-agreement-bill)
 
 </details>
-
-Microsoft commercial agreements define who is purchasing, how products and Online Services are licensed, how billing and invoicing work, and where the customer manages the relationship. This guide is a learning map, not legal advice or a statement of eligibility.
 
 <details>
 <summary><b>Table of Content</b> (Click to expand)</summary>
