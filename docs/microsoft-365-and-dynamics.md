@@ -20,6 +20,7 @@ flowchart TB
 ## Source guides
 
 - [Microsoft 365 overview](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_M365)
+- [View and change sensitivity labels for shared PDFs](source/1_M365/Microsoft-Purview-Protected-PDF-Sensitivity-Labels.md)
 - [Excel](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_M365/Excel)
 - [Microsoft Forms](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_M365/Forms)
 - [Microsoft Planner](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/1_M365/Planner)

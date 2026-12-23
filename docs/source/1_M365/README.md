@@ -21,6 +21,7 @@ Last updated: 2026-01-29
 - [SharePoint](./SharePoint/)
 - [Microsoft 365 Developer Program](./DeveloperProgram/)
 - [Microsoft 365 G5 Subscription Overview](./Microsoft365-G5-Overview.md)
+- [View and Change Sensitivity Labels for Shared PDFs](./Microsoft-Purview-Protected-PDF-Sensitivity-Labels.md)
 
 ## Office Applications
 
