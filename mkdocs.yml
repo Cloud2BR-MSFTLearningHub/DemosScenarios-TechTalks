@@ -63,6 +63,7 @@ nav:
       - Analytics and Fabric: analytics-and-fabric.md
       - AI and machine learning: azure-ai-and-machine-learning.md
       - Operations, protection, and apps: azure-operations-and-apps.md
+      - Azure for full-stack web apps: source/0_Azure/8_AzureApps/demos/5_Azure-Static-Web-Apps/README.md
       - Microsoft Cloud PKI overview: source/0_Azure/5_DataProtectionMng/demos/MicrosoftCloudPKI/README.md
       - Azure updates and events: source/0_Azure/WhatsNew/4_AzureUpdates-and-Events.md
       - Azure region availability and Windows VM pricing: source/0_Azure/WhatsNew/5_AzureRegionAvailability-and-VM-Pricing.md

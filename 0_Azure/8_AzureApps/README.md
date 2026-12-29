@@ -54,6 +54,7 @@ Last updated: 2026-01-29
 
 ## Featured demos
 
+- [Azure for full-stack web apps: Static Web Apps, identity, APIs, and data](./demos/5_Azure-Static-Web-Apps/README.md)
 - [Windows Remote Desktop Services licensing through Microsoft partners](./demos/1_Compute/4_RDS_Licensing_Partners.md)
 - [Azure SRE Agent: AI-assisted incident investigation and operations](./demos/4_Azure-SRE-Agent/README.md)
 

@@ -32,5 +32,6 @@ flowchart TB
 - [Data protection and management](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/0_Azure/5_DataProtectionMng)
 - [Cost management](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/0_Azure/6_AzureCostManagement)
 - [Azure applications, compute, IoT, and Logic Apps](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/0_Azure/8_AzureApps)
+- [Azure for full-stack web apps: Static Web Apps, identity, APIs, and data](source/0_Azure/8_AzureApps/demos/5_Azure-Static-Web-Apps/README.md)
 - [Industry-specific scenarios](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/0_Azure/_industry-specific)
 - [Azure technology updates](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks/tree/main/0_Azure/WhatsNew)
