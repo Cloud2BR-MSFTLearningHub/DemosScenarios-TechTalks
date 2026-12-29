@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="600" viewBox="0 0 1100 600" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft full-stack web capabilities</title>
+  <desc id="desc">Azure Static Web Apps integrates hosting and HTTP APIs. Separately assembled Azure services provide data, identity, files, realtime and AI; a single backend project does not automatically join them.</desc>
+  <defs>
+    <style>
+      text { font-family: Segoe UI, Arial, sans-serif; fill: #102b50; }
+      .heading { font-size: 34px; font-weight: 700; }
+      .label { font-size: 21px; font-weight: 700; }
+      .body { font-size: 17px; }
+      .small { font-size: 15px; }
+      .white { fill: #fff; }
+    </style>
+  </defs>
+  <rect width="1100" height="600" fill="#f4f8fd"/>
+  <text x="42" y="60" class="heading">Microsoft full-stack web capabilities</text>
+  <text x="42" y="94" class="body">Native hosting integration versus an assembled backend platform</text>
+  <rect x="42" y="126" width="300" height="345" rx="18" fill="#1265b6"/>
+  <text x="64" y="174" class="label white">Azure Static Web Apps</text>
+  <text x="64" y="214" class="body white">Git-based frontend hosting</text>
+  <text x="64" y="247" class="body white">Pull-request previews</text>
+  <text x="64" y="280" class="body white">Managed HTTP API option</text>
+  <line x1="64" y1="309" x2="320" y2="309" stroke="#80caff" stroke-width="2"/>
+  <text x="64" y="344" class="small white">Frontend/API integration:</text>
+  <text x="64" y="368" class="small white">yes, with plan limits</text>
+  <text x="64" y="410" class="small white">Automatic backend bundle:</text>
+  <text x="64" y="434" class="small white">no</text>
+  <path d="M355 289h41m-9-9 9 9-9 9" fill="none" stroke="#1265b6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="410" y="126" width="648" height="345" rx="18" fill="#fff" stroke="#b4cce6" stroke-width="2"/>
+  <text x="434" y="172" class="label">Assemble the backend with Azure services</text>
+  <rect x="434" y="195" width="282" height="66" rx="10" fill="#e6f5fb"/>
+  <text x="451" y="223" class="label">Data and data APIs</text>
+  <text x="451" y="247" class="small">PostgreSQL / Data API builder</text>
+  <rect x="748" y="195" width="282" height="66" rx="10" fill="#e6f5fb"/>
+  <text x="765" y="223" class="label">Customer identity</text>
+  <text x="765" y="247" class="small">Microsoft Entra External ID</text>
+  <rect x="434" y="277" width="282" height="66" rx="10" fill="#e6f5fb"/>
+  <text x="451" y="305" class="label">Object storage</text>
+  <text x="451" y="329" class="small">Azure Blob Storage</text>
+  <rect x="748" y="277" width="282" height="66" rx="10" fill="#e6f5fb"/>
+  <text x="765" y="305" class="label">Realtime</text>
+  <text x="765" y="329" class="small">Web PubSub / SignalR Service</text>
+  <rect x="434" y="359" width="282" height="66" rx="10" fill="#e6f5fb"/>
+  <text x="451" y="387" class="label">AI and agents</text>
+  <text x="451" y="411" class="small">Microsoft Foundry</text>
+  <rect x="748" y="359" width="282" height="66" rx="10" fill="#e6f5fb"/>
+  <text x="765" y="387" class="label">Delivery and operations</text>
+  <text x="765" y="411" class="small">azd / GitHub Actions / Insights</text>
+  <rect x="42" y="494" width="1016" height="68" rx="14" fill="#fff1d5" stroke="#e6b955" stroke-width="2"/>
+  <text x="64" y="522" class="label">Integration gap: database branching, migrations and identity-to-data rules</text>
+  <text x="64" y="547" class="body">Design these explicitly; no single service automatically joins the full lifecycle.</text>
+</svg>
