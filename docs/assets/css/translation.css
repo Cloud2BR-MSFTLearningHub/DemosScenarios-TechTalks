@@ -1,0 +1,57 @@
+.cloud2br-language-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: auto;
+  padding-left: 0.75rem;
+  color: var(--md-primary-bg-color);
+}
+
+.cloud2br-language-icon {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.cloud2br-language-control select {
+  min-width: 7.25rem;
+  height: 2rem;
+  padding: 0 1.8rem 0 0.55rem;
+  color: var(--md-primary-bg-color);
+  background: color-mix(in srgb, var(--md-primary-bg-color) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--md-primary-bg-color) 45%, transparent);
+  border-radius: 0.2rem;
+  font: inherit;
+}
+
+.cloud2br-language-control select option {
+  color: #111;
+  background: #fff;
+}
+
+#google_translate_element,
+.goog-te-banner-frame,
+iframe.goog-te-banner-frame,
+.skiptranslate > iframe,
+.goog-logo-link {
+  display: none !important;
+}
+
+.goog-te-gadget {
+  height: 0;
+  overflow: hidden;
+}
+
+body {
+  top: 0 !important;
+}
+
+@media screen and (max-width: 50em) {
+  .cloud2br-language-control {
+    padding-left: 0.35rem;
+  }
+
+  .cloud2br-language-control select {
+    min-width: 5.8rem;
+    max-width: 6.5rem;
+  }
+}
