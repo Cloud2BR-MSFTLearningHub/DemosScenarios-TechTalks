@@ -66,6 +66,8 @@ Negotiated Anthropic discounts are handled through an Azure Marketplace private 
 
 See [discounts and Azure Marketplace private offers](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing#discounts-and-azure-marketplace-private-offers).
 
+Before requesting or accepting a private offer, follow [Step 1 - Prepare your account for private offers](https://learn.microsoft.com/en-us/marketplace/private-offers-pre-check) and run the [private offer eligibility report](https://learn.microsoft.com/en-us/marketplace/private-offers-eligibility-report) as the intended acceptor or purchaser. The report helps identify the billing account ID to share with the seller and any purchase controls that might block the offer; review the acceptance and purchase roles separately.
+
 ## Cost and Usage Visibility
 
 - Use the **Monitor** tab in Microsoft Foundry for per-model token usage and request counts. CCU-based deployments also show estimated cost.
@@ -80,6 +82,8 @@ For the current details, see [where to view Claude pricing, usage, and cost](htt
 - [Subscribing to a Claude offer in Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing#subscribing-to-a-claude-offer-in-foundry)
 - [Claude consumption units billing in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing)
 - [Claude pricing](https://aka.ms/ccu-pricing)
+- [Step 1 - Prepare your account for private offers](https://learn.microsoft.com/en-us/marketplace/private-offers-pre-check)
+- [Use the private offer eligibility report](https://learn.microsoft.com/en-us/marketplace/private-offers-eligibility-report)
 
 </details>
 <!-- START BADGE -->

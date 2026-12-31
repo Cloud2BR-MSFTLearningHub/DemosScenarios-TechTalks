@@ -17,6 +17,8 @@ Last updated: 2026-11-16
 - [Subscribing to a Claude offer in Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing#subscribing-to-a-claude-offer-in-foundry)
 - [Claude consumption units billing in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing)
 - [Claude pricing](https://aka.ms/ccu-pricing)
+- [Step 1 - Prepare your account for private offers](https://learn.microsoft.com/en-us/marketplace/private-offers-pre-check)
+- [Use the private offer eligibility report](https://learn.microsoft.com/en-us/marketplace/private-offers-eligibility-report)
 
 </details>
 
@@ -76,6 +78,8 @@ For details and examples, see [what a CCU is](https://learn.microsoft.com/en-us/
 Negotiated Anthropic discounts are handled through an Azure Marketplace private offer and applied during the token-to-CCU conversion, rather than as a separate invoice discount line. Confirm the applicable terms and model-specific rates with your account team. According to the current guidance, CCU spend is eligible to decrement a Microsoft Azure Consumption Commitment (MACC); confirm your agreement and eligibility.
 
 See [discounts and Azure Marketplace private offers](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-billing#discounts-and-azure-marketplace-private-offers).
+
+Before requesting or accepting a private offer, follow [Step 1 - Prepare your account for private offers](https://learn.microsoft.com/en-us/marketplace/private-offers-pre-check) and run the [private offer eligibility report](https://learn.microsoft.com/en-us/marketplace/private-offers-eligibility-report) as the intended acceptor or purchaser. The report helps identify the billing account ID to share with the seller and any purchase controls that might block the offer; review the acceptance and purchase roles separately.
 
 ## Cost and Usage Visibility
 
