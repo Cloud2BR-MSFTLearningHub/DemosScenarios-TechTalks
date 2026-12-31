@@ -14,6 +14,7 @@ Last updated: 2026-12-15
 <summary><b>List of References</b> (Click to expand)</summary>
 
 - [Microsoft 365 Government: overview, eligibility, and purchasing](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-us-government/microsoft-365-government-how-to-buy)
+- [Government Validation System](https://usgovintake.embark.microsoft.com/?ReqType=General)
 - [Office 365 US Government: G1, G3, and G5 service availability](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-us-government/office-365-us-government)
 - [Office 365 GCC service description](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-us-government/gcc)
 - [Office 365 GCC High and DoD service description](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-us-government/gcc-high-and-dod)
@@ -113,7 +114,7 @@ This is an illustrative operating model, not an implementation prescription or a
 
 ## Before You Purchase or Deploy
 
-1. Validate organizational eligibility with Microsoft or an authorized government licensing partner.
+1. Validate organizational eligibility with Microsoft or an authorized government licensing partner. For general requests, use the [Government Validation System](https://usgovintake.embark.microsoft.com/?ReqType=General).
 2. Identify the data types, regulations, contractual obligations, and required government environment.
 3. Request an exact SKU and service-plan breakdown, including Teams, security, compliance, analytics, and voice entitlements.
 4. Check each required feature against the government service descriptions and current Product Terms; do not use a commercial E5 feature chart as the only evidence.

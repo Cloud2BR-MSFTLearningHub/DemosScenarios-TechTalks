@@ -14,6 +14,7 @@ Last updated: 2026-01-29
 
 - [Sample Solution Gallery](https://adoption.microsoft.com/en-us/sample-solution-gallery/)
 - [Open source projects and samples from Microsoft](https://github.com/microsoft)
+- [Government Validation System](https://usgovintake.embark.microsoft.com/?ReqType=General)
 
 </details>
 

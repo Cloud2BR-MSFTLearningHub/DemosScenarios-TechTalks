@@ -71,6 +71,7 @@ nav:
       - Azure region availability and Windows VM pricing: source/0_Azure/WhatsNew/5_AzureRegionAvailability-and-VM-Pricing.md
   - Microsoft cloud business apps:
       - Microsoft 365 and Dynamics 365: microsoft-365-and-dynamics.md
+      - Microsoft 365 G5 subscription overview: source/1_M365/Microsoft365-G5-Overview.md
       - Microsoft 365 Developer Program: source/1_M365/DeveloperProgram/README.md
       - Microsoft 365 Visual Studio sandbox: source/1_M365/DeveloperProgram/0_Microsoft365-Developer-Program-Visual-Studio.md
       - Protected PDFs and sensitivity labels: source/1_M365/Microsoft-Purview-Protected-PDF-Sensitivity-Labels.md
